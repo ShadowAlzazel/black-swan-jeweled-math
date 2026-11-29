@@ -1,0 +1,188 @@
+{
+  "interpretation": "Independent finite audit; no universal SAT or sampling guarantee follows.",
+  "polynomial": {
+    "method": "Independent NumPy Legendre basis and 32-node Gauss-Legendre quadrature",
+    "scope": "The squared fields have degree at most 48 and angular-energy polynomials at most 48; the Gaussian rule is exact in exact arithmetic. Reported values still have floating-point error.",
+    "cases": [
+      {
+        "degree": 2,
+        "recurrence_maximum_error": 0.0,
+        "quadrature_mean": 2.095545958979983e-15,
+        "quadrature_variance": 1.000000000000003,
+        "angular_dirichlet_energy": 5.9999999999999964,
+        "expected_angular_energy": 6
+      },
+      {
+        "degree": 3,
+        "recurrence_maximum_error": 4.440892098500626e-16,
+        "quadrature_mean": 0.0,
+        "quadrature_variance": 1.0000000000000036,
+        "angular_dirichlet_energy": 12.0,
+        "expected_angular_energy": 12
+      },
+      {
+        "degree": 6,
+        "recurrence_maximum_error": 1.6653345369377348e-15,
+        "quadrature_mean": 1.7433970933566911e-15,
+        "quadrature_variance": 1.0000000000000049,
+        "angular_dirichlet_energy": 42.00000000000003,
+        "expected_angular_energy": 42
+      },
+      {
+        "degree": 12,
+        "recurrence_maximum_error": 1.790234627208065e-15,
+        "quadrature_mean": 1.9290125052862095e-15,
+        "quadrature_variance": 1.000000000000007,
+        "angular_dirichlet_energy": 156.00000000000045,
+        "expected_angular_energy": 156
+      },
+      {
+        "degree": 13,
+        "recurrence_maximum_error": 2.248201624865942e-15,
+        "quadrature_mean": -6.938893903907228e-18,
+        "quadrature_variance": 1.000000000000007,
+        "angular_dirichlet_energy": 182.00000000000074,
+        "expected_angular_energy": 182
+      },
+      {
+        "degree": 24,
+        "recurrence_maximum_error": 3.1086244689504383e-15,
+        "quadrature_mean": 3.3306690738754696e-16,
+        "quadrature_variance": 1.000000000000004,
+        "angular_dirichlet_energy": 600.0000000000051,
+        "expected_angular_energy": 600
+      }
+    ]
+  },
+  "sphere": {
+    "independent_centered_fits": 48,
+    "maximum_center_difference": 2.6790018282569774e-13,
+    "maximum_radius_difference": 1.4210854715202004e-14,
+    "maximum_RMS_identity_error": 7.185363415374013e-13,
+    "rough_cloud_rigid_transform_residual_error": 6.394884621840902e-14,
+    "rough_cloud_rigid_transform_center_error": 1.507288760336424e-14,
+    "coplanar_rank_deficiency_checked": true,
+    "adaptive_callbacks": [
+      {
+        "degree": 2,
+        "requested": 200,
+        "callback_calls": 200,
+        "causal_prefix_matches": true
+      },
+      {
+        "degree": 2,
+        "requested": 12,
+        "callback_calls": 12,
+        "causal_prefix_matches": true
+      },
+      {
+        "degree": 2,
+        "requested": 40,
+        "callback_calls": 40,
+        "causal_prefix_matches": true
+      },
+      {
+        "degree": 13,
+        "requested": 200,
+        "callback_calls": 200,
+        "causal_prefix_matches": true
+      },
+      {
+        "degree": 13,
+        "requested": 12,
+        "callback_calls": 12,
+        "causal_prefix_matches": true
+      },
+      {
+        "degree": 13,
+        "requested": 40,
+        "callback_calls": 40,
+        "causal_prefix_matches": true
+      }
+    ],
+    "saved_assay_rows_checked": 480,
+    "odd_controls_present": true
+  },
+  "ring_and_calibration": {
+    "direct_DFT_and_edge_checks": 5,
+    "twelve_point_energies": [
+      8,
+      48
+    ],
+    "frozen_calibration_cases": 4,
+    "calibration_and_test_disjoint": true,
+    "exact_aligned_aliasing_example_checked": true
+  },
+  "tiling": {
+    "graphs": [
+      {
+        "graph": "hat",
+        "vertices": 169,
+        "edges": 400,
+        "modes_checked": 2
+      },
+      {
+        "graph": "pinwheel",
+        "vertices": 625,
+        "edges": 1031,
+        "modes_checked": 2
+      },
+      {
+        "graph": "square",
+        "vertices": 169,
+        "edges": 312,
+        "modes_checked": 2
+      }
+    ],
+    "independent_method": "Direct neighbor differences and edge sums"
+  },
+  "delay": {
+    "independent_trajectory_replays": 130,
+    "state_energy_checks": 7432,
+    "SAT_witnesses": 86,
+    "exhaustive_small_labels": [
+      {
+        "instance": 0,
+        "n": 12,
+        "solution_count": 24
+      },
+      {
+        "instance": 3,
+        "n": 12,
+        "solution_count": 7
+      },
+      {
+        "instance": 6,
+        "n": 12,
+        "solution_count": 4
+      },
+      {
+        "instance": 9,
+        "n": 12,
+        "solution_count": 4
+      },
+      {
+        "instance": 12,
+        "n": 3,
+        "solution_count": 0
+      }
+    ],
+    "negative_control_UNKNOWN": 10,
+    "generic_CNF_fixtures": 5,
+    "linear_feedback_trajectories": 16,
+    "weight_bound": [
+      1,
+      6
+    ],
+    "current_truth_recomputed": true,
+    "cost_arithmetic_checked": true
+  },
+  "limitations": [
+    "Floating-point comparisons are numerical cross-checks, not interval certificates.",
+    "Finite held-out surfaces do not certify every unseen surface feature.",
+    "The SAT sample is small and the only UNSAT family is an exhaustive three-variable control.",
+    "Equal flip caps and named work counters are not end-to-end runtime equality.",
+    "No browser rendering is performed by this mathematical audit."
+  ],
+  "failures": []
+}

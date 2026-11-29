@@ -1,0 +1,114 @@
+{
+  "format_version": 1,
+  "project": "Black Swan Jeweled Math",
+  "experiment": "09_spectral_crystals",
+  "date": "2026-11-28",
+  "package_scope": "Only new Experiment 09 paths; no existing files, earlier experiments, Git metadata, caches, or uploaded documents.",
+  "local_base_commit": "abf4ac95bc11830f3284af665092a816942c7d71",
+  "compatible_public_base": "b03469cb79256a349502c37020969ecf7de699ea",
+  "required_existing_inputs": [
+    "experiments/03_golden_sweep/tiling_templates.json",
+    "experiments/05_counting_jewels/formulas.py",
+    "experiments/05_counting_jewels/search.py",
+    "experiments/06_black_swan_hybrid/run_hybrid.py",
+    "experiments/07_fourier_levels/levels.py"
+  ],
+  "notes": [
+    "The HTML is standalone; Python regeneration expects the existing repository modules and NumPy.",
+    "Experiment 08 is not required.",
+    "Manifest excludes its own checksum.",
+    "Matplotlib is optional for figure regeneration.",
+    "Worldbuilding-inspired fictional mechanisms are treated only as explicit toy models.",
+    "Mathematical and functional checks passed; browser layout was not rendered."
+  ],
+  "sources": {
+    "inspiration": "User-supplied MAGIC \u2014 REFERENCE FILE 01; document not redistributed.",
+    "mathematics": [
+      "https://dlmf.nist.gov/18.3",
+      "https://dlmf.nist.gov/14.2",
+      "https://dlmf.nist.gov/14.30"
+    ]
+  },
+  "files": [
+    {
+      "path": "experiments/09_spectral_crystals/README.md",
+      "bytes": 14418,
+      "sha256": "c6cb625fad9c791a8fa23cb6416e594d28bb237b2f70beb4d0c249395630c24a"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/audit_results.json",
+      "bytes": 5439,
+      "sha256": "28a4406ee07df56d61283ad2fe431afa0479994b6600cbf98b646461b00de751"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/audit_spectral.py",
+      "bytes": 17334,
+      "sha256": "26f19154554b2842ea37a2f139448effc5fcc2ce726f4acca6044a2728f3052c"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/build_lab.py",
+      "bytes": 1613,
+      "sha256": "9793ea7b4b91309a3327a91997f508de04bc49ca7168207851c4624645bb90f9"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/crystal_experiment.py",
+      "bytes": 28473,
+      "sha256": "fa1bb01e1de9b002bf44adb0e1413cb4d16c0622c576b00e2948c36fada9f26c"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/crystal_results.json",
+      "bytes": 1238859,
+      "sha256": "cb8192b117beccc8d9d636024735597d4d6bbeb6b9c809a4cddaacdbab486e06"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/delay_experiment.py",
+      "bytes": 15937,
+      "sha256": "2d90dd6d11597afd30e9fb0968b7527c0d3f0cb832d874fe6280811221ff6e7e"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/delay_results.json",
+      "bytes": 270863,
+      "sha256": "0fd0acbc72823dbbc0dea1d3cb52001a20d34ab6689b2cad933e6feeaff7b411"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/plot_crystals.py",
+      "bytes": 4964,
+      "sha256": "99821387ea086ed8e3f55396d84620af18859824dbf913718d3937ec9fd26df0"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/requirements.txt",
+      "bytes": 129,
+      "sha256": "cea528a5e8fb7c5c7fb29a9b07a691b2183e37286d3abdaa864d1550243f9500"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/tiling_modes.py",
+      "bytes": 4267,
+      "sha256": "47e10c509d9e1e05296400cac0149a38e66626ef96aa50556a66916e9ab8b590"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/tiling_results.json",
+      "bytes": 67970,
+      "sha256": "9feef09b9c464a5e35f20f75551a146ee25a555370251c4a37589359b28f16b1"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/validate_lab.js",
+      "bytes": 4661,
+      "sha256": "9155e4777dd723a4e8411c4a6c282ffd8aedbd7243909be740be4fd38b3a57fd"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/web_checks.json",
+      "bytes": 587,
+      "sha256": "3c410a21901c01dd6ee337be279e8101d83359c531603069c8dff34634e5cd74"
+    },
+    {
+      "path": "images/lab09_spectral_crystals.png",
+      "bytes": 251160,
+      "sha256": "3ecfbe64fb2cc7af76101150b39da1c6bc7142d8329e9951ada82be06e6b0ad9"
+    },
+    {
+      "path": "web/09_spectral_crystal_lab.html",
+      "bytes": 173637,
+      "sha256": "a8fdf26bfe5bd044ff5acc721b6cbd1d61e06350c7be54128fb9c012ba5b6f58"
+    }
+  ]
+}

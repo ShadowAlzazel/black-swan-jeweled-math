@@ -1,0 +1,13 @@
+{
+  "method": "Execution of the actual inline JavaScript in a minimal Node DOM fixture",
+  "crystal_control_cases": 48,
+  "all_coordinates_and_metrics_finite": true,
+  "rotation_and_relief_preserve_metrics": true,
+  "ring_equal_variance_and_different_energies": true,
+  "DFT_Parseval_and_Laplacian_identity": true,
+  "exact_regular_alias_blind_spot": true,
+  "delay_control_cases": 12,
+  "embedded_metrics_match_recorded_cases": true,
+  "browser_rendered": false,
+  "limitation": "Chromium executable unavailable in this workspace; CSS layout and browser rendering were not verified."
+}
