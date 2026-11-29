@@ -1,6 +1,6 @@
 # Roadmap
 
-Black Swan asks whether a satisfiability landscape can be reshaped so that its solutions stay fixed while the paths to them become easier to find. Seven experiments in, this page says what we now know, and what to explore next. Every item has a question, a method that reuses code already here, a prediction, and a test that would tell us we were wrong.
+Black Swan asks whether a satisfiability landscape can be reshaped so that its solutions stay fixed while the paths to them become easier to find. Nine experiments in, this page says what we now know, and what to explore next. Every item has a question, a method that reuses code already here, a prediction, and a test that would tell us we were wrong.
 
 Sizes: **S** is one sitting, **M** a few sessions, **L** a project. Tags follow the repository: **proven**, **open**, **observed**. If anything on this list ever looks like evidence that P = NP, the tripwire in [CLAUDE.md](CLAUDE.md) applies first.
 
@@ -15,6 +15,8 @@ Sizes: **S** is one sitting, **M** a few sessions, **L** a project. Tags follow 
 | 05 Counting jewels | Exact counting by contraction works, at about 2^width; width is ≈ 0.69 n for random formulas at the threshold (**observed**). Conditional-expectation starts cut search 2–9×. Count-preserving rewrites that add variables make search much harder. Every landscape method fails the XOR look-alike (**observed**). |
 | 06 Black swan hybrid | Exact XOR recognition inside CNF (Gaussian elimination, checkable 0 = 1 certificates) removes nearly all DPLL work on parity formulas. Every constant and tiling schedule matches a random order and its shuffled control (**observed**). Recovered and verified 2026-11-28. |
 | 07 Fourier levels | The look-alike's dip lies wholly on level 3, and no positive reweighting moves it (**proven**). Along a hint ladder (planted, two-hidden, deceptive, golden-hidden, XOR), Johnson's starts help only when level 1 carries a hint, and WalkSAT goes where the low levels point (**observed**). Tovey splitting pushes the hint to level 2. The golden ratio is the weighting that hides a planted solution from level 1 (**proven**). |
+| 08 Harmonic arclength | A lab so far (its package is still to come): a short or folded path can stand for an exponential number of flips, so arclength in a display plane is not work (**proven**). Its harmonic gap claims check numerically to n = 20,000 (**observed**). |
+| 09 Spectral crystals | Equal variance is not equal structure, on rings, tiling graphs and Legendre spheres (**proven** identities). Across 480 sphere assays no sampler wins every task (**observed**). Delayed clause memory beat fixed weights in every disagreeing pair of a small study, at every lag (**observed**). Bridge: a CNF's roughness is its mean Walsh level, highest for the XOR look-alike (**proven**). |
 
 The pattern so far: structure helps only when the formula itself has it (geometry, planted hints). Methods that read local hints fail on formulas without hints. Exact counting tells the truth about a landscape at a price set by its width.
 
@@ -72,6 +74,13 @@ Johnson's method fixes bits using the expected number of violated clauses (first
 * **How we would know otherwise:** a family with no low-level signal that local search still solves quickly.
 * **Literature first:** the planted look-alike is gauge-equivalent to a diluted three-spin ferromagnet with a glass transition (Franz, Mézard, Ricci-Tersenghi, Weigt and Zecchina 2001).
 * **Status:** the first pass is [Experiment 07](experiments/07_fourier_levels/README.md), with exact coefficients for any n and hints averaged over every solution. The prediction held for conditional-expectation starts along the ladder, but per formula on Experiment 03's set, h₁ tracks WalkSAT's work (ρ = −0.56) and not Johnson's gain. The definitional extension raises h₁ yet slows WalkSAT. What remains is the unplanted suite of R1: solution-averaged hints for unplanted formulas at the threshold.
+* **Roughness is not the separator:** Experiment 09's integration checks add the cube's Dirichlet energy, which is the mean level. It is 3 for XOR and 1.6–1.7 for every 3-SAT family tested, planted and golden-hidden alike, so the hint shares, not the roughness, track difficulty.
+
+### R16. Delayed clause memory at matched work (**S–M**)
+* **Background:** in Experiment 09's small paired study, positive clause memory never lost a disagreeing pair to fixed weights, at lags 0, 1, 4 and 16. No single lag was significant, and the batch was tiny (n ≤ 24, 128 flips).
+* **Method:** run that memory rule, Breakout-style weights and plain WalkSAT on the R1 suite and the hint ladder, matched by clause examinations rather than flips, with lags fixed in advance.
+* **Prediction:** memory helps against fixed weights, as adaptive weights did in Experiment 02, and the lag makes no difference.
+* **How we would know otherwise:** a lag-specific gain that survives a fresh, locked test.
 
 ## Later: geometry and pictures
 
@@ -117,6 +126,7 @@ Each is short and has a picture. Check Left to Solve for matching targets first.
 * The XOR look-alike: Experiment 05, now a required control (CLAUDE.md), with its algebraic side in Experiment 06's kernel.
 * Exact XOR recognition with contradiction certificates: Experiment 06.
 * The look-alike's energy polynomial as a signed weight enumerator of its dependencies: Experiment 07.
+* Roughness as the mean Walsh level, and the look-alike as the roughest 3-CNF landscape: Experiment 09's integration checks.
 
 Still open from [docs/FURTHER_EXPLORATIONS.md](docs/FURTHER_EXPLORATIONS.md): GUE-spaced samplers, 2-adic trees, plastic Rauzy fractals, survey propagation on Spectre factor graphs, and braid holonomy. They are not scheduled; each needs a falsifiable first test before it joins this list.
 
@@ -125,5 +135,5 @@ Still open from [docs/FURTHER_EXPLORATIONS.md](docs/FURTHER_EXPLORATIONS.md): GU
 1. R1, the tripwire harness and certified hard suite. Every later item is measured against it.
 2. R2 and R3: the energy jewels, as both picture and measurement.
 3. R4, R5 and R6, the search experiments, each run on R1 and the XOR look-alike.
-4. R7, R8 and R15 are cheap and can run alongside.
+4. R7, R8, R15 and R16 are cheap and can run alongside.
 5. R9–R14 as interest leads, with R13 coordinated with the Lemma Office.

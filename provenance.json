@@ -500,9 +500,167 @@
           "reason": "Identical to THIRD_PARTY_NOTICES.md."
         }
       ]
+    },
+    {
+      "source_archive": "black-swan-spectral-crystals-new-only.zip",
+      "archive_sha256": "5faa706a38492360d70b451653d42057d26f94ccf50e0676384ba3a5d1d5484c",
+      "destination": "repository root (new paths only: experiments/09_spectral_crystals, web, images)",
+      "file_count": 17,
+      "files": [
+        {
+          "path": "experiments/09_spectral_crystals/NEW_FILES.json",
+          "original_path": "experiments/09_spectral_crystals/NEW_FILES.json",
+          "size_bytes": 4326,
+          "sha256": "9238282ca35171254f7207e13294093de1d86d3129ffc0854c323e92b615ca02",
+          "repository_sha256": "9238282ca35171254f7207e13294093de1d86d3129ffc0854c323e92b615ca02"
+        },
+        {
+          "path": "experiments/09_spectral_crystals/README.md",
+          "original_path": "experiments/09_spectral_crystals/README.md",
+          "size_bytes": 14418,
+          "sha256": "c6cb625fad9c791a8fa23cb6416e594d28bb237b2f70beb4d0c249395630c24a",
+          "repository_sha256": "5f6369c9e685c50b4afa1e946adfd1f0d65204b1c8c2d54dcba59a6e44229c9f"
+        },
+        {
+          "path": "experiments/09_spectral_crystals/audit_results.json",
+          "original_path": "experiments/09_spectral_crystals/audit_results.json",
+          "size_bytes": 5439,
+          "sha256": "28a4406ee07df56d61283ad2fe431afa0479994b6600cbf98b646461b00de751",
+          "repository_sha256": "28a4406ee07df56d61283ad2fe431afa0479994b6600cbf98b646461b00de751"
+        },
+        {
+          "path": "experiments/09_spectral_crystals/audit_spectral.py",
+          "original_path": "experiments/09_spectral_crystals/audit_spectral.py",
+          "size_bytes": 17334,
+          "sha256": "26f19154554b2842ea37a2f139448effc5fcc2ce726f4acca6044a2728f3052c",
+          "repository_sha256": "26f19154554b2842ea37a2f139448effc5fcc2ce726f4acca6044a2728f3052c"
+        },
+        {
+          "path": "experiments/09_spectral_crystals/build_lab.py",
+          "original_path": "experiments/09_spectral_crystals/build_lab.py",
+          "size_bytes": 1613,
+          "sha256": "9793ea7b4b91309a3327a91997f508de04bc49ca7168207851c4624645bb90f9",
+          "repository_sha256": "9793ea7b4b91309a3327a91997f508de04bc49ca7168207851c4624645bb90f9"
+        },
+        {
+          "path": "experiments/09_spectral_crystals/crystal_experiment.py",
+          "original_path": "experiments/09_spectral_crystals/crystal_experiment.py",
+          "size_bytes": 28473,
+          "sha256": "fa1bb01e1de9b002bf44adb0e1413cb4d16c0622c576b00e2948c36fada9f26c",
+          "repository_sha256": "fa1bb01e1de9b002bf44adb0e1413cb4d16c0622c576b00e2948c36fada9f26c"
+        },
+        {
+          "path": "experiments/09_spectral_crystals/crystal_results.json",
+          "original_path": "experiments/09_spectral_crystals/crystal_results.json",
+          "size_bytes": 1238859,
+          "sha256": "cb8192b117beccc8d9d636024735597d4d6bbeb6b9c809a4cddaacdbab486e06",
+          "repository_sha256": "cb8192b117beccc8d9d636024735597d4d6bbeb6b9c809a4cddaacdbab486e06"
+        },
+        {
+          "path": "experiments/09_spectral_crystals/delay_experiment.py",
+          "original_path": "experiments/09_spectral_crystals/delay_experiment.py",
+          "size_bytes": 15937,
+          "sha256": "2d90dd6d11597afd30e9fb0968b7527c0d3f0cb832d874fe6280811221ff6e7e",
+          "repository_sha256": "2d90dd6d11597afd30e9fb0968b7527c0d3f0cb832d874fe6280811221ff6e7e"
+        },
+        {
+          "path": "experiments/09_spectral_crystals/delay_results.json",
+          "original_path": "experiments/09_spectral_crystals/delay_results.json",
+          "size_bytes": 270863,
+          "sha256": "0fd0acbc72823dbbc0dea1d3cb52001a20d34ab6689b2cad933e6feeaff7b411",
+          "repository_sha256": "0fd0acbc72823dbbc0dea1d3cb52001a20d34ab6689b2cad933e6feeaff7b411"
+        },
+        {
+          "path": "experiments/09_spectral_crystals/plot_crystals.py",
+          "original_path": "experiments/09_spectral_crystals/plot_crystals.py",
+          "size_bytes": 4964,
+          "sha256": "99821387ea086ed8e3f55396d84620af18859824dbf913718d3937ec9fd26df0",
+          "repository_sha256": "99821387ea086ed8e3f55396d84620af18859824dbf913718d3937ec9fd26df0"
+        },
+        {
+          "path": "experiments/09_spectral_crystals/requirements.txt",
+          "original_path": "experiments/09_spectral_crystals/requirements.txt",
+          "size_bytes": 129,
+          "sha256": "cea528a5e8fb7c5c7fb29a9b07a691b2183e37286d3abdaa864d1550243f9500",
+          "repository_sha256": "cea528a5e8fb7c5c7fb29a9b07a691b2183e37286d3abdaa864d1550243f9500"
+        },
+        {
+          "path": "experiments/09_spectral_crystals/tiling_modes.py",
+          "original_path": "experiments/09_spectral_crystals/tiling_modes.py",
+          "size_bytes": 4267,
+          "sha256": "47e10c509d9e1e05296400cac0149a38e66626ef96aa50556a66916e9ab8b590",
+          "repository_sha256": "47e10c509d9e1e05296400cac0149a38e66626ef96aa50556a66916e9ab8b590"
+        },
+        {
+          "path": "experiments/09_spectral_crystals/tiling_results.json",
+          "original_path": "experiments/09_spectral_crystals/tiling_results.json",
+          "size_bytes": 67970,
+          "sha256": "9feef09b9c464a5e35f20f75551a146ee25a555370251c4a37589359b28f16b1",
+          "repository_sha256": "9feef09b9c464a5e35f20f75551a146ee25a555370251c4a37589359b28f16b1"
+        },
+        {
+          "path": "experiments/09_spectral_crystals/validate_lab.js",
+          "original_path": "experiments/09_spectral_crystals/validate_lab.js",
+          "size_bytes": 4661,
+          "sha256": "9155e4777dd723a4e8411c4a6c282ffd8aedbd7243909be740be4fd38b3a57fd",
+          "repository_sha256": "9155e4777dd723a4e8411c4a6c282ffd8aedbd7243909be740be4fd38b3a57fd"
+        },
+        {
+          "path": "experiments/09_spectral_crystals/web_checks.json",
+          "original_path": "experiments/09_spectral_crystals/web_checks.json",
+          "size_bytes": 587,
+          "sha256": "3c410a21901c01dd6ee337be279e8101d83359c531603069c8dff34634e5cd74",
+          "repository_sha256": "3c410a21901c01dd6ee337be279e8101d83359c531603069c8dff34634e5cd74"
+        },
+        {
+          "path": "images/lab09_spectral_crystals.png",
+          "original_path": "images/lab09_spectral_crystals.png",
+          "size_bytes": 251160,
+          "sha256": "3ecfbe64fb2cc7af76101150b39da1c6bc7142d8329e9951ada82be06e6b0ad9",
+          "repository_sha256": "3ecfbe64fb2cc7af76101150b39da1c6bc7142d8329e9951ada82be06e6b0ad9"
+        },
+        {
+          "path": "web/09_spectral_crystal_lab.html",
+          "original_path": "web/09_spectral_crystal_lab.html",
+          "size_bytes": 173637,
+          "sha256": "a8fdf26bfe5bd044ff5acc721b6cbd1d61e06350c7be54128fb9c012ba5b6f58",
+          "repository_sha256": "a8fdf26bfe5bd044ff5acc721b6cbd1d61e06350c7be54128fb9c012ba5b6f58"
+        }
+      ],
+      "not_copied": [
+        {
+          "path": "MAGIC-REFERENCE-01.md (uploaded alongside)",
+          "reason": "Worldbuilding reference that inspired Experiment 09; not redistributed, as the package itself notes."
+        },
+        {
+          "path": "README.md and 09_spectral_crystal_lab.html (uploaded alongside)",
+          "reason": "Byte-identical to the archive's copies."
+        }
+      ]
+    },
+    {
+      "source_archive": "08_arclength_jewels.html (single-file upload)",
+      "archive_sha256": "8d3fcdbb7943be01fdc3ac92cdc81e98a785fb6c16cb26262d456ef47fc88ff5",
+      "destination": "web/08_arclength_jewels.html",
+      "file_count": 1,
+      "files": [
+        {
+          "path": "web/08_arclength_jewels.html",
+          "original_path": "08_arclength_jewels.html",
+          "size_bytes": 17812,
+          "sha256": "8d3fcdbb7943be01fdc3ac92cdc81e98a785fb6c16cb26262d456ef47fc88ff5",
+          "repository_sha256": "8d3fcdbb7943be01fdc3ac92cdc81e98a785fb6c16cb26262d456ef47fc88ff5"
+        }
+      ],
+      "not_copied": [
+        {
+          "path": "experiments/08_harmonic_arclength/README.md (linked from the lab)",
+          "reason": "The Experiment 08 package was not part of the upload; a note with checks of the lab stands in until it arrives."
+        }
+      ]
     }
   ],
-  "total_files": 66,
+  "total_files": 84,
   "modifications": [
     {
       "path": "experiments/03_golden_sweep/run_sweep.py",
@@ -551,6 +709,12 @@
       "reason": "Integration fix: neutral schedule for zero-variable inputs and empty clauses, which previously divided by zero. Results on the stored dataset are unchanged apart from timing fields.",
       "original_archive_sha256": "a5a692ff61e52ea64792c85499f92f8f13818f1ded70a0259413cc7bae7cc96c",
       "repository_sha256": "6371a4b87b753ebb741baf7d186e70b93dd910cd629e155ff3595cfe3bc5c277"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/README.md",
+      "reason": "Integration section appended (reproduction, browser check, independent checks C1-C7); the delivered sections are unchanged.",
+      "original_archive_sha256": "c6cb625fad9c791a8fa23cb6416e594d28bb237b2f70beb4d0c249395630c24a",
+      "repository_sha256": "5f6369c9e685c50b4afa1e946adfd1f0d65204b1c8c2d54dcba59a6e44229c9f"
     }
   ],
   "verification": {
@@ -570,7 +734,11 @@
         "Recovered hybrid: the XOR kernel solves Experiment 05's planted 3-XOR CNF instances 8/8 at every size to n = 400 with verified witnesses, and returns UNKNOWN on random 3-SAT.",
         "Recovered Feigenbaum centers agree with Experiment 04's through period 512 to within 5e-30.",
         "Experiment 07: closed-form Walsh coefficients equal a Walsh-Hadamard transform exactly on 11 formula families and rewrites; sphere averages and the XOR energy polynomial equal enumeration; the XOR polynomial equals exact contraction on 32 systems; a clean rerun reproduces levels_results.json apart from timing fields.",
-        "Gelfand-Graev weights (docs/gelfand_graev_check.py, about 1 s): Lemma 14.33 and Proposition 14.34 hold on GL_2(F_q) for q = 2, 3, 5, 7; the proof's degree formula fails exactly on labels (X - a)^2, and the corrected weights sum to 1 for N <= 16."
+        "Gelfand-Graev weights (docs/gelfand_graev_check.py, about 1 s): Lemma 14.33 and Proposition 14.34 hold on GL_2(F_q) for q = 2, 3, 5, 7; the proof's degree formula fails exactly on labels (X - a)^2, and the corrected weights sum to 1 for N <= 16.",
+        "Experiment 09: with NumPy 2.5.3 in a clean copy at b03469c, delay_results.json and web_checks.json regenerate byte-identically; crystal, tiling and audit results and the lab's embedded data agree to within 8e-13; the lab's code is identical.",
+        "Experiment 09: integration_checks.py passes C1-C7 (surfaces, tables, tiling eigenvalues, Legendre identities to 40 digits, delay recount with exact paired tests, the cube-Laplacian bridge to Experiment 07, one-sided caps).",
+        "Experiment 09 and 08 labs: Chromium at 1200 and 390 px, every control setting, no console errors, no horizontal overflow, no NaN.",
+        "Experiment 08 lab: check_lab08.py confirms the harmonic split to n = 20,000, the recorded walk and its stored arclengths (within 2e-12)."
       ]
     }
   },
@@ -645,6 +813,41 @@
       "path": "experiments/07_fourier_levels/levels_results.json",
       "reason": "Experiment 07 results (seeded; only timing fields vary between runs).",
       "repository_sha256": "c759ba5ac807a2d540da7c1da0075b54f604abfb65eee3ccb089747f5377b497"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/integration_checks.py",
+      "reason": "Independent checks run when Experiment 09 was integrated: surfaces and refits, tables, tiling eigenvalues, Legendre identities, paired tests on the delay table, the bridge to Experiment 07, one-sided caps.",
+      "repository_sha256": "1536a8ec0d3e70d67188c342c5f08461b9a43287eeffab6c3e09841136621bf2"
+    },
+    {
+      "path": "experiments/09_spectral_crystals/integration_checks.json",
+      "reason": "Output of integration_checks.py.",
+      "repository_sha256": "fffa2e34440efa4a41265c71878bcbae9bc77d1a919550bfc5d78b8b68af7157"
+    },
+    {
+      "path": "experiments/08_harmonic_arclength/README.md",
+      "reason": "What the arclength lab shows and the checks run on it, standing in until the Experiment 08 package arrives.",
+      "repository_sha256": "0fddd86ddec56fffa11d2b6b41bd0d578e148b94fd9e82633e6772f11f526612"
+    },
+    {
+      "path": "experiments/08_harmonic_arclength/check_lab08.py",
+      "reason": "Checks of the arclength lab: harmonic split, the recorded walk, stored arclengths.",
+      "repository_sha256": "e9811ae36e654af121309f72e07c48bc5eed2094b8dc505e0be85f2a9bfb74fe"
+    },
+    {
+      "path": "experiments/08_harmonic_arclength/check_lab08.json",
+      "reason": "Output of check_lab08.py.",
+      "repository_sha256": "44e3949c6c1747f3e0cec8e2543ffcf082dbecdd9eb3bd56feaf75163b8d36a8"
+    },
+    {
+      "path": "images/lab08_arclength_jewels.jpg",
+      "reason": "Screenshot of web/08_arclength_jewels.html for the journey page (make_site_images.js).",
+      "repository_sha256": "d14e8727f8cb4eb16e7ba160d3dadccf62842b1d840da26688b833d0ecb4ad4e"
+    },
+    {
+      "path": "images/lab09_crystal_lab.jpg",
+      "reason": "Screenshot of web/09_spectral_crystal_lab.html for the journey page (make_site_images.js).",
+      "repository_sha256": "23ffc3613df234c8fc10cdff7433528f2f4a3742d26787970b4d9398bb41b76d"
     }
   ]
 }

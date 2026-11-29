@@ -8,7 +8,7 @@ The central question is visual and computational: **can we reshape an energy lan
 
 Open [web/index.html](web/index.html) in a browser. Everything runs locally, including the controls; no server, account, or API key is required.
 
-The same journey is also a web page: [`index.html`](index.html) at the repository root walks through all four experiments with pictures of each lab, every claim tagged proven, open, or observed. With GitHub Pages turned on for this repository (Settings → Pages → Deploy from a branch → `main`, `/ (root)`), it is served at https://shadowalzazel.github.io/black-swan-jeweled-math/ and the labs at `/web/`. `.nojekyll` keeps Pages from running Jekyll. `node make_site_images.js` redraws the page's screenshots and `images/social_card.png` (needs Playwright).
+The same journey is also a web page: [`index.html`](index.html) at the repository root walks through every experiment with pictures of each lab, every claim tagged proven, open, or observed. With GitHub Pages turned on for this repository (Settings → Pages → Deploy from a branch → `main`, `/ (root)`), it is served at https://shadowalzazel.github.io/black-swan-jeweled-math/ and the labs at `/web/`. `.nojekyll` keeps Pages from running Jekyll. `node make_site_images.js` redraws the page's screenshots and `images/social_card.png` (needs Playwright).
 
 | Explorer | What to try |
 | --- | --- |
@@ -31,6 +31,8 @@ experiments/
   05_counting_jewels/  Exact counting by contraction, deterministic starts, count-preserving rewrites, XOR look-alike
   06_black_swan_hybrid/ Recovered hybrid: exact XOR recognition, creative guidance, complete DPLL
   07_fourier_levels/   Older experiments redone through the Fourier levels of the energy
+  08_harmonic_arclength/ Checks of the arclength lab (the Experiment 08 package is still to come)
+  09_spectral_crystals/ Equal roughness, different structure: crystals, sampling, delayed memory
 archive/              Recovered material kept byte-for-byte, with its review
 index.html            GitHub Pages front page (the journey)
 images/               Lab screenshots and the social card used by index.html
@@ -80,6 +82,12 @@ python experiments/05_counting_jewels/run_search.py
 python experiments/06_black_swan_hybrid/run_hybrid.py
 python experiments/06_black_swan_hybrid/audit_hybrid.py
 python experiments/07_fourier_levels/run_levels.py
+python experiments/08_harmonic_arclength/check_lab08.py
+python experiments/09_spectral_crystals/crystal_experiment.py
+python experiments/09_spectral_crystals/delay_experiment.py
+python experiments/09_spectral_crystals/tiling_modes.py
+python experiments/09_spectral_crystals/audit_spectral.py
+python experiments/09_spectral_crystals/integration_checks.py
 ```
 
 These commands regenerate results next to their scripts. To redraw the hat substitution from the retained authors' source, use Node.js:
@@ -129,6 +137,8 @@ Experiment 06, recovered from an unfinished run and verified on 2026-11-28, adds
 A representation-theory aside, [weights from idempotents](docs/IDEMPOTENT_WEIGHTS.md), checks a Gelfand–Graev weights lemma and proposition on GL₂(F_q). It corrects one degree formula in the proof and finds the same positivity in Experiment 05's energy distribution and in the Fourier levels of a landscape.
 
 Experiment 07 redoes the search and counting tests through those Fourier levels. The XOR look-alike's whole dip sits on level 3, where no clause weighting can move it. Johnson's starts help exactly when the level-1 hint is positive. WalkSAT goes where the low levels point. Tovey splitting pushes the hint up to level 2, and the golden ratio turns out to be the clause weighting that hides a planted solution from level 1. The look-alike's energy polynomial is an exact signed weight enumerator. Read [the Experiment 07 report](experiments/07_fourier_levels/README.md).
+
+Experiments 08 and 09 ask what a measurement can see. The arclength lab shows that a short or folded path can stand for a long computation. The spectral crystals hold roughness fixed and change structure, on rings, tiling graphs and spheres, then test samplers and delayed clause memory. On the Boolean cube the same idea is a formula's mean Fourier level. The XOR look-alike is the roughest 3-CNF landscape possible, while planted, golden-hidden and random 3-SAT are about equally rough and very differently hard. See [Experiment 08's lab checks](experiments/08_harmonic_arclength/README.md) and [the Experiment 09 report](experiments/09_spectral_crystals/README.md).
 
 ## Related journey
 

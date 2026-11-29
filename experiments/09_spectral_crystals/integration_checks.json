@@ -1,0 +1,282 @@
+{
+  "C1_surfaces_and_refits": {
+    "cases": 48,
+    "max_surface_error_mm": 2.389199948993337e-13,
+    "max_center_difference_mm": 1.9776646976006955e-13,
+    "max_radius_difference_mm": 7.105427357601002e-15,
+    "max_radial_sd_difference_mm": 3.3306690738754696e-15,
+    "ok": true
+  },
+  "C2_tables": {
+    "main_study": {
+      "12": {
+        "latitude_longitude": {
+          "shapes": 32,
+          "mean_abs_error": 0.1789,
+          "readme": 0.179
+        },
+        "fibonacci": {
+          "shapes": 32,
+          "mean_abs_error": 0.1557,
+          "readme": 0.156
+        },
+        "random": {
+          "shapes": 32,
+          "mean_abs_error": 0.14,
+          "readme": 0.14
+        },
+        "adaptive_observed": {
+          "shapes": 32,
+          "mean_abs_error": 0.1273,
+          "readme": 0.127
+        }
+      },
+      "40": {
+        "latitude_longitude": {
+          "shapes": 32,
+          "mean_abs_error": 0.0806,
+          "readme": 0.081
+        },
+        "fibonacci": {
+          "shapes": 32,
+          "mean_abs_error": 0.0593,
+          "readme": 0.059
+        },
+        "random": {
+          "shapes": 32,
+          "mean_abs_error": 0.0766,
+          "readme": 0.077
+        },
+        "adaptive_observed": {
+          "shapes": 32,
+          "mean_abs_error": 0.0806,
+          "readme": 0.081
+        }
+      },
+      "200": {
+        "latitude_longitude": {
+          "shapes": 32,
+          "mean_abs_error": 0.025,
+          "readme": 0.025
+        },
+        "fibonacci": {
+          "shapes": 32,
+          "mean_abs_error": 0.0198,
+          "readme": 0.02
+        },
+        "random": {
+          "shapes": 32,
+          "mean_abs_error": 0.0378,
+          "readme": 0.038
+        },
+        "adaptive_observed": {
+          "shapes": 32,
+          "mean_abs_error": 0.0693,
+          "readme": 0.069
+        }
+      }
+    },
+    "odd_control_12_points": {
+      "degree 3, latitude_longitude": {
+        "mean_center_error_mm": 0.8511,
+        "readme": 0.851
+      },
+      "degree 13, latitude_longitude": {
+        "mean_center_error_mm": 1.5282,
+        "readme": 1.528
+      },
+      "degree 3, fibonacci": {
+        "mean_center_error_mm": 0.3554,
+        "readme": 0.355
+      },
+      "degree 13, fibonacci": {
+        "mean_center_error_mm": 0.8725,
+        "readme": 0.872
+      }
+    },
+    "assays": 480,
+    "mismatches": [],
+    "ok": true
+  },
+  "C3_tiling_ratios": {
+    "hat": {
+      "vertices": 169,
+      "components": 1,
+      "lambda_low": 0.07263300060637222,
+      "lambda_high": 8.610173554747073,
+      "ratio": 118.54,
+      "readme": 118.54
+    },
+    "pinwheel": {
+      "vertices": 625,
+      "components": 1,
+      "lambda_low": 0.00311447320974898,
+      "lambda_high": 6.725627982098832,
+      "ratio": 2159.48,
+      "readme": 2159.48
+    },
+    "square": {
+      "vertices": 169,
+      "components": 1,
+      "lambda_low": 0.058116365147894915,
+      "lambda_high": 7.883767269704208,
+      "ratio": 135.65,
+      "readme": 135.65
+    },
+    "ok": true
+  },
+  "C4_legendre_identities": {
+    "2": {
+      "mean": -8.765879085311206e-45,
+      "variance": 1.0,
+      "gradient_energy": 6.0,
+      "ell(ell+1)": 6
+    },
+    "3": {
+      "mean": 0.0,
+      "variance": 1.0,
+      "gradient_energy": 12.0,
+      "ell(ell+1)": 12
+    },
+    "6": {
+      "mean": -1.0082458757349034e-44,
+      "variance": 1.0,
+      "gradient_energy": 42.0,
+      "ell(ell+1)": 42
+    },
+    "12": {
+      "mean": -2.496378148173263e-44,
+      "variance": 1.0,
+      "gradient_energy": 156.0,
+      "ell(ell+1)": 156
+    },
+    "13": {
+      "mean": 0.0,
+      "variance": 1.0,
+      "gradient_energy": 182.0,
+      "ell(ell+1)": 182
+    },
+    "24": {
+      "mean": -3.3050589339260556e-44,
+      "variance": 1.0,
+      "gradient_energy": 600.0,
+      "ell(ell+1)": 600
+    },
+    "ok": true
+  },
+  "C5_delay_table": {
+    "SAT_counts": {
+      "unit_weights": 13,
+      "memory_lag_0": 17,
+      "memory_lag_1": 19,
+      "memory_lag_4": 17,
+      "memory_lag_16": 20
+    },
+    "readme": {
+      "unit_weights": 13,
+      "memory_lag_0": 17,
+      "memory_lag_1": 19,
+      "memory_lag_4": 17,
+      "memory_lag_16": 20
+    },
+    "counts_match": true,
+    "paired_tests_against_unit_weights": {
+      "memory_lag_0": {
+        "solved_only_with_memory": 4,
+        "solved_only_with_unit_weights": 0,
+        "exact_McNemar_p_two_sided": 0.125
+      },
+      "memory_lag_1": {
+        "solved_only_with_memory": 6,
+        "solved_only_with_unit_weights": 0,
+        "exact_McNemar_p_two_sided": 0.0312
+      },
+      "memory_lag_4": {
+        "solved_only_with_memory": 4,
+        "solved_only_with_unit_weights": 0,
+        "exact_McNemar_p_two_sided": 0.125
+      },
+      "memory_lag_16": {
+        "solved_only_with_memory": 7,
+        "solved_only_with_unit_weights": 0,
+        "exact_McNemar_p_two_sided": 0.0156
+      }
+    },
+    "note": "Each memory configuration is tested once against unit weights on the same 26 (formula, start) pairs; with four comparisons, a Bonferroni threshold would be 0.0125.",
+    "discordant_pairs_all_memory_configurations": {
+      "memory_only": 21,
+      "unit_only": 0
+    }
+  },
+  "C6_bridge_to_experiment07": {
+    "identity": "sum over cube edges of (E(x) - E(x xor e_i))^2 = 2^n * sum_S 2|S| Ehat(S)^2",
+    "brute_force_check_n10": {
+      "J": 12544.0,
+      "predicted": 12544.0,
+      "abs_error": 0.0
+    },
+    "mean_spectral_level_n200": {
+      "planted (q = 1)": 1.6372,
+      "golden-hidden (q = 1/phi)": 1.734,
+      "two-hidden": 1.7151,
+      "random 3-SAT, alpha = 4.26": 1.7112,
+      "planted 3-XOR": 3.0
+    },
+    "ok": true
+  },
+  "C7_one_sided_caps": {
+    "true_radius_mm": 50.0,
+    "rows": [
+      {
+        "cap_half_angle_deg": 30,
+        "radial_noise_mm": 0.1,
+        "points": 130,
+        "trials": 200,
+        "mean_fitted_radius_mm": 49.9,
+        "mean_center_shift_toward_cap_mm": 0.109
+      },
+      {
+        "cap_half_angle_deg": 30,
+        "radial_noise_mm": 0.5,
+        "points": 130,
+        "trials": 200,
+        "mean_fitted_radius_mm": 47.367,
+        "mean_center_shift_toward_cap_mm": 2.833
+      },
+      {
+        "cap_half_angle_deg": 45,
+        "radial_noise_mm": 0.1,
+        "points": 130,
+        "trials": 200,
+        "mean_fitted_radius_mm": 49.981,
+        "mean_center_shift_toward_cap_mm": 0.021
+      },
+      {
+        "cap_half_angle_deg": 45,
+        "radial_noise_mm": 0.5,
+        "points": 130,
+        "trials": 200,
+        "mean_fitted_radius_mm": 49.453,
+        "mean_center_shift_toward_cap_mm": 0.65
+      },
+      {
+        "cap_half_angle_deg": 60,
+        "radial_noise_mm": 0.1,
+        "points": 130,
+        "trials": 200,
+        "mean_fitted_radius_mm": 49.996,
+        "mean_center_shift_toward_cap_mm": 0.006
+      },
+      {
+        "cap_half_angle_deg": 60,
+        "radial_noise_mm": 0.5,
+        "points": 130,
+        "trials": 200,
+        "mean_fitted_radius_mm": 49.856,
+        "mean_center_shift_toward_cap_mm": 0.188
+      }
+    ],
+    "all_read_small": true,
+    "note": "The algebraic fit with an RMS radius reads one-sided caps small, the known short-arc bias of algebraic fits; the reference's example reads large."
+  }
+}

@@ -162,3 +162,24 @@ Primary mathematical references:
 * Existing saved tiling adjacency: `experiments/03_golden_sweep/tiling_templates.json`; the original hat substitution's attribution and retained BSD-3-Clause license remain in the repository's third-party notices. Only new analysis and results are included in this update.
 
 **Open:** whether these spectra or memory policies can improve inference/search on substantially harder, independently chosen inputs at matched total work. This experiment supplies no P = NP result, no physical theory of magic, and no universal surface certificate.
+
+## Integration checks (2026-11-29)
+
+This section was added when the package was merged into the repository. The sections above are as delivered.
+
+* **Reproduction.** The package records NumPy 2.3.5; the scripts were run with 2.5.3 in a clean copy of the repository at `b03469c`. All six ran in about five seconds in total.
+  * `delay_results.json` and `web_checks.json` came out byte-identical.
+  * The crystal, tiling and audit results differ only by floating-point roundoff, at most 8 × 10⁻¹³ absolute.
+  * The lab's code is identical, and its embedded data differs by at most 1.5 × 10⁻¹³.
+* **Browser rendering**, which the package could not test. In Chromium at 1200 px and 390 px, all 27 control settings render with no console errors, no horizontal overflow and no NaN.
+* **Independent checks.** All seven checks in `integration_checks.py` (output `integration_checks.json`) pass.
+  * **C1.** Every stored sample point of the 48 recorded cases lies on its surface. The check uses NumPy's Legendre class rather than the package's recurrence, and the error is at most 2.4 × 10⁻¹³ mm. A refit by normal equations agrees with the stored centres and radii.
+  * **C2.** Both error tables re-aggregate exactly from the 384 + 96 per-assay records.
+  * **C3.** The tiling ratios 118.54, 2159.48 and 135.65 follow from the Laplacian eigenvalues.
+  * **C4.** Mean 0, variance 1 and gradient energy ℓ(ℓ + 1) hold to 40 digits for ℓ = 2, 3, 6, 12, 13 and 24.
+  * **C5.** The delay table recounts exactly. Paired by formula and start, every discordant pair favours memory: 4–0 at lag 0, 6–0 at lag 1, 4–0 at lag 4 and 7–0 at lag 16 (exact McNemar p = 0.125, 0.031, 0.125 and 0.016). None survives a Bonferroni correction for four comparisons (0.0125), and the lags cannot be told apart. The direction, memory over fixed weights, matches Experiment 02's adaptive weights (**observed**).
+  * **C6, a bridge to Experiment 07.**
+    * On the cube {0,1}ⁿ, the Walsh characters are the graph Laplacian's eigenvectors, with eigenvalue 2|S|. So a CNF energy's Dirichlet energy is 2ⁿ Σ_S 2|S| Ê(S)² (**proven**; checked by brute force at n = 10).
+    * Its mean level, the Dirichlet energy divided by twice the variance, is at most 3 for 3-CNF, with equality exactly when all variance sits on level 3. The XOR look-alike attains it, so it is the roughest 3-CNF landscape for its variance (**proven**).
+    * Planted, golden-hidden, two-hidden and random 3-SAT all sit near 1.6–1.7 (**observed**, n = 200). Their roughness is about equal and their difficulty is very different. Section 1's lesson about crystals holds for SAT landscapes too: equal roughness does not mean equal structure. Experiment 07's hint shares are what separate these families.
+  * **C7.** The reference's one-sided-cap example reads large. With the same algebraic fit and an RMS radius, simulated caps read small, from 49.996 mm down to 47.37 mm on a 50 mm sphere, with the centre pulled toward the cap. This is the known short-arc bias of algebraic fits (**observed**, 200 trials per setting).
