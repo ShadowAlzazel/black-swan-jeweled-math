@@ -31,7 +31,7 @@ async function setLab06(page, cfg) {
   const page = await browser.newPage({ viewport: { width: 1200, height: 800 }, deviceScaleFactor: 1, colorScheme: 'light' });
   const jpeg = { type: 'jpeg', quality: 82 };
 
-  // Labs 01-05 and 07-09: the top of each page.
+  // Labs 01-05 and 07-10: the top of each page.
   const labs = [
     ['01_3sat_jewel.html', 'lab01_3sat_jewel.jpg'],
     ['02_quasicrystal_lab.html', 'lab02_quasicrystal.jpg'],
@@ -41,6 +41,7 @@ async function setLab06(page, cfg) {
     ['07_energy_jewels.html', 'lab07_energy_jewels.jpg'],
     ['08_arclength_jewels.html', 'lab08_arclength_jewels.jpg'],
     ['09_spectral_crystal_lab.html', 'lab09_crystal_lab.jpg'],
+    ['10_boundaries_shadows_lab.html', 'lab10_boundaries_lab.jpg'],
   ];
   for (const [file, out] of labs) {
     await page.goto(url(file));

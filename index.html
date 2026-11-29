@@ -131,7 +131,7 @@ footer { font-family: var(--font-display); font-size: 0.85rem; color: var(--mute
     <li><a href="#feigenbaum"><span class="n">7</span><span>Feigenbaum by eigenvalue</span></a></li>
     <li><a href="#callbacks"><span class="n">8</span><span>Callbacks and next steps</span></a></li>
     <li><a href="#counting"><span class="n">9</span><span>Counting jewels</span></a></li>
-    <li><a href="#crystals"><span class="n">10</span><span>Paths and crystals</span></a></li>
+    <li><a href="#crystals"><span class="n">10</span><span>Paths, crystals, boundaries</span></a></li>
     <li><a href="#where"><span class="n">11</span><span>Where this leaves us</span></a></li>
     <li><a href="#appendix"><span class="n">12</span><span>Appendix: labs, code, reproduction</span></a></li>
   </ol>
@@ -173,7 +173,7 @@ footer { font-family: var(--font-display); font-size: 0.85rem; color: var(--mute
   <li><a href="#feigenbaum">Feigenbaum by eigenvalue</a></li>
   <li><a href="#callbacks">Callbacks and next steps</a></li>
   <li><a href="#counting">Counting jewels</a></li>
-  <li><a href="#crystals">Paths and crystals</a></li>
+  <li><a href="#crystals">Paths, crystals, boundaries</a></li>
   <li><a href="#where">Where this leaves us</a></li>
   <li><a href="#appendix">Appendix: labs, code, reproduction</a></li>
 </ol>
@@ -295,7 +295,7 @@ footer { font-family: var(--font-display); font-size: 0.85rem; color: var(--mute
   <li>Experiment 07 redoes these tests through the Fourier levels of the energy. The look-alike's whole dip lies on level 3, and no positive clause weighting can move it (<span class="tag tag-proven">Proven</span>). Johnson's starts help exactly when level 1 carries a hint, and WalkSAT goes where the low levels point: toward the planted solution, away from it, or nowhere (<span class="tag tag-observed">Observed</span>). The golden ratio appears as the clause weighting q = 1/φ that hides a planted solution from level 1 (<span class="tag tag-proven">Proven</span>).</li>
 </ul>
 
-<h2 id="crystals"><span class="num">10</span>Paths and crystals</h2>
+<h2 id="crystals"><span class="num">10</span>Paths, crystals, boundaries</h2>
 <p>Two later labs ask what a measurement can see. A path can be short and still stand for a long computation. A crystal can match another's measured roughness exactly and still hide a different structure.</p>
 <figure class="fig"><a href="web/08_arclength_jewels.html"><img src="images/lab08_arclength_jewels.jpg" alt="The arclength jewels lab: a path on a line and its image under the exponential map, with harmonic gaps marked" loading="lazy"></a><figcaption>Lab 08: harmonic gaps along a line, wrapped onto a circle by the exponential map. The marks keep their order; the drawing does not show the work.</figcaption></figure>
 <ul>
@@ -308,6 +308,13 @@ footer { font-family: var(--font-display); font-size: 0.85rem; color: var(--mute
   <li>Sampling matters. Twelve equally spaced points see nothing of a twelvefold corrugation (<span class="tag tag-proven">Proven</span>). Across 480 assays no sampler wins every task, and adaptive sampling finds extremes but biases the roughness estimate (<span class="tag tag-observed">Observed</span>).</li>
   <li>Delayed clause memory: in a small paired study, every pair of runs that disagreed went memory's way, at every lag tried (21 to 0, summed over four lags). No single lag is significant on its own (<span class="tag tag-observed">Observed</span>).</li>
   <li>Back to SAT. The Walsh characters are the cube's Laplacian modes, so a formula's roughness is its mean Fourier level. The XOR look-alike is the roughest 3-CNF landscape there can be (<span class="tag tag-proven">Proven</span>). Planted, golden-hidden and random 3-SAT have nearly equal roughness and very different difficulty (<span class="tag tag-observed">Observed</span>).</li>
+</ul>
+<figure class="fig"><a href="web/10_boundaries_shadows_lab.html"><img src="images/lab10_boundaries_lab.jpg" alt="The boundaries and shadows lab: a cut sweeping through a strip formula's clause graph, with the size of its boundary table under three orders" loading="lazy"></a><figcaption>Lab 10: one 32-variable formula swept in three orders. Only the live boundary is remembered, with an exact count for each of its assignments.</figcaption></figure>
+<ul>
+  <li>Count the interior, keep the boundary. Two partial assignments that agree on the boundary can be merged by adding their counts (<span class="tag tag-proven">Proven</span>). A 4 × 8 strip has 18,433,336 solutions and needs only 16 table entries in row order, 256 in column order and more than 4,096 in a random order; a 128-variable strip counts 517,543,690,761,400,270,032,654,187 (<span class="tag tag-observed">Observed</span>, rechecked by Experiment 05's contraction).</li>
+  <li>What cannot be forgotten: two boundary messages with the same total, histogram and Fourier power glue to 1 and 0 (<span class="tag tag-proven">Proven</span>). A summary that forgets labels cannot support composition.</li>
+  <li>Shadows need objects. Among all 69,885 subsets of ℤ₈, ℤ₁₂ and ℤ₁₆, cheap filters reject 527 proposed signatures and 47 more survive them unrealized; spectral and tiling sets agree everywhere tested (<span class="tag tag-observed">Observed</span>; Fuglede is already known for these groups).</li>
+  <li>The Spectre seam rule's arc matrix has dominant root 2 + √5 = φ³, which explains the Fibonacci boundary terms in the Lemma Office's star-triple counts (<span class="tag tag-proven">Proven</span> for the given rule).</li>
 </ul>
 
 <h2 id="where"><span class="num">11</span>Where this leaves us</h2>
@@ -332,6 +339,7 @@ footer { font-family: var(--font-display); font-size: 0.85rem; color: var(--mute
   <li><a class="lab-link" href="web/07_energy_jewels.html">Energy jewels</a></li>
   <li><a class="lab-link" href="web/08_arclength_jewels.html">Arclength jewels</a></li>
   <li><a class="lab-link" href="web/09_spectral_crystal_lab.html">Spectral crystals</a></li>
+  <li><a class="lab-link" href="web/10_boundaries_shadows_lab.html">Boundaries and shadows</a></li>
 </ol>
 <h3>Reports</h3>
 <ul>
@@ -344,6 +352,7 @@ footer { font-family: var(--font-display); font-size: 0.85rem; color: var(--mute
   <li><a href="https://github.com/ShadowAlzazel/black-swan-jeweled-math/blob/main/experiments/07_fourier_levels/README.md">Experiment 07: Fourier levels and the hint ladder</a></li>
   <li><a href="https://github.com/ShadowAlzazel/black-swan-jeweled-math/blob/main/experiments/08_harmonic_arclength/README.md">Experiment 08: harmonic arclength (the lab and its checks)</a></li>
   <li><a href="https://github.com/ShadowAlzazel/black-swan-jeweled-math/blob/main/experiments/09_spectral_crystals/README.md">Experiment 09: spectral crystals, sampling and delayed memory</a></li>
+  <li><a href="https://github.com/ShadowAlzazel/black-swan-jeweled-math/blob/main/experiments/10_boundaries_shadows/README.md">Experiment 10: boundaries, shadows and realizability</a></li>
   <li><a href="https://github.com/ShadowAlzazel/black-swan-jeweled-math/blob/main/docs/ANGLES_FROM_THE_DISCRETE_LOG_PAPER.md">Angles from the discrete-log paper</a></li>
   <li><a href="https://github.com/ShadowAlzazel/black-swan-jeweled-math/blob/main/docs/CALLBACKS_AND_NEXT_STEPS.md">Callbacks and next steps</a></li>
   <li><a href="https://github.com/ShadowAlzazel/black-swan-jeweled-math/blob/main/docs/IDEMPOTENT_WEIGHTS.md">Weights from idempotents: a Gelfand–Graev check</a></li>

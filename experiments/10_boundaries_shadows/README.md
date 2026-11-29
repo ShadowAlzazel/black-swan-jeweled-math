@@ -155,3 +155,21 @@ Sources and context:
 * Fang & Fox, [Spectre journey](https://github.com/ShadowAlzazel/Fang-and-Fox-Lemma-Office/blob/7702293d32f46f7edfe7c1bd4a0141ae105f972a/results/spectre/JOURNEY.md), proposed seam forms and boundary substitution, observed/proven distinctions.
 * Fang & Fox, [Fuglede journey](https://github.com/ShadowAlzazel/Fang-and-Fox-Lemma-Office/blob/7702293d32f46f7edfe7c1bd4a0141ae105f972a/results/fuglede-dim1/JOURNEY.md), exact shadows, realizability and fibre/coset arguments.
 * Markov and Shi, [Simulating quantum computation by contracting tensor networks](https://arxiv.org/abs/quant-ph/0511069), SIAM J. Comput. 38 (2008): classical context for exponential dependence on graph width. Its treewidth setting and this experiment's linear frontier parameter should not be conflated.
+
+## Integration checks (2026-11-29)
+
+This section was added when the package was merged into the repository. The sections above are as delivered.
+
+* **Reproduction.** In a clean copy of the repository at `884a9f3`, all six scripts ran in about three seconds. Every result file, `web_checks.json` and the lab came out byte-identical.
+* **Browser rendering**, which the package could not test. In Chromium at 1200 px and 390 px, all 13 control settings render with no console errors, no horizontal overflow and no NaN.
+* **Independent checks.** `integration_checks.py` writes `integration_checks.json`, and every check passes.
+  * **B1.** Each formula was recounted by Experiment 05's exact contraction, which uses a different elimination order, modular arithmetic and Chinese remaindering. Every completed boundary count agrees, up to 517,543,690,761,400,270,032,654,187 solutions on the 128-variable strip. All 49 recorded witnesses satisfy their clauses, and Experiment 06's DPLL confirms the three UNSAT formulas. Every formula was completed by at least one of its three orders.
+  * **B2, frontier against elimination width** (**observed**). On long strips the row sweep beats Experiment 05's elimination heuristic: frontier 8 against width 13 at 128 variables, and 6 against 9 at 96. On the hat and pinwheel patches it is the other way round: the heuristic reaches 5–10 where the coordinate sweeps reach 7–13. On every strip and patch a random order gives the largest frontier, ties aside, up to 71. The two parameters are different (pathwidth-like and treewidth-like), and both conventions can differ by one; the gaps above are larger than that.
+  * **S1.** The shadow census was rebuilt from discrete Fourier transforms instead of polynomial division, testing zeros with a 10⁻⁹ threshold. It gives 16, 57 and 57 realized pairs for ℤ₈, ℤ₁₂ and ℤ₁₆, as recorded.
+  * **S2.** Spectrality (maximum clique of the shadow graph) and translation tiling (exact cover) were tested with separate code on all 255 subsets of ℤ₈, all 4,095 of ℤ₁₂ and 3,000 seeded subsets of ℤ₁₆. They agree on every one: 59, 284 and 39 sets are both spectral and tiles.
+  * **S3.** In ℤ₁₂, all 16 three-element sets with the order-6 zero also have the order-3 zero. In ℤ₈, none of the 28 pairs has an empty shadow, and no order is shared by all of them. The prime-power and uncertainty filters reject no realized pair.
+  * **A1.** Exact characteristic polynomials (Faddeev–LeVerrier) give (q + 1)(q² − 4q − 1) and q² − 8q + 1, and the product with q − 1 is q⁵ − 13q⁴ + 44q³ − 28q² − 5q + 1. Reversed, that is Fang & Fox's denominator (1 − x)(1 − 8x + x²)(1 − 4x − x²). The dominant arc root is 2 + √5 = φ³.
+  * **G1.** The two left messages agree in total, histogram and power spectrum, and glue to 1 and 0.
+* **Connections to earlier experiments.**
+  * The frontier table is Experiment 05's exact contraction with a linear order. Experiment 05's widths decide when it is cheap, and the R1 warning applies: random threshold formulas have width about 0.69 n.
+  * The gluing collision is the boundary form of a lesson seen twice before. Experiment 09's crystals showed that equal variance hides structure, and Experiment 07 found that a full-rank XOR system has the energy histogram of independent coins. Summaries that forget labels cannot support composition.

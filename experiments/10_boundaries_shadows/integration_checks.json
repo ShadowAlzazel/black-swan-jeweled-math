@@ -1,0 +1,999 @@
+{
+  "B1_counts": {
+    "formulas": 26,
+    "all_completed_counts_agree": true,
+    "formulas_left_unknown_by_every_order": [],
+    "witnesses_checked": 49,
+    "unsat_checks": [
+      {
+        "instance": 16,
+        "exact_count": 0,
+        "dpll": "UNSAT",
+        "frontier_statuses": [
+          "UNSAT"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 19,
+        "exact_count": 0,
+        "dpll": "UNSAT",
+        "frontier_statuses": [
+          "UNSAT"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 21,
+        "exact_count": 0,
+        "dpll": "UNSAT",
+        "frontier_statuses": [
+          "UNSAT"
+        ],
+        "agree": true
+      }
+    ],
+    "rows": [
+      {
+        "instance": 0,
+        "family": "strip",
+        "n": 8,
+        "exact_count": "132",
+        "frontier_counts": [
+          "132"
+        ],
+        "statuses": [
+          "SAT"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 1,
+        "family": "strip",
+        "n": 16,
+        "exact_count": "10342",
+        "frontier_counts": [
+          "10342"
+        ],
+        "statuses": [
+          "SAT"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 2,
+        "family": "strip",
+        "n": 32,
+        "exact_count": "75697571",
+        "frontier_counts": [
+          "75697571"
+        ],
+        "statuses": [
+          "SAT",
+          "UNKNOWN"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 3,
+        "family": "strip",
+        "n": 12,
+        "exact_count": "900",
+        "frontier_counts": [
+          "900"
+        ],
+        "statuses": [
+          "SAT"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 4,
+        "family": "strip",
+        "n": 24,
+        "exact_count": "631999",
+        "frontier_counts": [
+          "631999"
+        ],
+        "statuses": [
+          "SAT",
+          "UNKNOWN"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 5,
+        "family": "strip",
+        "n": 48,
+        "exact_count": "112397888688",
+        "frontier_counts": [
+          "112397888688"
+        ],
+        "statuses": [
+          "SAT",
+          "UNKNOWN"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 6,
+        "family": "strip",
+        "n": 16,
+        "exact_count": "7121",
+        "frontier_counts": [
+          "7121"
+        ],
+        "statuses": [
+          "SAT"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 7,
+        "family": "strip",
+        "n": 32,
+        "exact_count": "18433336",
+        "frontier_counts": [
+          "18433336"
+        ],
+        "statuses": [
+          "SAT",
+          "UNKNOWN"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 8,
+        "family": "strip",
+        "n": 64,
+        "exact_count": "177255979429895",
+        "frontier_counts": [
+          "177255979429895"
+        ],
+        "statuses": [
+          "SAT",
+          "UNKNOWN"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 9,
+        "family": "strip",
+        "n": 24,
+        "exact_count": "417686",
+        "frontier_counts": [
+          "417686"
+        ],
+        "statuses": [
+          "SAT",
+          "UNKNOWN"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 10,
+        "family": "strip",
+        "n": 48,
+        "exact_count": "16930267100",
+        "frontier_counts": [
+          "16930267100"
+        ],
+        "statuses": [
+          "SAT",
+          "UNKNOWN"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 11,
+        "family": "strip",
+        "n": 96,
+        "exact_count": "119017587646625747169",
+        "frontier_counts": [
+          "119017587646625747169"
+        ],
+        "statuses": [
+          "SAT",
+          "UNKNOWN"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 12,
+        "family": "strip",
+        "n": 32,
+        "exact_count": "15487402",
+        "frontier_counts": [
+          "15487402"
+        ],
+        "statuses": [
+          "SAT",
+          "UNKNOWN"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 13,
+        "family": "strip",
+        "n": 64,
+        "exact_count": "51494194379432",
+        "frontier_counts": [
+          "51494194379432"
+        ],
+        "statuses": [
+          "SAT",
+          "UNKNOWN"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 14,
+        "family": "strip",
+        "n": 128,
+        "exact_count": "517543690761400270032654187",
+        "frontier_counts": [
+          "517543690761400270032654187"
+        ],
+        "statuses": [
+          "SAT",
+          "UNKNOWN"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 15,
+        "family": "unplanted",
+        "n": 12,
+        "exact_count": "5",
+        "frontier_counts": [
+          "5"
+        ],
+        "statuses": [
+          "SAT"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 16,
+        "family": "unplanted",
+        "n": 12,
+        "exact_count": "0",
+        "frontier_counts": [
+          "0"
+        ],
+        "statuses": [
+          "UNSAT"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 17,
+        "family": "unplanted",
+        "n": 16,
+        "exact_count": "18",
+        "frontier_counts": [
+          "18"
+        ],
+        "statuses": [
+          "SAT"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 18,
+        "family": "unplanted",
+        "n": 16,
+        "exact_count": "5",
+        "frontier_counts": [
+          "5"
+        ],
+        "statuses": [
+          "SAT"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 19,
+        "family": "unplanted",
+        "n": 20,
+        "exact_count": "0",
+        "frontier_counts": [
+          "0"
+        ],
+        "statuses": [
+          "UNSAT"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 20,
+        "family": "unplanted",
+        "n": 20,
+        "exact_count": "3",
+        "frontier_counts": [
+          "3"
+        ],
+        "statuses": [
+          "SAT"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 21,
+        "family": "unsat_control",
+        "n": 3,
+        "exact_count": "0",
+        "frontier_counts": [
+          "0"
+        ],
+        "statuses": [
+          "UNSAT"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 22,
+        "family": "hat",
+        "n": 24,
+        "exact_count": "177394",
+        "frontier_counts": [
+          "177394"
+        ],
+        "statuses": [
+          "SAT",
+          "UNKNOWN"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 23,
+        "family": "hat",
+        "n": 48,
+        "exact_count": "11814780772",
+        "frontier_counts": [
+          "11814780772"
+        ],
+        "statuses": [
+          "SAT",
+          "UNKNOWN"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 24,
+        "family": "pinwheel",
+        "n": 24,
+        "exact_count": "262404",
+        "frontier_counts": [
+          "262404"
+        ],
+        "statuses": [
+          "SAT",
+          "UNKNOWN"
+        ],
+        "agree": true
+      },
+      {
+        "instance": 25,
+        "family": "pinwheel",
+        "n": 48,
+        "exact_count": "20751443232",
+        "frontier_counts": [
+          "20751443232"
+        ],
+        "statuses": [
+          "SAT",
+          "UNKNOWN"
+        ],
+        "agree": true
+      }
+    ]
+  },
+  "B2_frontier_vs_elimination_width": [
+    {
+      "instance": 0,
+      "family": "strip",
+      "n": 8,
+      "elimination_width": 2,
+      "frontier_by_order": {
+        "row_major": [
+          2,
+          "SAT"
+        ],
+        "column_major": [
+          4,
+          "SAT"
+        ],
+        "random": [
+          4,
+          "SAT"
+        ]
+      }
+    },
+    {
+      "instance": 1,
+      "family": "strip",
+      "n": 16,
+      "elimination_width": 2,
+      "frontier_by_order": {
+        "row_major": [
+          2,
+          "SAT"
+        ],
+        "column_major": [
+          8,
+          "SAT"
+        ],
+        "random": [
+          11,
+          "SAT"
+        ]
+      }
+    },
+    {
+      "instance": 2,
+      "family": "strip",
+      "n": 32,
+      "elimination_width": 2,
+      "frontier_by_order": {
+        "row_major": [
+          2,
+          "SAT"
+        ],
+        "column_major": [
+          16,
+          "UNKNOWN"
+        ],
+        "random": [
+          17,
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "instance": 3,
+      "family": "strip",
+      "n": 12,
+      "elimination_width": 3,
+      "frontier_by_order": {
+        "row_major": [
+          3,
+          "SAT"
+        ],
+        "column_major": [
+          4,
+          "SAT"
+        ],
+        "random": [
+          7,
+          "SAT"
+        ]
+      }
+    },
+    {
+      "instance": 4,
+      "family": "strip",
+      "n": 24,
+      "elimination_width": 3,
+      "frontier_by_order": {
+        "row_major": [
+          3,
+          "SAT"
+        ],
+        "column_major": [
+          8,
+          "SAT"
+        ],
+        "random": [
+          16,
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "instance": 5,
+      "family": "strip",
+      "n": 48,
+      "elimination_width": 3,
+      "frontier_by_order": {
+        "row_major": [
+          3,
+          "SAT"
+        ],
+        "column_major": [
+          16,
+          "UNKNOWN"
+        ],
+        "random": [
+          28,
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "instance": 6,
+      "family": "strip",
+      "n": 16,
+      "elimination_width": 4,
+      "frontier_by_order": {
+        "row_major": [
+          4,
+          "SAT"
+        ],
+        "column_major": [
+          4,
+          "SAT"
+        ],
+        "random": [
+          10,
+          "SAT"
+        ]
+      }
+    },
+    {
+      "instance": 7,
+      "family": "strip",
+      "n": 32,
+      "elimination_width": 4,
+      "frontier_by_order": {
+        "row_major": [
+          4,
+          "SAT"
+        ],
+        "column_major": [
+          8,
+          "SAT"
+        ],
+        "random": [
+          18,
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "instance": 8,
+      "family": "strip",
+      "n": 64,
+      "elimination_width": 4,
+      "frontier_by_order": {
+        "row_major": [
+          4,
+          "SAT"
+        ],
+        "column_major": [
+          16,
+          "UNKNOWN"
+        ],
+        "random": [
+          41,
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "instance": 9,
+      "family": "strip",
+      "n": 24,
+      "elimination_width": 4,
+      "frontier_by_order": {
+        "row_major": [
+          6,
+          "SAT"
+        ],
+        "column_major": [
+          4,
+          "SAT"
+        ],
+        "random": [
+          16,
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "instance": 10,
+      "family": "strip",
+      "n": 48,
+      "elimination_width": 8,
+      "frontier_by_order": {
+        "row_major": [
+          6,
+          "SAT"
+        ],
+        "column_major": [
+          8,
+          "SAT"
+        ],
+        "random": [
+          25,
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "instance": 11,
+      "family": "strip",
+      "n": 96,
+      "elimination_width": 9,
+      "frontier_by_order": {
+        "row_major": [
+          6,
+          "SAT"
+        ],
+        "column_major": [
+          16,
+          "UNKNOWN"
+        ],
+        "random": [
+          57,
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "instance": 12,
+      "family": "strip",
+      "n": 32,
+      "elimination_width": 4,
+      "frontier_by_order": {
+        "row_major": [
+          8,
+          "SAT"
+        ],
+        "column_major": [
+          4,
+          "SAT"
+        ],
+        "random": [
+          19,
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "instance": 13,
+      "family": "strip",
+      "n": 64,
+      "elimination_width": 10,
+      "frontier_by_order": {
+        "row_major": [
+          8,
+          "SAT"
+        ],
+        "column_major": [
+          8,
+          "SAT"
+        ],
+        "random": [
+          39,
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "instance": 14,
+      "family": "strip",
+      "n": 128,
+      "elimination_width": 13,
+      "frontier_by_order": {
+        "row_major": [
+          8,
+          "SAT"
+        ],
+        "column_major": [
+          16,
+          "UNKNOWN"
+        ],
+        "random": [
+          71,
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "instance": 15,
+      "family": "unplanted",
+      "n": 12,
+      "elimination_width": 9,
+      "frontier_by_order": {
+        "index": [
+          11,
+          "SAT"
+        ],
+        "reverse": [
+          11,
+          "SAT"
+        ],
+        "random": [
+          10,
+          "SAT"
+        ]
+      }
+    },
+    {
+      "instance": 16,
+      "family": "unplanted",
+      "n": 12,
+      "elimination_width": 9,
+      "frontier_by_order": {
+        "index": [
+          10,
+          "UNSAT"
+        ],
+        "reverse": [
+          10,
+          "UNSAT"
+        ],
+        "random": [
+          11,
+          "UNSAT"
+        ]
+      }
+    },
+    {
+      "instance": 17,
+      "family": "unplanted",
+      "n": 16,
+      "elimination_width": 12,
+      "frontier_by_order": {
+        "index": [
+          14,
+          "SAT"
+        ],
+        "reverse": [
+          13,
+          "SAT"
+        ],
+        "random": [
+          14,
+          "SAT"
+        ]
+      }
+    },
+    {
+      "instance": 18,
+      "family": "unplanted",
+      "n": 16,
+      "elimination_width": 12,
+      "frontier_by_order": {
+        "index": [
+          14,
+          "SAT"
+        ],
+        "reverse": [
+          14,
+          "SAT"
+        ],
+        "random": [
+          13,
+          "SAT"
+        ]
+      }
+    },
+    {
+      "instance": 19,
+      "family": "unplanted",
+      "n": 20,
+      "elimination_width": 15,
+      "frontier_by_order": {
+        "index": [
+          16,
+          "UNSAT"
+        ],
+        "reverse": [
+          17,
+          "UNSAT"
+        ],
+        "random": [
+          17,
+          "UNSAT"
+        ]
+      }
+    },
+    {
+      "instance": 20,
+      "family": "unplanted",
+      "n": 20,
+      "elimination_width": 14,
+      "frontier_by_order": {
+        "index": [
+          17,
+          "SAT"
+        ],
+        "reverse": [
+          17,
+          "SAT"
+        ],
+        "random": [
+          17,
+          "SAT"
+        ]
+      }
+    },
+    {
+      "instance": 21,
+      "family": "unsat_control",
+      "n": 3,
+      "elimination_width": 2,
+      "frontier_by_order": {
+        "index": [
+          2,
+          "UNSAT"
+        ],
+        "reverse": [
+          2,
+          "UNSAT"
+        ],
+        "random": [
+          2,
+          "UNSAT"
+        ]
+      }
+    },
+    {
+      "instance": 22,
+      "family": "hat",
+      "n": 24,
+      "elimination_width": 5,
+      "frontier_by_order": {
+        "x_sweep": [
+          9,
+          "SAT"
+        ],
+        "y_sweep": [
+          8,
+          "SAT"
+        ],
+        "random": [
+          17,
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "instance": 23,
+      "family": "hat",
+      "n": 48,
+      "elimination_width": 10,
+      "frontier_by_order": {
+        "x_sweep": [
+          12,
+          "SAT"
+        ],
+        "y_sweep": [
+          13,
+          "SAT"
+        ],
+        "random": [
+          32,
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "instance": 24,
+      "family": "pinwheel",
+      "n": 24,
+      "elimination_width": 5,
+      "frontier_by_order": {
+        "x_sweep": [
+          7,
+          "SAT"
+        ],
+        "y_sweep": [
+          7,
+          "SAT"
+        ],
+        "random": [
+          14,
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "instance": 25,
+      "family": "pinwheel",
+      "n": 48,
+      "elimination_width": 7,
+      "frontier_by_order": {
+        "x_sweep": [
+          13,
+          "SAT"
+        ],
+        "y_sweep": [
+          11,
+          "SAT"
+        ],
+        "random": [
+          29,
+          "UNKNOWN"
+        ]
+      }
+    }
+  ],
+  "S1_census_by_fft": {
+    "Z_8": {
+      "realized_pairs_fft": 16,
+      "readme": 16
+    },
+    "Z_12": {
+      "realized_pairs_fft": 57,
+      "readme": 57
+    },
+    "Z_16": {
+      "realized_pairs_fft": 57,
+      "readme": 57
+    },
+    "ok": true
+  },
+  "S2_spectral_vs_tiling": {
+    "Z_8": {
+      "subsets": 255,
+      "spectral": 59,
+      "tiles": 59,
+      "agree": true
+    },
+    "Z_12": {
+      "subsets": 4095,
+      "spectral": 284,
+      "tiles": 284,
+      "agree": true
+    },
+    "Z_16": {
+      "subsets": 3000,
+      "spectral": 39,
+      "tiles": 39,
+      "agree": true
+    },
+    "ok": true
+  },
+  "S3_cases_and_filters": {
+    "Z12_k3_with_order6_zero": 16,
+    "of_which_also_order3": 16,
+    "Z12_k3_exact_shadow_6_realized": false,
+    "Z8_k2_pairs": 28,
+    "Z8_k2_with_empty_shadow": 0,
+    "Z8_k2_orders_common_to_all_pairs": [],
+    "filters_1_2_reject_a_realized_pair": [],
+    "ok": true
+  },
+  "A1_seam_algebra": {
+    "three_arc_charpoly": [
+      1,
+      -3,
+      -5,
+      -1
+    ],
+    "expected_(q+1)(q^2-4q-1)": [
+      1,
+      -3,
+      -5,
+      -1
+    ],
+    "bulk_charpoly": [
+      1,
+      -8,
+      1
+    ],
+    "quintic": [
+      1,
+      -13,
+      44,
+      -28,
+      -5,
+      1
+    ],
+    "dominant_arc_root": 4.23606797749979,
+    "phi_cubed": 4.23606797749979,
+    "ok": true
+  },
+  "G1_gluing": {
+    "same_total": true,
+    "same_histogram": true,
+    "same_power_spectrum": true,
+    "glued": [
+      1,
+      0
+    ]
+  }
+}

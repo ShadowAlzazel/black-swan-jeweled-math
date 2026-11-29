@@ -658,9 +658,142 @@
           "reason": "The Experiment 08 package was not part of the upload; a note with checks of the lab stands in until it arrives."
         }
       ]
+    },
+    {
+      "source_archive": "black-swan-boundaries-shadows-new-only.zip",
+      "archive_sha256": "7a5c3c61796abc36b0b56c49cf0749033a0b4ef1a9af5007ba42dad5588e4e0f",
+      "destination": "repository root (new paths only: experiments/10_boundaries_shadows, web, images)",
+      "file_count": 17,
+      "files": [
+        {
+          "path": "experiments/10_boundaries_shadows/NEW_FILES.json",
+          "original_path": "experiments/10_boundaries_shadows/NEW_FILES.json",
+          "size_bytes": 5165,
+          "sha256": "a32c9922be6014d4829f145345a49f1f10e806bf24c8ffd9838cea93760e2bf0",
+          "repository_sha256": "a32c9922be6014d4829f145345a49f1f10e806bf24c8ffd9838cea93760e2bf0"
+        },
+        {
+          "path": "experiments/10_boundaries_shadows/README.md",
+          "original_path": "experiments/10_boundaries_shadows/README.md",
+          "size_bytes": 14744,
+          "sha256": "75a0bf435fd6212f22393a117d1c38dab4ec8cda6695558abc1b96a057916784",
+          "repository_sha256": "4b93b669d57e020d1ae458fe5e5cb26d2867ad6231f966c222dd46b0f69eac53"
+        },
+        {
+          "path": "experiments/10_boundaries_shadows/audit_experiment.py",
+          "original_path": "experiments/10_boundaries_shadows/audit_experiment.py",
+          "size_bytes": 19016,
+          "sha256": "80ce9586bf0755647c6f7ab9bd42da229f87d7a55866da5238cdd297282dc574",
+          "repository_sha256": "80ce9586bf0755647c6f7ab9bd42da229f87d7a55866da5238cdd297282dc574"
+        },
+        {
+          "path": "experiments/10_boundaries_shadows/audit_results.json",
+          "original_path": "experiments/10_boundaries_shadows/audit_results.json",
+          "size_bytes": 2422,
+          "sha256": "e25677100b486452b846d1035e1dd28b5beca3e9ba1d16691fca035b8efda8f6",
+          "repository_sha256": "e25677100b486452b846d1035e1dd28b5beca3e9ba1d16691fca035b8efda8f6"
+        },
+        {
+          "path": "experiments/10_boundaries_shadows/boundary_dp.py",
+          "original_path": "experiments/10_boundaries_shadows/boundary_dp.py",
+          "size_bytes": 16337,
+          "sha256": "90e00e7e3d438286846d5f1721fb03bf5ad4074451b049c6e22fb06a83a3fde3",
+          "repository_sha256": "90e00e7e3d438286846d5f1721fb03bf5ad4074451b049c6e22fb06a83a3fde3"
+        },
+        {
+          "path": "experiments/10_boundaries_shadows/boundary_results.json",
+          "original_path": "experiments/10_boundaries_shadows/boundary_results.json",
+          "size_bytes": 1092015,
+          "sha256": "627119ec4819ee1f46a1b9fe1a132febd9ef63d5af8a9c536ab26a53b5158f32",
+          "repository_sha256": "627119ec4819ee1f46a1b9fe1a132febd9ef63d5af8a9c536ab26a53b5158f32"
+        },
+        {
+          "path": "experiments/10_boundaries_shadows/build_lab.py",
+          "original_path": "experiments/10_boundaries_shadows/build_lab.py",
+          "size_bytes": 3664,
+          "sha256": "1e83fe6243213ab90b0f0f9bf48ae75b28a81a4abdd4d30c58192d63b9eb9f7b",
+          "repository_sha256": "1e83fe6243213ab90b0f0f9bf48ae75b28a81a4abdd4d30c58192d63b9eb9f7b"
+        },
+        {
+          "path": "experiments/10_boundaries_shadows/plot_boundaries.py",
+          "original_path": "experiments/10_boundaries_shadows/plot_boundaries.py",
+          "size_bytes": 6942,
+          "sha256": "4408a723591bf569b11cb8e9717651c2a985d41cb5ace304f1d975c0fddc432d",
+          "repository_sha256": "4408a723591bf569b11cb8e9717651c2a985d41cb5ace304f1d975c0fddc432d"
+        },
+        {
+          "path": "experiments/10_boundaries_shadows/requirements.txt",
+          "original_path": "experiments/10_boundaries_shadows/requirements.txt",
+          "size_bytes": 130,
+          "sha256": "3a846767d60ca77aadce068dfdb3568113294d34bcafc7a2f2b7411b7a0f0695",
+          "repository_sha256": "3a846767d60ca77aadce068dfdb3568113294d34bcafc7a2f2b7411b7a0f0695"
+        },
+        {
+          "path": "experiments/10_boundaries_shadows/seam_algebra.py",
+          "original_path": "experiments/10_boundaries_shadows/seam_algebra.py",
+          "size_bytes": 5365,
+          "sha256": "4c0942ce15c095fbed5cc6230c0b042e09febc3c9ed20a88fd23259335b34c6a",
+          "repository_sha256": "4c0942ce15c095fbed5cc6230c0b042e09febc3c9ed20a88fd23259335b34c6a"
+        },
+        {
+          "path": "experiments/10_boundaries_shadows/seam_results.json",
+          "original_path": "experiments/10_boundaries_shadows/seam_results.json",
+          "size_bytes": 4758,
+          "sha256": "2f7e07b7b9560c5134c81d3a07c09a40e9f527894d0c6168dfedc4597b6210a3",
+          "repository_sha256": "2f7e07b7b9560c5134c81d3a07c09a40e9f527894d0c6168dfedc4597b6210a3"
+        },
+        {
+          "path": "experiments/10_boundaries_shadows/shadow_census.py",
+          "original_path": "experiments/10_boundaries_shadows/shadow_census.py",
+          "size_bytes": 17116,
+          "sha256": "996dfa88eeb3df742d0a247752fbd75b8dbd25d2918c5bb59187bee8401cdde4",
+          "repository_sha256": "996dfa88eeb3df742d0a247752fbd75b8dbd25d2918c5bb59187bee8401cdde4"
+        },
+        {
+          "path": "experiments/10_boundaries_shadows/shadow_results.json",
+          "original_path": "experiments/10_boundaries_shadows/shadow_results.json",
+          "size_bytes": 480943,
+          "sha256": "96eedd9724bb92dda40189395f1e7b495654c6375e5cf8a742347e4d27d209f1",
+          "repository_sha256": "96eedd9724bb92dda40189395f1e7b495654c6375e5cf8a742347e4d27d209f1"
+        },
+        {
+          "path": "experiments/10_boundaries_shadows/validate_lab.js",
+          "original_path": "experiments/10_boundaries_shadows/validate_lab.js",
+          "size_bytes": 4449,
+          "sha256": "c44c34e2d86138aca539e7747105bbe75db813b6df49bbb42a70020772197117",
+          "repository_sha256": "c44c34e2d86138aca539e7747105bbe75db813b6df49bbb42a70020772197117"
+        },
+        {
+          "path": "experiments/10_boundaries_shadows/web_checks.json",
+          "original_path": "experiments/10_boundaries_shadows/web_checks.json",
+          "size_bytes": 535,
+          "sha256": "84eb2a841486f646ac2425d497f957b4ecbade0e09b153db899f8af5dbc78fbb",
+          "repository_sha256": "84eb2a841486f646ac2425d497f957b4ecbade0e09b153db899f8af5dbc78fbb"
+        },
+        {
+          "path": "images/lab10_boundaries_shadows.png",
+          "original_path": "images/lab10_boundaries_shadows.png",
+          "size_bytes": 228126,
+          "sha256": "1e6992d905b6e7cf204321ee2f2455d017b05979d89f2b0e98e45bc8afb8c10f",
+          "repository_sha256": "1e6992d905b6e7cf204321ee2f2455d017b05979d89f2b0e98e45bc8afb8c10f"
+        },
+        {
+          "path": "web/10_boundaries_shadows_lab.html",
+          "original_path": "web/10_boundaries_shadows_lab.html",
+          "size_bytes": 217146,
+          "sha256": "1b187162304d44295e04e4eba443d693899bf6fb9e0c65d30e88e16b1524a626",
+          "repository_sha256": "1b187162304d44295e04e4eba443d693899bf6fb9e0c65d30e88e16b1524a626"
+        }
+      ],
+      "not_copied": [
+        {
+          "path": "README.md and 10_boundaries_shadows_lab.html (uploaded alongside)",
+          "reason": "Byte-identical to the archive's copies."
+        }
+      ]
     }
   ],
-  "total_files": 84,
+  "total_files": 101,
   "modifications": [
     {
       "path": "experiments/03_golden_sweep/run_sweep.py",
@@ -715,6 +848,12 @@
       "reason": "Integration section appended (reproduction, browser check, independent checks C1-C7); the delivered sections are unchanged.",
       "original_archive_sha256": "c6cb625fad9c791a8fa23cb6416e594d28bb237b2f70beb4d0c249395630c24a",
       "repository_sha256": "5f6369c9e685c50b4afa1e946adfd1f0d65204b1c8c2d54dcba59a6e44229c9f"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/README.md",
+      "reason": "Integration section appended (reproduction, browser check, independent checks B1-B2, S1-S3, A1, G1, connections); the delivered sections are unchanged.",
+      "original_archive_sha256": "75a0bf435fd6212f22393a117d1c38dab4ec8cda6695558abc1b96a057916784",
+      "repository_sha256": "4b93b669d57e020d1ae458fe5e5cb26d2867ad6231f966c222dd46b0f69eac53"
     }
   ],
   "verification": {
@@ -738,7 +877,10 @@
         "Experiment 09: with NumPy 2.5.3 in a clean copy at b03469c, delay_results.json and web_checks.json regenerate byte-identically; crystal, tiling and audit results and the lab's embedded data agree to within 8e-13; the lab's code is identical.",
         "Experiment 09: integration_checks.py passes C1-C7 (surfaces, tables, tiling eigenvalues, Legendre identities to 40 digits, delay recount with exact paired tests, the cube-Laplacian bridge to Experiment 07, one-sided caps).",
         "Experiment 09 and 08 labs: Chromium at 1200 and 390 px, every control setting, no console errors, no horizontal overflow, no NaN.",
-        "Experiment 08 lab: check_lab08.py confirms the harmonic split to n = 20,000, the recorded walk and its stored arclengths (within 2e-12)."
+        "Experiment 08 lab: check_lab08.py confirms the harmonic split to n = 20,000, the recorded walk and its stored arclengths (within 2e-12).",
+        "Experiment 10: in a clean copy at 884a9f3 every script regenerates its outputs and the lab byte-identically.",
+        "Experiment 10: integration_checks.py passes (every completed boundary count equals Experiment 05's contraction; 49 witnesses; DPLL confirms the 3 UNSAT formulas; FFT census 16/57/57 realized pairs; spectral equals tiling on 7,350 subsets; seam polynomials exact; gluing collision).",
+        "Experiment 10 lab: Chromium at 1200 and 390 px, every control setting, no console errors, no horizontal overflow, no NaN."
       ]
     }
   },
@@ -848,6 +990,21 @@
       "path": "images/lab09_crystal_lab.jpg",
       "reason": "Screenshot of web/09_spectral_crystal_lab.html for the journey page (make_site_images.js).",
       "repository_sha256": "23ffc3613df234c8fc10cdff7433528f2f4a3742d26787970b4d9398bb41b76d"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/integration_checks.py",
+      "reason": "Independent checks run when Experiment 10 was integrated: recounts by Experiment 05's contraction and DPLL, frontier against elimination width, an FFT shadow census, spectral against tiling with separate code, the highlighted cases and filters, seam polynomials, the gluing collision.",
+      "repository_sha256": "3c6fed2f62c84f4d57fde084888b1a2e7e9b22c934316e1abe8a56c040aa9708"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/integration_checks.json",
+      "reason": "Output of integration_checks.py.",
+      "repository_sha256": "5cd2c717950f6da7d779414b5eea5824abf9a7463754b030fecc4e3c29fe01d9"
+    },
+    {
+      "path": "images/lab10_boundaries_lab.jpg",
+      "reason": "Screenshot of web/10_boundaries_shadows_lab.html for the journey page (make_site_images.js).",
+      "repository_sha256": "024a07ab605eba101b97a12854c597c780f9fb47c7d2f81d90851ae15422fcf9"
     }
   ]
 }

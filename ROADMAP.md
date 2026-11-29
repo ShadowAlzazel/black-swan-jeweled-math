@@ -1,6 +1,6 @@
 # Roadmap
 
-Black Swan asks whether a satisfiability landscape can be reshaped so that its solutions stay fixed while the paths to them become easier to find. Nine experiments in, this page says what we now know, and what to explore next. Every item has a question, a method that reuses code already here, a prediction, and a test that would tell us we were wrong.
+Black Swan asks whether a satisfiability landscape can be reshaped so that its solutions stay fixed while the paths to them become easier to find. Ten experiments in, this page says what we now know, and what to explore next. Every item has a question, a method that reuses code already here, a prediction, and a test that would tell us we were wrong.
 
 Sizes: **S** is one sitting, **M** a few sessions, **L** a project. Tags follow the repository: **proven**, **open**, **observed**. If anything on this list ever looks like evidence that P = NP, the tripwire in [CLAUDE.md](CLAUDE.md) applies first.
 
@@ -17,6 +17,7 @@ Sizes: **S** is one sitting, **M** a few sessions, **L** a project. Tags follow 
 | 07 Fourier levels | The look-alike's dip lies wholly on level 3, and no positive reweighting moves it (**proven**). Along a hint ladder (planted, two-hidden, deceptive, golden-hidden, XOR), Johnson's starts help only when level 1 carries a hint, and WalkSAT goes where the low levels point (**observed**). Tovey splitting pushes the hint to level 2. The golden ratio is the weighting that hides a planted solution from level 1 (**proven**). |
 | 08 Harmonic arclength | A lab so far (its package is still to come): a short or folded path can stand for an exponential number of flips, so arclength in a display plane is not work (**proven**). Its harmonic gap claims check numerically to n = 20,000 (**observed**). |
 | 09 Spectral crystals | Equal variance is not equal structure, on rings, tiling graphs and Legendre spheres (**proven** identities). Across 480 sphere assays no sampler wins every task (**observed**). Delayed clause memory beat fixed weights in every disagreeing pair of a small study, at every lag (**observed**). Bridge: a CNF's roughness is its mean Walsh level, highest for the XOR look-alike (**proven**). |
+| 10 Boundaries and shadows | Counting by an exact boundary table is correct for any order (**proven**), and costs about 2^frontier: 16 entries for a 4 × 8 strip in row order, over 4,096 in a random order (**observed**). Summaries that forget labels cannot support gluing (**proven**). A full shadow census of ℤ₈, ℤ₁₂, ℤ₁₆ separates necessary filters from realizability (**observed**). |
 
 The pattern so far: structure helps only when the formula itself has it (geometry, planted hints). Methods that read local hints fail on formulas without hints. Exact counting tells the truth about a landscape at a price set by its width.
 
@@ -97,6 +98,7 @@ Johnson's method fixes bits using the expected number of violated clauses (first
 * **Background:** the hat substitution hierarchy was a poor elimination order (width 73 against 25).
 * **Method:** try nested dissection (George 1973) on the tile adjacency graph, and orders that eliminate whole supertiles while keeping their boundaries. Then attempt exact counts on larger patches, such as the 625-triangle pinwheel, by slicing.
 * **Prediction:** nested dissection matches min-fill. The hierarchy helps only if its supertiles have short boundaries.
+* **New data (Experiment 10):** on long strips a plain row sweep beats Experiment 05's min-fill heuristic (frontier 8 against width 13 at 128 variables); on hat and pinwheel patches the heuristic beats coordinate sweeps (5–10 against 7–13). Try both, and nested dissection, on the same formulas.
 
 ### R12. XOR-SAT and the sheaf obstruction (**S**)
 * **Background:** for XOR systems, an unsatisfiable core is a set of equations whose left sides cancel and whose right sides sum to 1. That is a first-cohomology obstruction, and Gaussian elimination finds it in polynomial time (**proven**). FURTHER_EXPLORATIONS #4 asks for the same thing in 3-SAT, where no such shortcut is known.
