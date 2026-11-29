@@ -1,0 +1,134 @@
+{
+  "format_version": 1,
+  "project": "Black Swan Jeweled Math",
+  "experiment": "10_boundaries_shadows",
+  "date": "2026-11-29",
+  "package_scope": "New files only. Existing repository files, earlier experiments, uploaded documents, Git metadata, and caches are excluded.",
+  "local_base_commit": "24653ec698a986e85560b740e0d9491f234b8caa",
+  "compatible_public_base": "b03469cb79256a349502c37020969ecf7de699ea",
+  "inspiration_commit": "7702293d32f46f7edfe7c1bd4a0141ae105f972a",
+  "sources": [
+    "https://github.com/ShadowAlzazel/Fang-and-Fox-Lemma-Office/blob/7702293d32f46f7edfe7c1bd4a0141ae105f972a/results/spectre/JOURNEY.md",
+    "https://github.com/ShadowAlzazel/Fang-and-Fox-Lemma-Office/blob/7702293d32f46f7edfe7c1bd4a0141ae105f972a/results/fuglede-dim1/JOURNEY.md",
+    "https://arxiv.org/abs/quant-ph/0511069"
+  ],
+  "optional_existing_tiling_data": {
+    "path": "experiments/03_golden_sweep/tiling_templates.json",
+    "sha256": "d32b806cc0f0856b3b2cc722d6ae6a86366a3a47250672eb6f9ee846fb24dec9",
+    "scope": "Enables four hat/pinwheel CNF instances; not copied into the update."
+  },
+  "runtime_dependencies": {
+    "core": "Python 3.11+ standard library",
+    "functional_web_checks": "Node",
+    "optional_figure": "Matplotlib and its NumPy dependency"
+  },
+  "verification": {
+    "boundary_formulas": 26,
+    "boundary_runs": 78,
+    "boundary_statuses": {
+      "SAT": 49,
+      "UNSAT": 9,
+      "UNKNOWN": 20
+    },
+    "shadow_nonempty_subsets": 69885,
+    "independent_truth_table_formulas": 103,
+    "independent_order_checks": 309,
+    "independent_cap_checks": 309,
+    "independent_subset_shadow_checks": 5383,
+    "necessary_filter_certificates": 527,
+    "web_boundary_prefixes": 80,
+    "web_shadow_cells": 704,
+    "browser_rendered": false,
+    "all_level_Spectre_proof": false,
+    "P_equals_NP_claim": false
+  },
+  "notes": [
+    "Manifest excludes its own checksum.",
+    "No external source code is copied; the implementations use the cited mathematical ideas.",
+    "Core experiments do not depend on Experiment 08 or 09.",
+    "Passing a necessary filter is not a realizability certificate.",
+    "A table cap returns UNKNOWN with no partial solution count."
+  ],
+  "files": [
+    {
+      "path": "experiments/10_boundaries_shadows/README.md",
+      "bytes": 14744,
+      "sha256": "75a0bf435fd6212f22393a117d1c38dab4ec8cda6695558abc1b96a057916784"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/audit_experiment.py",
+      "bytes": 19016,
+      "sha256": "80ce9586bf0755647c6f7ab9bd42da229f87d7a55866da5238cdd297282dc574"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/audit_results.json",
+      "bytes": 2422,
+      "sha256": "e25677100b486452b846d1035e1dd28b5beca3e9ba1d16691fca035b8efda8f6"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/boundary_dp.py",
+      "bytes": 16337,
+      "sha256": "90e00e7e3d438286846d5f1721fb03bf5ad4074451b049c6e22fb06a83a3fde3"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/boundary_results.json",
+      "bytes": 1092015,
+      "sha256": "627119ec4819ee1f46a1b9fe1a132febd9ef63d5af8a9c536ab26a53b5158f32"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/build_lab.py",
+      "bytes": 3664,
+      "sha256": "1e83fe6243213ab90b0f0f9bf48ae75b28a81a4abdd4d30c58192d63b9eb9f7b"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/plot_boundaries.py",
+      "bytes": 6942,
+      "sha256": "4408a723591bf569b11cb8e9717651c2a985d41cb5ace304f1d975c0fddc432d"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/requirements.txt",
+      "bytes": 130,
+      "sha256": "3a846767d60ca77aadce068dfdb3568113294d34bcafc7a2f2b7411b7a0f0695"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/seam_algebra.py",
+      "bytes": 5365,
+      "sha256": "4c0942ce15c095fbed5cc6230c0b042e09febc3c9ed20a88fd23259335b34c6a"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/seam_results.json",
+      "bytes": 4758,
+      "sha256": "2f7e07b7b9560c5134c81d3a07c09a40e9f527894d0c6168dfedc4597b6210a3"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/shadow_census.py",
+      "bytes": 17116,
+      "sha256": "996dfa88eeb3df742d0a247752fbd75b8dbd25d2918c5bb59187bee8401cdde4"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/shadow_results.json",
+      "bytes": 480943,
+      "sha256": "96eedd9724bb92dda40189395f1e7b495654c6375e5cf8a742347e4d27d209f1"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/validate_lab.js",
+      "bytes": 4449,
+      "sha256": "c44c34e2d86138aca539e7747105bbe75db813b6df49bbb42a70020772197117"
+    },
+    {
+      "path": "experiments/10_boundaries_shadows/web_checks.json",
+      "bytes": 535,
+      "sha256": "84eb2a841486f646ac2425d497f957b4ecbade0e09b153db899f8af5dbc78fbb"
+    },
+    {
+      "path": "images/lab10_boundaries_shadows.png",
+      "bytes": 228126,
+      "sha256": "1e6992d905b6e7cf204321ee2f2455d017b05979d89f2b0e98e45bc8afb8c10f"
+    },
+    {
+      "path": "web/10_boundaries_shadows_lab.html",
+      "bytes": 217146,
+      "sha256": "1b187162304d44295e04e4eba443d693899bf6fb9e0c65d30e88e16b1524a626"
+    }
+  ]
+}

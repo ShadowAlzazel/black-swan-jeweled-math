@@ -1,0 +1,262 @@
+{
+  "source": {
+    "url": "https://github.com/ShadowAlzazel/Fang-and-Fox-Lemma-Office/blob/7702293d32f46f7edfe7c1bd4a0141ae105f972a/results/spectre/JOURNEY.md",
+    "scope": "The proposed word rule is observed at finite geometric levels. Algebra here is exact for this explicit symbolic model; it does not prove the rule for all Spectre supertiles."
+  },
+  "symbolic_boundary": {
+    "rules": {
+      "a": "bcb",
+      "b": "abc",
+      "c": "bcbabcb",
+      "d": "adc"
+    },
+    "row_count_matrix": [
+      [
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        4,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "three_arc_characteristic_descending": [
+      1,
+      -3,
+      -5,
+      -1
+    ],
+    "dominant_eigenvalue": 4.23606797749979,
+    "golden_ratio_cubed": 4.23606797749979,
+    "initial_arc_lengths": [
+      2,
+      2,
+      4,
+      6
+    ],
+    "checked_levels": [
+      {
+        "level": 0,
+        "lengths": {
+          "a": 2,
+          "b": 2,
+          "c": 4,
+          "d": 6
+        }
+      },
+      {
+        "level": 1,
+        "lengths": {
+          "a": 8,
+          "b": 8,
+          "c": 18,
+          "d": 12
+        }
+      },
+      {
+        "level": 2,
+        "lengths": {
+          "a": 34,
+          "b": 34,
+          "c": 76,
+          "d": 38
+        }
+      },
+      {
+        "level": 3,
+        "lengths": {
+          "a": 144,
+          "b": 144,
+          "c": 322,
+          "d": 148
+        }
+      },
+      {
+        "level": 4,
+        "lengths": {
+          "a": 610,
+          "b": 610,
+          "c": 1364,
+          "d": 614
+        }
+      },
+      {
+        "level": 5,
+        "lengths": {
+          "a": 2584,
+          "b": 2584,
+          "c": 5778,
+          "d": 2588
+        }
+      },
+      {
+        "level": 6,
+        "lengths": {
+          "a": 10946,
+          "b": 10946,
+          "c": 24476,
+          "d": 10950
+        }
+      },
+      {
+        "level": 7,
+        "lengths": {
+          "a": 46368,
+          "b": 46368,
+          "c": 103682,
+          "d": 46372
+        }
+      },
+      {
+        "level": 8,
+        "lengths": {
+          "a": 196418,
+          "b": 196418,
+          "c": 439204,
+          "d": 196422
+        }
+      },
+      {
+        "level": 9,
+        "lengths": {
+          "a": 832040,
+          "b": 832040,
+          "c": 1860498,
+          "d": 832044
+        }
+      },
+      {
+        "level": 10,
+        "lengths": {
+          "a": 3524578,
+          "b": 3524578,
+          "c": 7881196,
+          "d": 3524582
+        }
+      },
+      {
+        "level": 11,
+        "lengths": {
+          "a": 14930352,
+          "b": 14930352,
+          "c": 33385282,
+          "d": 14930356
+        }
+      },
+      {
+        "level": 12,
+        "lengths": {
+          "a": 63245986,
+          "b": 63245986,
+          "c": 141422324,
+          "d": 63245990
+        }
+      }
+    ]
+  },
+  "bulk": {
+    "matrix": [
+      [
+        7,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "characteristic_descending": [
+      1,
+      -8,
+      1
+    ],
+    "dominant_eigenvalue": 7.872983346207417
+  },
+  "conditional_combination": {
+    "characteristic_descending": [
+      1,
+      -13,
+      44,
+      -28,
+      -5,
+      1
+    ],
+    "recurrence": [
+      13,
+      -44,
+      28,
+      5,
+      -1
+    ],
+    "scope": "Bulk recurrence driven by the claimed constant/Fibonacci seam forms. The algebraic implication does not establish the geometric premise."
+  },
+  "labeled_gluing": {
+    "left_a": [
+      1,
+      0
+    ],
+    "left_b": [
+      0,
+      1
+    ],
+    "right": [
+      1,
+      0
+    ],
+    "boundary_labels": [
+      0,
+      1
+    ],
+    "left_totals": [
+      1,
+      1
+    ],
+    "sorted_left_histograms": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "Fourier_power": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "glued_counts": [
+      1,
+      0
+    ],
+    "interpretation": "Total count, unlabeled histogram, and Fourier power can agree while gluing to a fixed labeled boundary gives different answers. Full phase/labels distinguish the tables."
+  },
+  "interpretation": [
+    "The golden ratio is derived from the explicit substitution matrix.",
+    "A small state recurrence for special local pattern counts does not bound arbitrary SAT interface states.",
+    "Fuglede spectrality is translation-invariant; arbitrary boundary gluing need not be. Do not conflate these properties.",
+    "No general SAT complexity improvement or all-level Spectre proof is claimed."
+  ]
+}

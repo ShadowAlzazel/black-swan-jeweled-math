@@ -1,0 +1,2 @@
+# Core algorithms, audit, and HTML builder use the Python standard library.
+# Optional mathematical-figure generation: matplotlib

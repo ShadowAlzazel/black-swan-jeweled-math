@@ -1,0 +1,17 @@
+{
+  "method": "Actual inline page JavaScript executed in a minimal Node DOM fixture",
+  "boundary_prefixes": 80,
+  "shadow_cells": 704,
+  "exact_gluing_products": [
+    1,
+    0,
+    0,
+    1
+  ],
+  "finite_SVG_coordinates": true,
+  "recorded_source_consistency": true,
+  "capped_partial_tables_excluded": true,
+  "large_counts_preserved_as_decimal_strings": true,
+  "browser_rendered": false,
+  "limitation": "CSS layout and real browser rendering were not verified; no working browser executable is available in this environment."
+}

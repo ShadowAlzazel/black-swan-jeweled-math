@@ -1,0 +1,67 @@
+{
+  "boundary": {
+    "independent_truth_table_formulas": 103,
+    "exact_order_checks": 309,
+    "checked_witnesses": 204,
+    "capped_truth_table_checks": 309,
+    "explicit_cap_is_UNKNOWN": true,
+    "invalid_input_checks": 5,
+    "saved_run_replays": 78,
+    "width_scope": "Linear-order live boundary, not elimination treewidth."
+  },
+  "shadows": {
+    "cyclotomic_Newton_Ramanujan_and_product_checks": 24,
+    "direct_polynomial_subsets": 5383,
+    "primitive_root_float_diagnostics": 240,
+    "float_scope": "Diagnostics only; zero decisions use exact integer remainders.",
+    "groups": [
+      {
+        "N": 8,
+        "direct_polynomial_subsets": 255,
+        "exhaustive_direct_reference": true,
+        "census_subsets": 255,
+        "potential_pairs": 64,
+        "realized_pairs": 16,
+        "filtered_certificates": 44,
+        "necessary_filter_survivors_unrealizable": 4
+      },
+      {
+        "N": 12,
+        "direct_polynomial_subsets": 4095,
+        "exhaustive_direct_reference": true,
+        "census_subsets": 4095,
+        "potential_pairs": 384,
+        "realized_pairs": 57,
+        "filtered_certificates": 293,
+        "necessary_filter_survivors_unrealizable": 34
+      },
+      {
+        "N": 16,
+        "direct_polynomial_subsets": 1033,
+        "exhaustive_direct_reference": false,
+        "census_subsets": 65535,
+        "potential_pairs": 256,
+        "realized_pairs": 57,
+        "filtered_certificates": 190,
+        "necessary_filter_survivors_unrealizable": 9
+      }
+    ],
+    "necessary_filter_certificates_checked": 527,
+    "exhaustive_maximum_clique_shadow_graphs": 45,
+    "independently_exhaustive_survivor_explanations": 38,
+    "independent_translation_cover_checks": 269,
+    "scope": "Direct exhaustive polynomial reference at N=8 and 12; seeded direct checks at N=16. The engine separately enumerates every subset of all three groups."
+  },
+  "seams": {
+    "exact_characteristic_evaluations": 18,
+    "literal_word_substitution_checks": 24,
+    "scalar_histogram_and_power_collision": true,
+    "full_label_gluing_counts": [
+      1,
+      0
+    ],
+    "geometric_scope": "Exact symbolic-model algebra; no all-level geometric Spectre substitution is certified."
+  },
+  "failures": [],
+  "interpretation": "Independent finite audit. Exponential frontier width and exhaustive shadow enumeration remain; no P=NP or new all-order Fuglede/Spectre proof follows."
+}
