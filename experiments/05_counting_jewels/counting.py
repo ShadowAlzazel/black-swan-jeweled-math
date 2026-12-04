@@ -60,6 +60,22 @@ while len(PRIMES) < 12:
     _q -= 2
 
 
+def _primes(bits: int) -> List[int]:
+    """Enough 31-bit primes for a Chinese-remainder range above 2^bits.
+
+    Added when Experiment 11 was integrated (2026-12-04): the list used to stop at 12 primes,
+    whose product is just under 2^372, so a count that large (possible from 372 variables on)
+    came back reduced modulo the product. The list now grows on demand.
+    """
+    need = max(1, math.ceil(bits / 30))
+    q = PRIMES[-1] - 2
+    while len(PRIMES) < need:
+        if _is_prime(q):
+            PRIMES.append(q)
+        q -= 2
+    return PRIMES[:need]
+
+
 # ---------------------------------------------------------------------------
 # Brute force (reference, n <= 26)
 # ---------------------------------------------------------------------------
@@ -258,7 +274,7 @@ def energy_polynomial(n: int, clauses: Sequence[Clause], L: Optional[int] = None
     """
     m = len(clauses)
     L = m + 1 if L is None else L
-    primes = PRIMES[:max(1, math.ceil((n + 2) / 30))]
+    primes = _primes(n + 2)
     adj = primal_graph(n, clauses)
     if order is None:
         order, width = best_order(n, clauses)
@@ -285,7 +301,7 @@ def energy_polynomial(n: int, clauses: Sequence[Clause], L: Optional[int] = None
 
 def contract(variables: Sequence[int], clauses: Sequence[Clause], L: int, order: Sequence[int]) -> List[int]:
     """Exact N_0..N_{L-1} summing over `variables` only (every clause must use only these), in a given order."""
-    primes = PRIMES[:max(1, math.ceil((len(variables) + 2) / 30))]
+    primes = _primes(len(variables) + 2)
     factors = [_clause_factor(c, L) for c in clauses]
     order = [v for v in order if v in set(variables)]
     residues = [_eliminate(order, factors, order, p, L) for p in primes]

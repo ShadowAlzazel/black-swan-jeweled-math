@@ -49,6 +49,13 @@ async function setLab06(page, cfg) {
     await page.screenshot({ path: path.join(OUT, out), ...jpeg });
   }
 
+  // Lab 11 lives with its package: the triangular patch with its boundary twist on.
+  await page.goto('file://' + path.join(ROOT, 'experiments', '11_3sat_boundaries', '3sat-planar-holomorphic', 'planar_holomorphic_lab.html'));
+  await page.waitForTimeout(800);
+  await page.setChecked('#twist', true);
+  await page.waitForTimeout(700);
+  await page.screenshot({ path: path.join(OUT, 'lab11_planar_lab.jpg'), ...jpeg });
+
   // Lab 06: the two planes for several configurations.
   const jewels = [
     ['lab06_golden_rings.jpg', {}],

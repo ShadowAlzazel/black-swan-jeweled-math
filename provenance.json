@@ -791,9 +791,652 @@
           "reason": "Byte-identical to the archive's copies."
         }
       ]
+    },
+    {
+      "source_archive": "fang-and-fox-boundary-tilings-new-only.zip",
+      "archive_sha256": "1d1eef8a4b0fc6675ab09dabea0e81ea6b0201a213f1551465b4f58460e68e9d",
+      "destination": "experiments/11_3sat_boundaries/3sat-boundary-tilings (the archive's results/3sat-boundary-tilings; folder name kept because the packages import their siblings by it)",
+      "file_count": 20,
+      "files": [
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/AFFINE_CHART.md",
+          "original_path": "results/3sat-boundary-tilings/AFFINE_CHART.md",
+          "size_bytes": 5855,
+          "sha256": "02ed9dd3bc6471284b84382b60f8fa5e74d975953a8c7bf4df8522e2409867f8",
+          "repository_sha256": "02ed9dd3bc6471284b84382b60f8fa5e74d975953a8c7bf4df8522e2409867f8"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/NEW_FILES.json",
+          "original_path": "results/3sat-boundary-tilings/NEW_FILES.json",
+          "size_bytes": 3926,
+          "sha256": "820da31713ac30f9c4d2dd60af0c4e8d68a995b53e7407c923ad4a6e255f7b50",
+          "repository_sha256": "820da31713ac30f9c4d2dd60af0c4e8d68a995b53e7407c923ad4a6e255f7b50"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/ONE_XOR.md",
+          "original_path": "results/3sat-boundary-tilings/ONE_XOR.md",
+          "size_bytes": 7294,
+          "sha256": "c85a3b4d3509c10c7601347ee7245c586a97accf32bd4416ca0a64e89bdfce84",
+          "repository_sha256": "c85a3b4d3509c10c7601347ee7245c586a97accf32bd4416ca0a64e89bdfce84"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/ORBIT_BOUNDARY.md",
+          "original_path": "results/3sat-boundary-tilings/ORBIT_BOUNDARY.md",
+          "size_bytes": 5606,
+          "sha256": "f7300190fa6ff89aa1a72e1464715a67058c3ab5c763f78c28b328bd1b3d052f",
+          "repository_sha256": "f7300190fa6ff89aa1a72e1464715a67058c3ab5c763f78c28b328bd1b3d052f"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/PROOFS.md",
+          "original_path": "results/3sat-boundary-tilings/PROOFS.md",
+          "size_bytes": 10524,
+          "sha256": "439e315f267caf5aeccb2b16b64a17f04ee3c0d8ecf30486193ff163e770611f",
+          "repository_sha256": "439e315f267caf5aeccb2b16b64a17f04ee3c0d8ecf30486193ff163e770611f"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/README.md",
+          "original_path": "results/3sat-boundary-tilings/README.md",
+          "size_bytes": 9079,
+          "sha256": "045b2f30e9c36c9a4839a699b7d7be83121951e537098dd706be2743a3a572d8",
+          "repository_sha256": "045b2f30e9c36c9a4839a699b7d7be83121951e537098dd706be2743a3a572d8"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/affine_chart.py",
+          "original_path": "results/3sat-boundary-tilings/affine_chart.py",
+          "size_bytes": 7537,
+          "sha256": "6df10cb9d4761854906c2d3883929c1c0c920d22185e4784b466a90db467262b",
+          "repository_sha256": "6df10cb9d4761854906c2d3883929c1c0c920d22185e4784b466a90db467262b"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/affine_chart_results.json",
+          "original_path": "results/3sat-boundary-tilings/affine_chart_results.json",
+          "size_bytes": 8098,
+          "sha256": "e3b10a08dad83f628ed91e3a82c1bcb96c41e811af39bb188e9717606664f18d",
+          "repository_sha256": "e3b10a08dad83f628ed91e3a82c1bcb96c41e811af39bb188e9717606664f18d"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/boundary_growth.png",
+          "original_path": "results/3sat-boundary-tilings/boundary_growth.png",
+          "size_bytes": 97905,
+          "sha256": "584b09e51bd8c2b79994d03f79898d97507494629a08de9f115b2cd8fca96a8b",
+          "repository_sha256": "584b09e51bd8c2b79994d03f79898d97507494629a08de9f115b2cd8fca96a8b"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/grid_boundaries.py",
+          "original_path": "results/3sat-boundary-tilings/grid_boundaries.py",
+          "size_bytes": 3455,
+          "sha256": "9c887e9c983ced19e6a2a8fb04b9f07375aa61a90605fc92406596b2a4def6fb",
+          "repository_sha256": "9c887e9c983ced19e6a2a8fb04b9f07375aa61a90605fc92406596b2a4def6fb"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/one_xor_2sat.py",
+          "original_path": "results/3sat-boundary-tilings/one_xor_2sat.py",
+          "size_bytes": 4502,
+          "sha256": "af14b6b1886d901df75b3c0e2e8144fbb20672e4a8e5b4c2507112bab221e240",
+          "repository_sha256": "af14b6b1886d901df75b3c0e2e8144fbb20672e4a8e5b4c2507112bab221e240"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/one_xor_results.json",
+          "original_path": "results/3sat-boundary-tilings/one_xor_results.json",
+          "size_bytes": 5049,
+          "sha256": "3bc897baefced82f8719c9b349135c1a837327b6d7f98992c45472ff65077b50",
+          "repository_sha256": "3bc897baefced82f8719c9b349135c1a837327b6d7f98992c45472ff65077b50"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/orbit_boundary.py",
+          "original_path": "results/3sat-boundary-tilings/orbit_boundary.py",
+          "size_bytes": 4846,
+          "sha256": "8c60781e2bcea94583f17a89504cf17bc8fdc0aa06a153f9fa35287688e59dd6",
+          "repository_sha256": "8c60781e2bcea94583f17a89504cf17bc8fdc0aa06a153f9fa35287688e59dd6"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/orbit_results.json",
+          "original_path": "results/3sat-boundary-tilings/orbit_results.json",
+          "size_bytes": 17803,
+          "sha256": "b85f32d7e21a45f3279bd2997a034bf45cd4cd315c0c68bdc6eb0eb7fe369479",
+          "repository_sha256": "b85f32d7e21a45f3279bd2997a034bf45cd4cd315c0c68bdc6eb0eb7fe369479"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/plot_results.py",
+          "original_path": "results/3sat-boundary-tilings/plot_results.py",
+          "size_bytes": 3670,
+          "sha256": "0cc172f35805d6be043cbe01699902ae093fda7440a3dea5f6378bb00d935d8f",
+          "repository_sha256": "0cc172f35805d6be043cbe01699902ae093fda7440a3dea5f6378bb00d935d8f"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/results.json",
+          "original_path": "results/3sat-boundary-tilings/results.json",
+          "size_bytes": 8530,
+          "sha256": "de3c02ec8d9927b2b1d5473d6cb084423774427e84e336e8d7375ce8fe971a70",
+          "repository_sha256": "de3c02ec8d9927b2b1d5473d6cb084423774427e84e336e8d7375ce8fe971a70"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/run_affine_chart.py",
+          "original_path": "results/3sat-boundary-tilings/run_affine_chart.py",
+          "size_bytes": 5324,
+          "sha256": "0ce9e8247036604a8b414173fb8be4def2e9c92649c611f3c4acb6af2ba4c96a",
+          "repository_sha256": "0ce9e8247036604a8b414173fb8be4def2e9c92649c611f3c4acb6af2ba4c96a"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/run_experiments.py",
+          "original_path": "results/3sat-boundary-tilings/run_experiments.py",
+          "size_bytes": 10126,
+          "sha256": "bb0e6e19a25851e2ee45aad0185d54cede9ed7b734938222bf2ca01cad937c22",
+          "repository_sha256": "bb0e6e19a25851e2ee45aad0185d54cede9ed7b734938222bf2ca01cad937c22"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/run_one_xor.py",
+          "original_path": "results/3sat-boundary-tilings/run_one_xor.py",
+          "size_bytes": 9479,
+          "sha256": "a20d0b666b6458304e1f038cbfb7ca24645d9a7d19cf5bf0b93aad6a01c2251d",
+          "repository_sha256": "a20d0b666b6458304e1f038cbfb7ca24645d9a7d19cf5bf0b93aad6a01c2251d"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-tilings/symbolic_boundary.py",
+          "original_path": "results/3sat-boundary-tilings/symbolic_boundary.py",
+          "size_bytes": 6629,
+          "sha256": "026605a7bf12f3a2a19605a0396204695bc48ea712668973c74cab0d7e0cf087",
+          "repository_sha256": "026605a7bf12f3a2a19605a0396204695bc48ea712668973c74cab0d7e0cf087"
+        }
+      ],
+      "not_copied": [
+        {
+          "path": "the same ZIP, uploaded a second time",
+          "reason": "Byte-identical duplicate (same sha256)."
+        },
+        {
+          "path": "README_9.md (uploaded alongside)",
+          "reason": "Byte-identical to the archive's README.md."
+        }
+      ]
+    },
+    {
+      "source_archive": "fang-and-fox-boundary-branching-new-only.zip",
+      "archive_sha256": "13ab7124cd47726ae65d1817bc2bd1ece17de309d40680c6e7afd8a644f785cc",
+      "destination": "experiments/11_3sat_boundaries/3sat-boundary-branching (the archive's results/3sat-boundary-branching; folder name kept because the packages import their siblings by it)",
+      "file_count": 31,
+      "files": [
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/ADAPTIVE_NOTES.md",
+          "original_path": "results/3sat-boundary-branching/ADAPTIVE_NOTES.md",
+          "size_bytes": 8274,
+          "sha256": "50544c7f4e7b9ea08115c625e4fd86da1d75ad881cf421ee7823bb41a29e7956",
+          "repository_sha256": "50544c7f4e7b9ea08115c625e4fd86da1d75ad881cf421ee7823bb41a29e7956"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/ALL_BASES.md",
+          "original_path": "results/3sat-boundary-branching/ALL_BASES.md",
+          "size_bytes": 8274,
+          "sha256": "3a9c76b0a3db809dcf144da543db82e27dfaf8d35176539b454a76c238f9bb88",
+          "repository_sha256": "3a9c76b0a3db809dcf144da543db82e27dfaf8d35176539b454a76c238f9bb88"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/DUAL_PARITY.md",
+          "original_path": "results/3sat-boundary-branching/DUAL_PARITY.md",
+          "size_bytes": 10211,
+          "sha256": "69d2118a989ead1c9408c8bd2cf8e777fcca3bd921b62ae88bd6b9e1bc87a09b",
+          "repository_sha256": "69d2118a989ead1c9408c8bd2cf8e777fcca3bd921b62ae88bd6b9e1bc87a09b"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/NEW_FILES.json",
+          "original_path": "results/3sat-boundary-branching/NEW_FILES.json",
+          "size_bytes": 6122,
+          "sha256": "26276d5bc1ec04665e29151b701a9a68ee9fb150a854e5c3fbf0e516e20ac971",
+          "repository_sha256": "26276d5bc1ec04665e29151b701a9a68ee9fb150a854e5c3fbf0e516e20ac971"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/PHASE_NOTES.md",
+          "original_path": "results/3sat-boundary-branching/PHASE_NOTES.md",
+          "size_bytes": 6553,
+          "sha256": "712cd8530e181bd14fa21ebc0cb8b50bab0feb0cdc23d044b366dc83915707ef",
+          "repository_sha256": "712cd8530e181bd14fa21ebc0cb8b50bab0feb0cdc23d044b366dc83915707ef"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/README.md",
+          "original_path": "results/3sat-boundary-branching/README.md",
+          "size_bytes": 8204,
+          "sha256": "7ca293c02cd3392f79f1e68f812a89e2612fe9454e9a829311b22aadde332dd9",
+          "repository_sha256": "7ca293c02cd3392f79f1e68f812a89e2612fe9454e9a829311b22aadde332dd9"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/UNIVERSAL_REDUCTION.md",
+          "original_path": "results/3sat-boundary-branching/UNIVERSAL_REDUCTION.md",
+          "size_bytes": 4564,
+          "sha256": "9011049d066ff26e9fa46b74fdb0d76b243e4d2f1f558642a44b99e1a784296e",
+          "repository_sha256": "9011049d066ff26e9fa46b74fdb0d76b243e4d2f1f558642a44b99e1a784296e"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/adaptive_boundary.py",
+          "original_path": "results/3sat-boundary-branching/adaptive_boundary.py",
+          "size_bytes": 5950,
+          "sha256": "48dfbd48c7582dbf51af7ed7d8d4df5f04f860e972674aa58aa8f50df5e36fe4",
+          "repository_sha256": "48dfbd48c7582dbf51af7ed7d8d4df5f04f860e972674aa58aa8f50df5e36fe4"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/adaptive_results.json",
+          "original_path": "results/3sat-boundary-branching/adaptive_results.json",
+          "size_bytes": 7537,
+          "sha256": "4e5b9cd8741afcfb3eefcfee3eab8644b32e7fac17eef63988415691a430c3e9",
+          "repository_sha256": "4e5b9cd8741afcfb3eefcfee3eab8644b32e7fac17eef63988415691a430c3e9"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/default_unknown.cnf",
+          "original_path": "results/3sat-boundary-branching/default_unknown.cnf",
+          "size_bytes": 849,
+          "sha256": "b56c3e25617297a4426df843e4ddacf40703619bfebde2ba95d68957fd36004c",
+          "repository_sha256": "b56c3e25617297a4426df843e4ddacf40703619bfebde2ba95d68957fd36004c"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/difference_results.json",
+          "original_path": "results/3sat-boundary-branching/difference_results.json",
+          "size_bytes": 6360,
+          "sha256": "ffd73aa6304ca43ccf8259a3bcc3305036086581d66a3984f37d4aecbba01f0f",
+          "repository_sha256": "ffd73aa6304ca43ccf8259a3bcc3305036086581d66a3984f37d4aecbba01f0f"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/difference_transport.py",
+          "original_path": "results/3sat-boundary-branching/difference_transport.py",
+          "size_bytes": 6434,
+          "sha256": "0abacf88b62922d51458d90b56d3aa41644fd25cef702ae424694375fdca8bb4",
+          "repository_sha256": "0abacf88b62922d51458d90b56d3aa41644fd25cef702ae424694375fdca8bb4"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/dual_parity.py",
+          "original_path": "results/3sat-boundary-branching/dual_parity.py",
+          "size_bytes": 4745,
+          "sha256": "86ad8db8a6bc9961f16de025e70a9b54c1673aedbab96b3071d0a9ae5872ec3a",
+          "repository_sha256": "86ad8db8a6bc9961f16de025e70a9b54c1673aedbab96b3071d0a9ae5872ec3a"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/dual_results.json",
+          "original_path": "results/3sat-boundary-branching/dual_results.json",
+          "size_bytes": 8710,
+          "sha256": "8fe33016106cd56db5132f53399386e51f5cc6de1dd7d0d5a8ca5b1c35e3e903",
+          "repository_sha256": "8fe33016106cd56db5132f53399386e51f5cc6de1dd7d0d5a8ca5b1c35e3e903"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/jewel_results.json",
+          "original_path": "results/3sat-boundary-branching/jewel_results.json",
+          "size_bytes": 15941,
+          "sha256": "4d45841853fc06b316d02357c4e9e299166d4d6a07f5a8f501267eba607168ec",
+          "repository_sha256": "4d45841853fc06b316d02357c4e9e299166d4d6a07f5a8f501267eba607168ec"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/jewel_solver.py",
+          "original_path": "results/3sat-boundary-branching/jewel_solver.py",
+          "size_bytes": 2718,
+          "sha256": "2b8d53641dde4dbf65a7573f192220cfcd63f4c8eefeff57de1416ef1b86fbd0",
+          "repository_sha256": "2b8d53641dde4dbf65a7573f192220cfcd63f4c8eefeff57de1416ef1b86fbd0"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/nae_reduction.py",
+          "original_path": "results/3sat-boundary-branching/nae_reduction.py",
+          "size_bytes": 4099,
+          "sha256": "96f5a9addb44d96932b4c010b4b85ae7fd1c2cf4e9d7634e36f084b42b2714c0",
+          "repository_sha256": "96f5a9addb44d96932b4c010b4b85ae7fd1c2cf4e9d7634e36f084b42b2714c0"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/petal_dual.py",
+          "original_path": "results/3sat-boundary-branching/petal_dual.py",
+          "size_bytes": 4280,
+          "sha256": "32c942ddfdc8d52ab2f49b447190dd6ef3e187d45c5a11c4d75d3b838f55fca8",
+          "repository_sha256": "32c942ddfdc8d52ab2f49b447190dd6ef3e187d45c5a11c4d75d3b838f55fca8"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/petal_results.json",
+          "original_path": "results/3sat-boundary-branching/petal_results.json",
+          "size_bytes": 5296,
+          "sha256": "332fca7408eda2ff84d341ef966145b8d29529efd8e2200b27b834d77b579253",
+          "repository_sha256": "332fca7408eda2ff84d341ef966145b8d29529efd8e2200b27b834d77b579253"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/phase_results.json",
+          "original_path": "results/3sat-boundary-branching/phase_results.json",
+          "size_bytes": 6574,
+          "sha256": "0aba1baefc2ba48d7487e920afe814f75b5041f09256263f790b1d9c8c5a43b8",
+          "repository_sha256": "0aba1baefc2ba48d7487e920afe814f75b5041f09256263f790b1d9c8c5a43b8"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/phase_tree.py",
+          "original_path": "results/3sat-boundary-branching/phase_tree.py",
+          "size_bytes": 4814,
+          "sha256": "45aa40d207429109a8e64ccd507a78a9bed68cfc41a8c65b008d7325ff1718ff",
+          "repository_sha256": "45aa40d207429109a8e64ccd507a78a9bed68cfc41a8c65b008d7325ff1718ff"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/plot_experiment.py",
+          "original_path": "results/3sat-boundary-branching/plot_experiment.py",
+          "size_bytes": 4705,
+          "sha256": "4898482719870fcbf0fdb482646cafd19082054a4e0dd98caf13ea1336f6872c",
+          "repository_sha256": "4898482719870fcbf0fdb482646cafd19082054a4e0dd98caf13ea1336f6872c"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/reduction_results.json",
+          "original_path": "results/3sat-boundary-branching/reduction_results.json",
+          "size_bytes": 2051,
+          "sha256": "76a5134bbfd596dd57a6622f168f7a5d9bd00d3154dbe19831bce8bcfbd27395",
+          "repository_sha256": "76a5134bbfd596dd57a6622f168f7a5d9bd00d3154dbe19831bce8bcfbd27395"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/run_adaptive.py",
+          "original_path": "results/3sat-boundary-branching/run_adaptive.py",
+          "size_bytes": 6390,
+          "sha256": "90a404131b51f4da004fbb9a1d81fb33ced6a458a9c3660f0542ae9b532a5de7",
+          "repository_sha256": "90a404131b51f4da004fbb9a1d81fb33ced6a458a9c3660f0542ae9b532a5de7"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/run_difference.py",
+          "original_path": "results/3sat-boundary-branching/run_difference.py",
+          "size_bytes": 8112,
+          "sha256": "90a1ec69fc40a68064c9db72e1b91d8d5f28d707d680a7294553057168d84ee1",
+          "repository_sha256": "90a1ec69fc40a68064c9db72e1b91d8d5f28d707d680a7294553057168d84ee1"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/run_dual.py",
+          "original_path": "results/3sat-boundary-branching/run_dual.py",
+          "size_bytes": 5407,
+          "sha256": "ea3711c1c8506a32efc466ca314037d1f90c16baf58934cb4851f620fef034a1",
+          "repository_sha256": "ea3711c1c8506a32efc466ca314037d1f90c16baf58934cb4851f620fef034a1"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/run_jewel.py",
+          "original_path": "results/3sat-boundary-branching/run_jewel.py",
+          "size_bytes": 4471,
+          "sha256": "11adbe0e059c53cb6f37486fe42f9bf0e2b17ddd3291d273cc3908b432aa9cb2",
+          "repository_sha256": "11adbe0e059c53cb6f37486fe42f9bf0e2b17ddd3291d273cc3908b432aa9cb2"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/run_petal.py",
+          "original_path": "results/3sat-boundary-branching/run_petal.py",
+          "size_bytes": 5579,
+          "sha256": "0ff771073ba8344123f9fec6b3d2b66c72a77bc5ff4e67e10498de4df8f84cb6",
+          "repository_sha256": "0ff771073ba8344123f9fec6b3d2b66c72a77bc5ff4e67e10498de4df8f84cb6"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/run_phase.py",
+          "original_path": "results/3sat-boundary-branching/run_phase.py",
+          "size_bytes": 5321,
+          "sha256": "16f14f55c8e2a1a5b4537d6e3714b92bb2c0cf10c47536b8d21a53f15169e70d",
+          "repository_sha256": "16f14f55c8e2a1a5b4537d6e3714b92bb2c0cf10c47536b8d21a53f15169e70d"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/run_reduction.py",
+          "original_path": "results/3sat-boundary-branching/run_reduction.py",
+          "size_bytes": 5701,
+          "sha256": "8ecfa862f3484f544652ccc2f647cfb36e16a8853539c3f881a2ee8007c349fa",
+          "repository_sha256": "8ecfa862f3484f544652ccc2f647cfb36e16a8853539c3f881a2ee8007c349fa"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-boundary-branching/transport_and_phase.png",
+          "original_path": "results/3sat-boundary-branching/transport_and_phase.png",
+          "size_bytes": 111273,
+          "sha256": "4f35629566a2cef6c7d5ce8e3ea22bfa22ce25508a66a8ac3dc23089022454f5",
+          "repository_sha256": "4f35629566a2cef6c7d5ce8e3ea22bfa22ce25508a66a8ac3dc23089022454f5"
+        }
+      ],
+      "not_copied": [
+        {
+          "path": "the same ZIP, uploaded a second time",
+          "reason": "Byte-identical duplicate (same sha256)."
+        },
+        {
+          "path": "README_10.md (uploaded alongside)",
+          "reason": "Byte-identical to the archive's README.md."
+        }
+      ]
+    },
+    {
+      "source_archive": "fang-and-fox-3sat-beal-stage05-new-only.zip",
+      "archive_sha256": "109f2fa984ecb9e147b11e0f52e869bee4569fc8e791839cf238b07a18221466",
+      "destination": "experiments/11_3sat_boundaries/3sat-affine-boundary (the archive's results/3sat-affine-boundary; folder name kept because the packages import their siblings by it)",
+      "file_count": 11,
+      "files": [
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-affine-boundary/NEW_FILES.json",
+          "original_path": "results/3sat-affine-boundary/NEW_FILES.json",
+          "size_bytes": 2080,
+          "sha256": "44385d07177881faa8dea051720ae87d604fe157b2cc27016fbb475e022f1af3",
+          "repository_sha256": "44385d07177881faa8dea051720ae87d604fe157b2cc27016fbb475e022f1af3"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-affine-boundary/README.md",
+          "original_path": "results/3sat-affine-boundary/README.md",
+          "size_bytes": 8552,
+          "sha256": "f7bab7f65e456e1f69de49932c7e438d55bfd36035df69e3925ceda53d8f76e1",
+          "repository_sha256": "f7bab7f65e456e1f69de49932c7e438d55bfd36035df69e3925ceda53d8f76e1"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-affine-boundary/affine_sat.py",
+          "original_path": "results/3sat-affine-boundary/affine_sat.py",
+          "size_bytes": 10959,
+          "sha256": "91bc27217e52922a2f93805a491cf7422a084f53994165e877aa3dc783c3894d",
+          "repository_sha256": "91bc27217e52922a2f93805a491cf7422a084f53994165e877aa3dc783c3894d"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-affine-boundary/correlated.cnf",
+          "original_path": "results/3sat-affine-boundary/correlated.cnf",
+          "size_bytes": 104,
+          "sha256": "0b7c71c04e2b4ca2855bd2f8d9c5c7a6d01a55fbf7b0580848c144318e403a9c",
+          "repository_sha256": "0b7c71c04e2b4ca2855bd2f8d9c5c7a6d01a55fbf7b0580848c144318e403a9c"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-affine-boundary/plot_control.py",
+          "original_path": "results/3sat-affine-boundary/plot_control.py",
+          "size_bytes": 1999,
+          "sha256": "92b4433cb033f66a2557404bf48fc5925f216d0b4161c36af82f9a75a4cb0102",
+          "repository_sha256": "92b4433cb033f66a2557404bf48fc5925f216d0b4161c36af82f9a75a4cb0102"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-affine-boundary/prism_mixed.cnf",
+          "original_path": "results/3sat-affine-boundary/prism_mixed.cnf",
+          "size_bytes": 4121,
+          "sha256": "fe74336ef347ce3b6e7235aa5cccbd4ac98be92b35a813df302e96e81fda93f7",
+          "repository_sha256": "fe74336ef347ce3b6e7235aa5cccbd4ac98be92b35a813df302e96e81fda93f7"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-affine-boundary/run_experiments.py",
+          "original_path": "results/3sat-affine-boundary/run_experiments.py",
+          "size_bytes": 5021,
+          "sha256": "4dd249e6ea06d0502a3df87cc9ffecbdd0dd4e3dded14a1b0e2308bf437b1906",
+          "repository_sha256": "4dd249e6ea06d0502a3df87cc9ffecbdd0dd4e3dded14a1b0e2308bf437b1906"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-affine-boundary/sat_results.json",
+          "original_path": "results/3sat-affine-boundary/sat_results.json",
+          "size_bytes": 6347,
+          "sha256": "ef7f6dc683261b3299c6f908abd87510ff5ed10003101eebfde7271814ad447f",
+          "repository_sha256": "ef7f6dc683261b3299c6f908abd87510ff5ed10003101eebfde7271814ad447f"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-affine-boundary/tetrahedron_control.png",
+          "original_path": "results/3sat-affine-boundary/tetrahedron_control.png",
+          "size_bytes": 106020,
+          "sha256": "c63db6d78908c8db8dfe3c016e09558cc1ea66436e3d5edaef48595c9e8c25fc",
+          "repository_sha256": "c63db6d78908c8db8dfe3c016e09558cc1ea66436e3d5edaef48595c9e8c25fc"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-affine-boundary/tetrahedron_even.cnf",
+          "original_path": "results/3sat-affine-boundary/tetrahedron_even.cnf",
+          "size_bytes": 163,
+          "sha256": "9fa4c20d987e11a768d3a3c28960c154f451399975f491fdb36a997c2ae2e1a4",
+          "repository_sha256": "9fa4c20d987e11a768d3a3c28960c154f451399975f491fdb36a997c2ae2e1a4"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-affine-boundary/tetrahedron_odd.cnf",
+          "original_path": "results/3sat-affine-boundary/tetrahedron_odd.cnf",
+          "size_bytes": 163,
+          "sha256": "2d62605bd07b2f7426edbb20e0093a5b58c32e28c0ce3ce49610cceb58ba349a",
+          "repository_sha256": "2d62605bd07b2f7426edbb20e0093a5b58c32e28c0ce3ce49610cceb58ba349a"
+        }
+      ],
+      "not_copied": [
+        {
+          "path": "results/beal-flowers/05_transport_pullback (32 files)",
+          "reason": "Beal Stage 05 is Lemma Office work, not a Black Swan experiment; it is kept in the Fang & Fox Lemma Office with its review."
+        },
+        {
+          "path": "README_7.md (uploaded alongside)",
+          "reason": "Byte-identical to the archive's 3sat-affine-boundary/README.md."
+        }
+      ]
+    },
+    {
+      "source_archive": "fang-and-fox-planar-holomorphic-new-only.zip",
+      "archive_sha256": "480eea49be04db49909a73e762e451568d40859edc642c24914e4d051556e333",
+      "destination": "experiments/11_3sat_boundaries/3sat-planar-holomorphic (the archive's results/3sat-planar-holomorphic; folder name kept because the packages import their siblings by it)",
+      "file_count": 21,
+      "files": [
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/CLOSURES.md",
+          "original_path": "results/3sat-planar-holomorphic/CLOSURES.md",
+          "size_bytes": 5380,
+          "sha256": "a41e189199b4309a9c9eaa72bafccc031e2cc5500b647ede9c1c86743b3c6b2c",
+          "repository_sha256": "a41e189199b4309a9c9eaa72bafccc031e2cc5500b647ede9c1c86743b3c6b2c"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/DYNAMICS.md",
+          "original_path": "results/3sat-planar-holomorphic/DYNAMICS.md",
+          "size_bytes": 4305,
+          "sha256": "b62eb42f02aee8fa414445a7261b98a9c06e4809b361ddd97671e6bd145aeeb2",
+          "repository_sha256": "b62eb42f02aee8fa414445a7261b98a9c06e4809b361ddd97671e6bd145aeeb2"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/NEW_FILES.json",
+          "original_path": "results/3sat-planar-holomorphic/NEW_FILES.json",
+          "size_bytes": 3748,
+          "sha256": "fe76284dbd8c4488b40b4fc9eac81a0a55fcf0a7a9ef5a7b7b8a2a0cb0e470fc",
+          "repository_sha256": "fe76284dbd8c4488b40b4fc9eac81a0a55fcf0a7a9ef5a7b7b8a2a0cb0e470fc"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/PENROSE.md",
+          "original_path": "results/3sat-planar-holomorphic/PENROSE.md",
+          "size_bytes": 3801,
+          "sha256": "31909e39c433e1edca1aaf45f23ef40e13816f91c7e0a206af2f0ae4170d94ec",
+          "repository_sha256": "31909e39c433e1edca1aaf45f23ef40e13816f91c7e0a206af2f0ae4170d94ec"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/PLANAR.md",
+          "original_path": "results/3sat-planar-holomorphic/PLANAR.md",
+          "size_bytes": 4433,
+          "sha256": "b39cb46cf9c0173b32ad92b27ed17a77664c134608ce7ad5320941b0ce9bba1d",
+          "repository_sha256": "b39cb46cf9c0173b32ad92b27ed17a77664c134608ce7ad5320941b0ce9bba1d"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/README.md",
+          "original_path": "results/3sat-planar-holomorphic/README.md",
+          "size_bytes": 5172,
+          "sha256": "6fcf9220ed02695a28dfd0efe437238cea99952defd908f52bcf810f9d5ad98b",
+          "repository_sha256": "6fcf9220ed02695a28dfd0efe437238cea99952defd908f52bcf810f9d5ad98b"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/REWEIGHT.md",
+          "original_path": "results/3sat-planar-holomorphic/REWEIGHT.md",
+          "size_bytes": 5265,
+          "sha256": "0493433993973f579c4d843284945f5c16df6f7e36c19bcfbf3d8e204d1c0b8b",
+          "repository_sha256": "0493433993973f579c4d843284945f5c16df6f7e36c19bcfbf3d8e204d1c0b8b"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/closure_parity.py",
+          "original_path": "results/3sat-planar-holomorphic/closure_parity.py",
+          "size_bytes": 7302,
+          "sha256": "dac11d513e700c11648a459e81cc12d872b4cc84054d8780eaa5a50d0fe561c7",
+          "repository_sha256": "dac11d513e700c11648a459e81cc12d872b4cc84054d8780eaa5a50d0fe561c7"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/closure_results.json",
+          "original_path": "results/3sat-planar-holomorphic/closure_results.json",
+          "size_bytes": 4521,
+          "sha256": "f16757ab077242ec2583176c8cfe3426920455aea993745af51b9fc074de16df",
+          "repository_sha256": "f16757ab077242ec2583176c8cfe3426920455aea993745af51b9fc074de16df"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/lab.template.html",
+          "original_path": "results/3sat-planar-holomorphic/lab.template.html",
+          "size_bytes": 13978,
+          "sha256": "708b28157e4d3df75f092a4c52603149f84543607ef892b64893ce289200f8aa",
+          "repository_sha256": "708b28157e4d3df75f092a4c52603149f84543607ef892b64893ce289200f8aa"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/penrose_patch.py",
+          "original_path": "results/3sat-planar-holomorphic/penrose_patch.py",
+          "size_bytes": 7834,
+          "sha256": "624a05b4209e0052cff9d12762be9d2f2da063b2da044e278d079398b30076d6",
+          "repository_sha256": "624a05b4209e0052cff9d12762be9d2f2da063b2da044e278d079398b30076d6"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/planar_holomorphic_lab.html",
+          "original_path": "results/3sat-planar-holomorphic/planar_holomorphic_lab.html",
+          "size_bytes": 173202,
+          "sha256": "3b89cbbc55ab1d77d8d0e43d9039574d48fae80a2aee4ed886ff4ec5f6b269db",
+          "repository_sha256": "3b89cbbc55ab1d77d8d0e43d9039574d48fae80a2aee4ed886ff4ec5f6b269db"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/planar_matching.py",
+          "original_path": "results/3sat-planar-holomorphic/planar_matching.py",
+          "size_bytes": 8772,
+          "sha256": "3679d04c2a8be6ad3f8b7a8b0c86901caf5480a831504279510b4ee0db615dd0",
+          "repository_sha256": "3679d04c2a8be6ad3f8b7a8b0c86901caf5480a831504279510b4ee0db615dd0"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/planar_results.json",
+          "original_path": "results/3sat-planar-holomorphic/planar_results.json",
+          "size_bytes": 7264,
+          "sha256": "bca4792da73f52ca9b580fe9b601bf5a12e986373dc13f1a045e0f16809a2543",
+          "repository_sha256": "bca4792da73f52ca9b580fe9b601bf5a12e986373dc13f1a045e0f16809a2543"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/requirements.txt",
+          "original_path": "results/3sat-planar-holomorphic/requirements.txt",
+          "size_bytes": 25,
+          "sha256": "21250274aebc6de3f292efaaae25084b9ac7d62b32bb60b2ac7f1d4e071f588e",
+          "repository_sha256": "21250274aebc6de3f292efaaae25084b9ac7d62b32bb60b2ac7f1d4e071f588e"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/reweight.py",
+          "original_path": "results/3sat-planar-holomorphic/reweight.py",
+          "size_bytes": 6645,
+          "sha256": "a2a678e86a33a916ef9a9788afe5ba186be0e1e250f4685ac424418e9cf467ee",
+          "repository_sha256": "a2a678e86a33a916ef9a9788afe5ba186be0e1e250f4685ac424418e9cf467ee"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/reweight_results.json",
+          "original_path": "results/3sat-planar-holomorphic/reweight_results.json",
+          "size_bytes": 3588,
+          "sha256": "bfac239b8d703c43c4c019f5e8e71f1203985e59e995f134b99ba0d40e336cb1",
+          "repository_sha256": "bfac239b8d703c43c4c019f5e8e71f1203985e59e995f134b99ba0d40e336cb1"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/ring_dynamics.py",
+          "original_path": "results/3sat-planar-holomorphic/ring_dynamics.py",
+          "size_bytes": 3311,
+          "sha256": "09de85a691b822de81560a2d4322a03ac5f0c1ee66a33ece3b3a3570a464e9dc",
+          "repository_sha256": "09de85a691b822de81560a2d4322a03ac5f0c1ee66a33ece3b3a3570a464e9dc"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/run_closure.py",
+          "original_path": "results/3sat-planar-holomorphic/run_closure.py",
+          "size_bytes": 6428,
+          "sha256": "6ab6deb95a76321bf25a04840a0cb99fcb889cab9a1bae90bf3d17f7353aa7e6",
+          "repository_sha256": "6ab6deb95a76321bf25a04840a0cb99fcb889cab9a1bae90bf3d17f7353aa7e6"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/run_planar.py",
+          "original_path": "results/3sat-planar-holomorphic/run_planar.py",
+          "size_bytes": 7557,
+          "sha256": "ded0b633e9bc33c4ff8a003b764c1821768d043e9f62ce2aa407afac87fd83c2",
+          "repository_sha256": "ded0b633e9bc33c4ff8a003b764c1821768d043e9f62ce2aa407afac87fd83c2"
+        },
+        {
+          "path": "experiments/11_3sat_boundaries/3sat-planar-holomorphic/run_reweight.py",
+          "original_path": "results/3sat-planar-holomorphic/run_reweight.py",
+          "size_bytes": 4839,
+          "sha256": "d6c6ecc0d3aedf1a09064cc7498a86002d6b020878877e566929151e3cb59a45",
+          "repository_sha256": "d6c6ecc0d3aedf1a09064cc7498a86002d6b020878877e566929151e3cb59a45"
+        }
+      ]
     }
   ],
-  "total_files": 101,
+  "total_files": 184,
   "modifications": [
     {
       "path": "experiments/03_golden_sweep/run_sweep.py",
@@ -854,6 +1497,12 @@
       "reason": "Integration section appended (reproduction, browser check, independent checks B1-B2, S1-S3, A1, G1, connections); the delivered sections are unchanged.",
       "original_archive_sha256": "75a0bf435fd6212f22393a117d1c38dab4ec8cda6695558abc1b96a057916784",
       "repository_sha256": "4b93b669d57e020d1ae458fe5e5cb26d2867ad6231f966c222dd46b0f69eac53"
+    },
+    {
+      "path": "experiments/05_counting_jewels/counting.py",
+      "reason": "Not an archive member; recorded because its behaviour changed. The Chinese-remainder prime list stopped at twelve 31-bit primes (product just under 2^372), so a count that large, possible from 372 variables on, came back reduced modulo the product. _primes() now extends the list on demand; for 358 variables or fewer it returns the same primes as before, so no earlier recorded count changes (the largest had 169 variables). Found by Experiment 11's integration check K1 (trees of flowers up to 1,537 variables). A dated note was appended to the Experiment 05 report.",
+      "previous_repository_sha256": "cf6cbc15abf7d554959ed5d3aea3fb78cc5f35c24fb5f4bd9348f6e132f20b8f",
+      "repository_sha256": "fffd692e824fcd254ba46b62aea0334482dfd9710abc2774d7504bc232595cfe"
     }
   ],
   "verification": {
@@ -880,7 +1529,12 @@
         "Experiment 08 lab: check_lab08.py confirms the harmonic split to n = 20,000, the recorded walk and its stored arclengths (within 2e-12).",
         "Experiment 10: in a clean copy at 884a9f3 every script regenerates its outputs and the lab byte-identically.",
         "Experiment 10: integration_checks.py passes (every completed boundary count equals Experiment 05's contraction; 49 witnesses; DPLL confirms the 3 UNSAT formulas; FFT census 16/57/57 realized pairs; spectral equals tiling on 7,350 subsets; seam polynomials exact; gluing collision).",
-        "Experiment 10 lab: Chromium at 1200 and 390 px, every control setting, no console errors, no horizontal overflow, no NaN."
+        "Experiment 10 lab: Chromium at 1200 and 390 px, every control setting, no console errors, no horizontal overflow, no NaN.",
+        "Experiment 11: every one of the 83 imported files matches its archive member (sha256), and the loose README uploads match the archive copies.",
+        "Experiment 11: in clean copies at 98f5b1f all 14 --verify replays pass; regenerating reproduces every result file, the four DIMACS inputs and the planar lab byte for byte (the three Matplotlib PNGs differ only in text rendering).",
+        "Experiment 11: integration_checks.py passes (K1 counts by Experiment 05's contraction up to 1292 bits, zeros confirmed by DPLL up to 100 variables and certified by the exact count above that; K2 Experiment 06's XOR kernel and counting lemma; K3 equal levels and Gram matrix 8I with 8 and 0 models; K4 Experiment 10's table holds exactly F(h + 2) entries at straight grid cuts, counts equal 2^E times A006506).",
+        "Experiment 11 tripwire: backdoor budget 0.49-0.50 n up to n = 100; jewel solver branch nodes double about every 10.5 variables (n = 20-60, UNSAT, beside DPLL); affine residual rank n and selector parity rank m. Not triggered.",
+        "Experiment 11 lab: Chromium at 1200 and 390 px, 29 control settings each, no console errors, no horizontal overflow, no NaN, no network requests."
       ]
     }
   },
@@ -1005,6 +1659,26 @@
       "path": "images/lab10_boundaries_lab.jpg",
       "reason": "Screenshot of web/10_boundaries_shadows_lab.html for the journey page (make_site_images.js).",
       "repository_sha256": "024a07ab605eba101b97a12854c597c780f9fb47c7d2f81d90851ae15422fcf9"
+    },
+    {
+      "path": "experiments/11_3sat_boundaries/README.md",
+      "reason": "Report written when Experiment 11 was integrated: the four packages, what is known and useful (from the Lemma Office reviews), reproduction, the integration checks and the P = NP tripwire controls.",
+      "repository_sha256": "9a04a9ec39432768dfa8f2aa20331e2e923224de2b1abe9582f123abb142b581"
+    },
+    {
+      "path": "experiments/11_3sat_boundaries/integration_checks.py",
+      "reason": "Independent checks run when Experiment 11 was integrated: counts by Experiment 05's contraction and Experiment 06's DPLL, Experiment 06's XOR kernel, Experiment 07's levels, Experiment 10's boundary table on the grid seam, and tripwire controls T1-T3 on unplanted threshold formulas.",
+      "repository_sha256": "9176d8e53ef0543bb69540fe3e83c599c171a26d2c22d2894b17f969b126b237"
+    },
+    {
+      "path": "experiments/11_3sat_boundaries/integration_checks.json",
+      "reason": "Output of integration_checks.py.",
+      "repository_sha256": "ec8fbf37c89c90dd92272c41a98b5bae1c37d35e888a7581def8a17030158ffc"
+    },
+    {
+      "path": "images/lab11_planar_lab.jpg",
+      "reason": "Screenshot of the planar lab with its boundary twist on, for the journey page (make_site_images.js).",
+      "repository_sha256": "5e3a74a203447f8887405a427a80a84641371422a4e9402a8097e8a63fcaf05d"
     }
   ]
 }

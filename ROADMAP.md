@@ -1,6 +1,6 @@
 # Roadmap
 
-Black Swan asks whether a satisfiability landscape can be reshaped so that its solutions stay fixed while the paths to them become easier to find. Ten experiments in, this page says what we now know, and what to explore next. Every item has a question, a method that reuses code already here, a prediction, and a test that would tell us we were wrong.
+Black Swan asks whether a satisfiability landscape can be reshaped so that its solutions stay fixed while the paths to them become easier to find. Eleven experiments in, this page says what we now know, and what to explore next. Every item has a question, a method that reuses code already here, a prediction, and a test that would tell us we were wrong.
 
 Sizes: **S** is one sitting, **M** a few sessions, **L** a project. Tags follow the repository: **proven**, **open**, **observed**. If anything on this list ever looks like evidence that P = NP, the tripwire in [CLAUDE.md](CLAUDE.md) applies first.
 
@@ -18,6 +18,7 @@ Sizes: **S** is one sitting, **M** a few sessions, **L** a project. Tags follow 
 | 08 Harmonic arclength | A lab so far (its package is still to come): a short or folded path can stand for an exponential number of flips, so arclength in a display plane is not work (**proven**). Its harmonic gap claims check numerically to n = 20,000 (**observed**). |
 | 09 Spectral crystals | Equal variance is not equal structure, on rings, tiling graphs and Legendre spheres (**proven** identities). Across 480 sphere assays no sampler wins every task (**observed**). Delayed clause memory beat fixed weights in every disagreeing pair of a small study, at every lag (**observed**). Bridge: a CNF's roughness is its mean Walsh level, highest for the XOR look-alike (**proven**). |
 | 10 Boundaries and shadows | Counting by an exact boundary table is correct for any order (**proven**), and costs about 2^frontier: 16 entries for a 4 × 8 strip in row order, over 4,096 in a random order (**observed**). Summaries that forget labels cannot support gluing (**proven**). A full shadow census of ℤ₈, ℤ₁₂, ℤ₁₆ separates necessary filters from realizability (**observed**). |
+| 11 3SAT boundaries | What a cut must carry depends on the question. A straight grid cut of height h must keep exactly F(h + 2) types, and no change of basis on either side compresses the seam relation (**proven**). Asking only which futures can be completed stays polynomial when the rest is binary clauses (**proven**, classical). Two formulas with the same signed Gram matrix have 8 and 0 models (**proven**). Planar not-all-equal patches are solved exactly by matching (**proven**, Barahona). Every polynomial bound is for a named class; on unplanted threshold formulas the methods grow exponentially (**observed**). |
 
 The pattern so far: structure helps only when the formula itself has it (geometry, planted hints). Methods that read local hints fail on formulas without hints. Exact counting tells the truth about a landscape at a price set by its width.
 
@@ -28,6 +29,7 @@ The pattern so far: structure helps only when the formula itself has it (geometr
 * **Method:** generate unplanted random 3-SAT at α = 4.26 for n = 20 to about 36. Label every formula SAT or UNSAT with exact counts from `counting.py`, slicing as needed. Add quietly planted formulas below the condensation threshold (≈ 3.86 for random 3-SAT; Krzakala and Zdeborová 2009), where planting leaves no trace, and the planted 3-XOR look-alike. Then write one command, `benchmarks/tripwire.py`, that runs any solver across sizes and fits its work against n.
 * **Prediction:** every method we have scales exponentially on this suite.
 * **How we would know otherwise:** a fitted exponent near zero that survives the five checks in CLAUDE.md.
+* **New data (Experiment 11):** `experiments/11_3sat_boundaries/integration_checks.py` (checks T1–T3) is a first piece of this harness. It runs three methods that have polynomial bounds for named classes on unplanted formulas at α = 4.26. The backdoor budget τ is 0.49–0.50 n up to n = 100. The combined jewel solver's branch nodes double about every 10.5 variables from n = 20 to 60 on UNSAT formulas, beside Experiment 06's DPLL on the same formulas. The parity ranks are n and m. All of it is exponential, as predicted (**observed**). The harness still needs exact SAT/UNSAT labels at larger n and the quietly planted family.
 
 ### R2. Reweighting moves the zeros but never the solutions (**S**)
 * **Question:** what does Black Swan's reweighting do to the energy polynomial?
@@ -99,10 +101,12 @@ Johnson's method fixes bits using the expected number of violated clauses (first
 * **Method:** try nested dissection (George 1973) on the tile adjacency graph, and orders that eliminate whole supertiles while keeping their boundaries. Then attempt exact counts on larger patches, such as the 625-triangle pinwheel, by slicing.
 * **Prediction:** nested dissection matches min-fill. The hierarchy helps only if its supertiles have short boundaries.
 * **New data (Experiment 10):** on long strips a plain row sweep beats Experiment 05's min-fill heuristic (frontier 8 against width 13 at 128 variables); on hat and pinwheel patches the heuristic beats coordinate sweeps (5–10 against 7–13). Try both, and nested dissection, on the same formulas.
+* **New data (Experiment 11):** on a grid no order escapes the boundary. A straight column cut of height h must keep F(h + 2) types in any basis, and every sweep order of an h × h grid has some cut that needs at least 2^(h/96) (**proven**, tilings package; Bova–Slivovsky give the classical decision-diagram form). Orders alone cannot beat φ^h there. The gain comes from changing what the cut carries: asking only which futures can be completed keeps a 40 × 40 grid's 6,240 clauses at a peak of 3,120 binary clauses.
 
 ### R12. XOR-SAT and the sheaf obstruction (**S**)
 * **Background:** for XOR systems, an unsatisfiable core is a set of equations whose left sides cancel and whose right sides sum to 1. That is a first-cohomology obstruction, and Gaussian elimination finds it in polynomial time (**proven**). FURTHER_EXPLORATIONS #4 asks for the same thing in 3-SAT, where no such shortcut is known.
 * **Method:** draw the XOR obstruction on the look-alike instances, and show how the same picture fails for 3-SAT. Experiment 06's `xor_kernel.py` already computes the certificates (rows XOR-ing to 0 = 1); what remains is the picture and the 3-SAT contrast.
+* **New data (Experiment 11):** the selector encoding makes the contrast exact. Every strict 3-SAT formula becomes binary clauses plus one parity triple per clause on fresh variables, so its parity rows are independent (rank m, checked on threshold formulas) and hold no 0 = 1 certificate on their own (**proven**). The obstruction lives where the parity rows meet the binary clauses: the branching package's transport leaves at least m − n cycle equations (**proven**). One parity row over 2-SAT is polynomial (Stroeks–Terhal), and r rows cost n^O(r). The Lemma Office notes that the problem is W[1]-hard in r, so this dependence on r is essentially the best possible unless the Exponential Time Hypothesis fails (**proven** by a standard reduction; the second statement assumes ETH).
 
 ## Bridges to the Lemma Office
 

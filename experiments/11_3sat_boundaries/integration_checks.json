@@ -1,0 +1,976 @@
+{
+  "K1_counts": {
+    "rows": [
+      {
+        "instance": "3sat-affine-boundary/tetrahedron_even.cnf",
+        "variables": 6,
+        "clauses": 16,
+        "exp05_count": "8",
+        "expected": "8",
+        "agree": true
+      },
+      {
+        "instance": "3sat-affine-boundary/tetrahedron_odd.cnf",
+        "variables": 6,
+        "clauses": 16,
+        "exp05_count": "0",
+        "expected": "0",
+        "agree": true,
+        "exp06_dpll": "UNSAT"
+      },
+      {
+        "instance": "3sat-affine-boundary/prism_mixed.cnf",
+        "variables": 120,
+        "clauses": 321,
+        "exp05_count": "1924145348608",
+        "expected": "1924145348608",
+        "agree": true
+      },
+      {
+        "instance": "3sat-affine-boundary/correlated.cnf",
+        "variables": 8,
+        "clauses": 10,
+        "exp05_count": "48",
+        "expected": "48",
+        "agree": true
+      },
+      {
+        "instance": "3sat-boundary-branching/default_unknown.cnf",
+        "variables": 18,
+        "clauses": 77,
+        "exp05_count": "26",
+        "exp06_dpll": "SAT",
+        "note": "the combined jewel solver returns UNKNOWN on it at depth 4 (replayed)",
+        "agree": true
+      },
+      {
+        "instance": "twelve disjoint positive clauses",
+        "variables": 36,
+        "clauses": 12,
+        "exp05_count": "13841287201",
+        "expected": "13841287201",
+        "agree": true
+      },
+      {
+        "instance": "tree of flowers, height 0",
+        "variables": 3,
+        "clauses": 2,
+        "exp05_count": "6",
+        "expected": "6",
+        "agree": true
+      },
+      {
+        "instance": "tree of flowers, height 0, bad leaf",
+        "variables": 7,
+        "clauses": 10,
+        "exp05_count": "0",
+        "expected": "0",
+        "agree": true,
+        "exp06_dpll": "UNSAT"
+      },
+      {
+        "instance": "tree of flowers, height 2",
+        "variables": 21,
+        "clauses": 20,
+        "exp05_count": "212544",
+        "expected": "212544",
+        "agree": true
+      },
+      {
+        "instance": "tree of flowers, height 2, bad leaf",
+        "variables": 25,
+        "clauses": 28,
+        "exp05_count": "0",
+        "expected": "0",
+        "agree": true,
+        "exp06_dpll": "UNSAT"
+      },
+      {
+        "instance": "tree of flowers, height 4",
+        "variables": 93,
+        "clauses": 92,
+        "exp05_count": "376396479808265716236288",
+        "expected": "376396479808265716236288",
+        "agree": true
+      },
+      {
+        "instance": "tree of flowers, height 4, bad leaf",
+        "variables": 97,
+        "clauses": 100,
+        "exp05_count": "0",
+        "expected": "0",
+        "agree": true,
+        "exp06_dpll": "UNSAT"
+      },
+      {
+        "instance": "tree of flowers, height 6",
+        "variables": 381,
+        "clauses": 380,
+        "exp05_count": "3898249167452103143351853934558368322410005112614288431240519429062448460358744527697048244322304",
+        "expected": "3898249167452103143351853934558368322410005112614288431240519429062448460358744527697048244322304",
+        "agree": true
+      },
+      {
+        "instance": "tree of flowers, height 6, bad leaf",
+        "variables": 385,
+        "clauses": 388,
+        "exp05_count": "0",
+        "expected": "0",
+        "agree": true,
+        "exp06_dpll": "not run: the exact count is the certificate"
+      },
+      {
+        "instance": "tree of flowers, height 8",
+        "variables": 1533,
+        "clauses": 1532,
+        "exp05_count": "45833215083525133676432113827931017092344735766341800778298550835507796119913285958407423008694892599012159256564714808925972624384345432832122379095321829244995329070204222885539473726650507343251437872498404669866695695053010148039798334163067999556676917063370379348189170071254126926828647436548015214354919882930180334169438402569048689580797934235052723481758233501752723445978759168",
+        "expected": "45833215083525133676432113827931017092344735766341800778298550835507796119913285958407423008694892599012159256564714808925972624384345432832122379095321829244995329070204222885539473726650507343251437872498404669866695695053010148039798334163067999556676917063370379348189170071254126926828647436548015214354919882930180334169438402569048689580797934235052723481758233501752723445978759168",
+        "agree": true
+      },
+      {
+        "instance": "tree of flowers, height 8, bad leaf",
+        "variables": 1537,
+        "clauses": 1540,
+        "exp05_count": "0",
+        "expected": "0",
+        "agree": true,
+        "exp06_dpll": "not run: the exact count is the certificate"
+      }
+    ],
+    "largest_count_bits": 1292,
+    "default_unknown_count": "26",
+    "dpll_on_bad_trees_cap_200000": [
+      {
+        "height": 2,
+        "variables": 25,
+        "status": "UNSAT",
+        "dpll_nodes": 39
+      },
+      {
+        "height": 4,
+        "variables": 97,
+        "status": "UNSAT",
+        "dpll_nodes": 23651
+      },
+      {
+        "height": 6,
+        "variables": 385,
+        "status": "UNKNOWN",
+        "dpll_nodes": 200000
+      }
+    ],
+    "ok": true
+  },
+  "all_ok": true,
+  "finished": true,
+  "K2_xor_kernel": {
+    "tetrahedron_even": {
+      "status": "SAT",
+      "equations": 4,
+      "rank": 3,
+      "nullity": 3,
+      "residual_clauses": 0,
+      "projected_rank": 0,
+      "representatives": 1,
+      "passing": 1,
+      "count": "8",
+      "expected": "8",
+      "agree": true
+    },
+    "tetrahedron_odd": {
+      "status": "UNSAT",
+      "equations": 4,
+      "rank": 3,
+      "nullity": 3,
+      "residual_clauses": 0,
+      "certificate_rows": 4,
+      "count": "0",
+      "expected": "0",
+      "agree": true
+    },
+    "prism_mixed": {
+      "status": "UNKNOWN",
+      "equations": 80,
+      "rank": 79,
+      "nullity": 41,
+      "residual_clauses": 1,
+      "projected_rank": 3,
+      "representatives": 8,
+      "passing": 7,
+      "count": "1924145348608",
+      "expected": "1924145348608",
+      "agree": true
+    },
+    "correlated": {
+      "status": "UNKNOWN",
+      "equations": 2,
+      "rank": 2,
+      "nullity": 6,
+      "residual_clauses": 2,
+      "projected_rank": 5,
+      "representatives": 32,
+      "passing": 24,
+      "count": "48",
+      "expected": "48",
+      "agree": true
+    },
+    "ok": true
+  },
+  "K3_levels_and_gram": {
+    "tetrahedron_even": {
+      "level_weights": {
+        "3": 1.0
+      },
+      "level1_hint_zero": true,
+      "gram_is_8I": true,
+      "models": 8
+    },
+    "tetrahedron_odd": {
+      "level_weights": {
+        "3": 1.0
+      },
+      "level1_hint_zero": true,
+      "gram_is_8I": true,
+      "models": 0
+    },
+    "ok": true
+  },
+  "K4_grid_seam": {
+    "rows": [
+      {
+        "grid": "2x2",
+        "variables": 8,
+        "clauses": 8,
+        "straight_cut_states": [
+          3
+        ],
+        "straight_cut_frontier": [
+          2
+        ],
+        "F_h+2": 3,
+        "peak_states": 8,
+        "count_bits": 7,
+        "count_equals_2^E_times_independent_sets": true,
+        "exp05_agrees": true,
+        "independent_sets": 7,
+        "A006506": 7
+      },
+      {
+        "grid": "3x3",
+        "variables": 21,
+        "clauses": 24,
+        "straight_cut_states": [
+          5
+        ],
+        "straight_cut_frontier": [
+          3
+        ],
+        "F_h+2": 5,
+        "peak_states": 12,
+        "count_bits": 18,
+        "count_equals_2^E_times_independent_sets": true,
+        "exp05_agrees": true,
+        "independent_sets": 63,
+        "A006506": 63
+      },
+      {
+        "grid": "4x4",
+        "variables": 40,
+        "clauses": 48,
+        "straight_cut_states": [
+          8
+        ],
+        "straight_cut_frontier": [
+          4
+        ],
+        "F_h+2": 8,
+        "peak_states": 20,
+        "count_bits": 35,
+        "count_equals_2^E_times_independent_sets": true,
+        "exp05_agrees": true,
+        "independent_sets": 1234,
+        "A006506": 1234
+      },
+      {
+        "grid": "5x5",
+        "variables": 65,
+        "clauses": 80,
+        "straight_cut_states": [
+          13
+        ],
+        "straight_cut_frontier": [
+          5
+        ],
+        "F_h+2": 13,
+        "peak_states": 32,
+        "count_bits": 56,
+        "count_equals_2^E_times_independent_sets": true,
+        "exp05_agrees": true,
+        "independent_sets": 55447,
+        "A006506": 55447
+      },
+      {
+        "grid": "6x6",
+        "variables": 96,
+        "clauses": 120,
+        "straight_cut_states": [
+          21
+        ],
+        "straight_cut_frontier": [
+          6
+        ],
+        "F_h+2": 21,
+        "peak_states": 52,
+        "count_bits": 83,
+        "count_equals_2^E_times_independent_sets": true,
+        "exp05_agrees": true,
+        "independent_sets": 5598861,
+        "A006506": 5598861
+      },
+      {
+        "grid": "7x7",
+        "variables": 133,
+        "clauses": 168,
+        "straight_cut_states": [
+          34
+        ],
+        "straight_cut_frontier": [
+          7
+        ],
+        "F_h+2": 34,
+        "peak_states": 84,
+        "count_bits": 115,
+        "count_equals_2^E_times_independent_sets": true,
+        "exp05_agrees": true,
+        "independent_sets": 1280128950,
+        "A006506": 1280128950
+      },
+      {
+        "grid": "10x5",
+        "variables": 135,
+        "clauses": 170,
+        "straight_cut_states": [
+          144
+        ],
+        "straight_cut_frontier": [
+          10
+        ],
+        "F_h+2": 144,
+        "peak_states": 356,
+        "count_bits": 116,
+        "count_equals_2^E_times_independent_sets": true,
+        "exp05_agrees": true
+      },
+      {
+        "grid": "12x4",
+        "variables": 128,
+        "clauses": 160,
+        "straight_cut_states": [
+          377
+        ],
+        "straight_cut_frontier": [
+          12
+        ],
+        "F_h+2": 377,
+        "peak_states": 932,
+        "count_bits": 110,
+        "count_equals_2^E_times_independent_sets": true,
+        "exp05_agrees": true
+      }
+    ],
+    "F_42 (40-row seam)": 267914296,
+    "ok": true
+  },
+  "T1_backdoor_budget": {
+    "small_formulas": [
+      {
+        "n": 12,
+        "seed": 12200,
+        "tau_milp": 5,
+        "tau_brute": 5,
+        "package_budget_tau_minus_1": "UNKNOWN",
+        "package_budget_tau": "SAT",
+        "dpll": "SAT"
+      },
+      {
+        "n": 12,
+        "seed": 12201,
+        "tau_milp": 6,
+        "tau_brute": 6,
+        "package_budget_tau_minus_1": "UNKNOWN",
+        "package_budget_tau": "SAT",
+        "dpll": "SAT"
+      },
+      {
+        "n": 12,
+        "seed": 12202,
+        "tau_milp": 6,
+        "tau_brute": 6,
+        "package_budget_tau_minus_1": "UNKNOWN",
+        "package_budget_tau": "SAT",
+        "dpll": "SAT"
+      },
+      {
+        "n": 16,
+        "seed": 12600,
+        "tau_milp": 7,
+        "tau_brute": 7,
+        "package_budget_tau_minus_1": "UNKNOWN",
+        "package_budget_tau": "SAT",
+        "dpll": "SAT"
+      },
+      {
+        "n": 16,
+        "seed": 12601,
+        "tau_milp": 7,
+        "tau_brute": 7,
+        "package_budget_tau_minus_1": "UNKNOWN",
+        "package_budget_tau": "UNSAT",
+        "dpll": "UNSAT"
+      },
+      {
+        "n": 16,
+        "seed": 12602,
+        "tau_milp": 8,
+        "tau_brute": 8,
+        "package_budget_tau_minus_1": "UNKNOWN",
+        "package_budget_tau": "SAT",
+        "dpll": "SAT"
+      },
+      {
+        "n": 20,
+        "seed": 13000,
+        "tau_milp": 10,
+        "tau_brute": null,
+        "package_budget_tau_minus_1": "UNKNOWN",
+        "package_budget_tau": "SAT",
+        "dpll": "SAT"
+      },
+      {
+        "n": 20,
+        "seed": 13001,
+        "tau_milp": 10,
+        "tau_brute": null,
+        "package_budget_tau_minus_1": "UNKNOWN",
+        "package_budget_tau": "SAT",
+        "dpll": "SAT"
+      },
+      {
+        "n": 20,
+        "seed": 13002,
+        "tau_milp": 9,
+        "tau_brute": null,
+        "package_budget_tau_minus_1": "UNKNOWN",
+        "package_budget_tau": "SAT",
+        "dpll": "SAT"
+      }
+    ],
+    "rows": [
+      {
+        "n": 20,
+        "clauses": 85,
+        "tau": [
+          10,
+          10,
+          9,
+          10,
+          10
+        ],
+        "tau_over_n": 0.49
+      },
+      {
+        "n": 30,
+        "clauses": 128,
+        "tau": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "tau_over_n": 0.5
+      },
+      {
+        "n": 40,
+        "clauses": 170,
+        "tau": [
+          19,
+          19,
+          20,
+          21,
+          19
+        ],
+        "tau_over_n": 0.49
+      },
+      {
+        "n": 50,
+        "clauses": 213,
+        "tau": [
+          24,
+          24,
+          25,
+          25,
+          25
+        ],
+        "tau_over_n": 0.492
+      },
+      {
+        "n": 60,
+        "clauses": 256,
+        "tau": [
+          31,
+          30,
+          30,
+          30,
+          30
+        ],
+        "tau_over_n": 0.503
+      },
+      {
+        "n": 80,
+        "clauses": 341,
+        "tau": [
+          40,
+          39,
+          40,
+          40,
+          39
+        ],
+        "tau_over_n": 0.495
+      },
+      {
+        "n": 100,
+        "clauses": 426,
+        "tau": [
+          48,
+          49,
+          49,
+          48,
+          49
+        ],
+        "tau_over_n": 0.486
+      }
+    ],
+    "ok": true
+  },
+  "T2_jewel_depth": {
+    "rows": [
+      {
+        "n": 20,
+        "clauses": 85,
+        "unsat_formulas": [
+          {
+            "seed": 9005,
+            "deciding_depth": 5,
+            "depth_reached": 5,
+            "branch_nodes": 10,
+            "calls": 21,
+            "component_splits": 0,
+            "dpll_nodes": 17
+          },
+          {
+            "seed": 9015,
+            "deciding_depth": 4,
+            "depth_reached": 4,
+            "branch_nodes": 9,
+            "calls": 19,
+            "component_splits": 0,
+            "dpll_nodes": 13
+          },
+          {
+            "seed": 9018,
+            "deciding_depth": 4,
+            "depth_reached": 4,
+            "branch_nodes": 9,
+            "calls": 19,
+            "component_splits": 0,
+            "dpll_nodes": 15
+          },
+          {
+            "seed": 9026,
+            "deciding_depth": 4,
+            "depth_reached": 4,
+            "branch_nodes": 7,
+            "calls": 15,
+            "component_splits": 0,
+            "dpll_nodes": 19
+          },
+          {
+            "seed": 9045,
+            "deciding_depth": 4,
+            "depth_reached": 4,
+            "branch_nodes": 8,
+            "calls": 17,
+            "component_splits": 0,
+            "dpll_nodes": 17
+          }
+        ],
+        "decided_within_time_box": 5,
+        "median_branch_nodes": 9,
+        "median_dpll_nodes": 17,
+        "deciding_depths": [
+          5,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      {
+        "n": 30,
+        "clauses": 128,
+        "unsat_formulas": [
+          {
+            "seed": 10001,
+            "deciding_depth": 6,
+            "depth_reached": 6,
+            "branch_nodes": 14,
+            "calls": 29,
+            "component_splits": 0,
+            "dpll_nodes": 41
+          },
+          {
+            "seed": 10002,
+            "deciding_depth": 9,
+            "depth_reached": 9,
+            "branch_nodes": 19,
+            "calls": 39,
+            "component_splits": 0,
+            "dpll_nodes": 35
+          },
+          {
+            "seed": 10005,
+            "deciding_depth": 7,
+            "depth_reached": 7,
+            "branch_nodes": 16,
+            "calls": 33,
+            "component_splits": 0,
+            "dpll_nodes": 31
+          },
+          {
+            "seed": 10008,
+            "deciding_depth": 9,
+            "depth_reached": 9,
+            "branch_nodes": 26,
+            "calls": 53,
+            "component_splits": 0,
+            "dpll_nodes": 55
+          },
+          {
+            "seed": 10010,
+            "deciding_depth": 6,
+            "depth_reached": 6,
+            "branch_nodes": 14,
+            "calls": 29,
+            "component_splits": 0,
+            "dpll_nodes": 31
+          }
+        ],
+        "decided_within_time_box": 5,
+        "median_branch_nodes": 16,
+        "median_dpll_nodes": 35,
+        "deciding_depths": [
+          6,
+          9,
+          7,
+          9,
+          6
+        ]
+      },
+      {
+        "n": 40,
+        "clauses": 170,
+        "unsat_formulas": [
+          {
+            "seed": 11001,
+            "deciding_depth": 6,
+            "depth_reached": 6,
+            "branch_nodes": 17,
+            "calls": 35,
+            "component_splits": 0,
+            "dpll_nodes": 47
+          },
+          {
+            "seed": 11002,
+            "deciding_depth": 9,
+            "depth_reached": 9,
+            "branch_nodes": 22,
+            "calls": 45,
+            "component_splits": 0,
+            "dpll_nodes": 39
+          },
+          {
+            "seed": 11003,
+            "deciding_depth": 9,
+            "depth_reached": 9,
+            "branch_nodes": 25,
+            "calls": 51,
+            "component_splits": 0,
+            "dpll_nodes": 71
+          },
+          {
+            "seed": 11007,
+            "deciding_depth": 7,
+            "depth_reached": 7,
+            "branch_nodes": 32,
+            "calls": 65,
+            "component_splits": 0,
+            "dpll_nodes": 59
+          },
+          {
+            "seed": 11009,
+            "deciding_depth": 8,
+            "depth_reached": 8,
+            "branch_nodes": 40,
+            "calls": 81,
+            "component_splits": 0,
+            "dpll_nodes": 77
+          }
+        ],
+        "decided_within_time_box": 5,
+        "median_branch_nodes": 25,
+        "median_dpll_nodes": 59,
+        "deciding_depths": [
+          6,
+          9,
+          9,
+          7,
+          8
+        ]
+      },
+      {
+        "n": 50,
+        "clauses": 213,
+        "unsat_formulas": [
+          {
+            "seed": 12002,
+            "deciding_depth": 11,
+            "depth_reached": 11,
+            "branch_nodes": 63,
+            "calls": 127,
+            "component_splits": 0,
+            "dpll_nodes": 127
+          },
+          {
+            "seed": 12004,
+            "deciding_depth": 11,
+            "depth_reached": 11,
+            "branch_nodes": 79,
+            "calls": 159,
+            "component_splits": 0,
+            "dpll_nodes": 185
+          },
+          {
+            "seed": 12005,
+            "deciding_depth": 11,
+            "depth_reached": 11,
+            "branch_nodes": 56,
+            "calls": 113,
+            "component_splits": 0,
+            "dpll_nodes": 109
+          },
+          {
+            "seed": 12009,
+            "deciding_depth": 8,
+            "depth_reached": 8,
+            "branch_nodes": 42,
+            "calls": 85,
+            "component_splits": 0,
+            "dpll_nodes": 79
+          },
+          {
+            "seed": 12012,
+            "deciding_depth": 14,
+            "depth_reached": 14,
+            "branch_nodes": 109,
+            "calls": 219,
+            "component_splits": 0,
+            "dpll_nodes": 161
+          }
+        ],
+        "decided_within_time_box": 5,
+        "median_branch_nodes": 63,
+        "median_dpll_nodes": 127,
+        "deciding_depths": [
+          11,
+          11,
+          11,
+          8,
+          14
+        ]
+      },
+      {
+        "n": 60,
+        "clauses": 256,
+        "unsat_formulas": [
+          {
+            "seed": 13003,
+            "deciding_depth": 12,
+            "depth_reached": 12,
+            "branch_nodes": 79,
+            "calls": 159,
+            "component_splits": 0,
+            "dpll_nodes": 175
+          },
+          {
+            "seed": 13004,
+            "deciding_depth": 14,
+            "depth_reached": 14,
+            "branch_nodes": 265,
+            "calls": 531,
+            "component_splits": 0,
+            "dpll_nodes": 581
+          },
+          {
+            "seed": 13007,
+            "deciding_depth": 14,
+            "depth_reached": 14,
+            "branch_nodes": 184,
+            "calls": 369,
+            "component_splits": 0,
+            "dpll_nodes": 339
+          },
+          {
+            "seed": 13008,
+            "deciding_depth": 11,
+            "depth_reached": 11,
+            "branch_nodes": 122,
+            "calls": 245,
+            "component_splits": 0,
+            "dpll_nodes": 233
+          },
+          {
+            "seed": 13018,
+            "deciding_depth": 15,
+            "depth_reached": 15,
+            "branch_nodes": 107,
+            "calls": 215,
+            "component_splits": 0,
+            "dpll_nodes": 175
+          }
+        ],
+        "decided_within_time_box": 5,
+        "median_branch_nodes": 122,
+        "median_dpll_nodes": 233,
+        "deciding_depths": [
+          12,
+          14,
+          14,
+          11,
+          15
+        ]
+      }
+    ],
+    "time_box_seconds_per_formula": 120,
+    "log2_median_branch_nodes_per_variable": 0.095,
+    "variables_per_doubling": 10.5,
+    "ok": true
+  },
+  "T3_parity_ranks": {
+    "rows": [
+      {
+        "n": 20,
+        "seed": 9005,
+        "affine_residual_rank": 20,
+        "affine_status": "UNSAT",
+        "parity_equations": 85,
+        "selector_triples_disjoint": true,
+        "parity_rank": 85,
+        "closure_status": "UNKNOWN"
+      },
+      {
+        "n": 20,
+        "seed": 9015,
+        "affine_residual_rank": 20,
+        "affine_status": "UNSAT",
+        "parity_equations": 85,
+        "selector_triples_disjoint": true,
+        "parity_rank": 85,
+        "closure_status": "UNKNOWN"
+      },
+      {
+        "n": 30,
+        "seed": 10001,
+        "affine_residual_rank": 30,
+        "affine_status": "UNKNOWN",
+        "parity_equations": 128,
+        "selector_triples_disjoint": true,
+        "parity_rank": 128,
+        "closure_status": "UNKNOWN"
+      },
+      {
+        "n": 30,
+        "seed": 10002,
+        "affine_residual_rank": 30,
+        "affine_status": "UNKNOWN",
+        "parity_equations": 128,
+        "selector_triples_disjoint": true,
+        "parity_rank": 128,
+        "closure_status": "UNKNOWN"
+      },
+      {
+        "n": 40,
+        "seed": 11001,
+        "affine_residual_rank": 40,
+        "affine_status": "UNKNOWN",
+        "parity_equations": 170,
+        "selector_triples_disjoint": true,
+        "parity_rank": 170,
+        "closure_status": "UNKNOWN"
+      },
+      {
+        "n": 40,
+        "seed": 11002,
+        "affine_residual_rank": 40,
+        "affine_status": "UNKNOWN",
+        "parity_equations": 170,
+        "selector_triples_disjoint": true,
+        "parity_rank": 170,
+        "closure_status": "UNKNOWN"
+      },
+      {
+        "n": 50,
+        "seed": 12002,
+        "affine_residual_rank": 50,
+        "affine_status": "UNKNOWN",
+        "parity_equations": 213,
+        "selector_triples_disjoint": true,
+        "parity_rank": 213,
+        "closure_status": "UNKNOWN"
+      },
+      {
+        "n": 50,
+        "seed": 12004,
+        "affine_residual_rank": 50,
+        "affine_status": "UNKNOWN",
+        "parity_equations": 213,
+        "selector_triples_disjoint": true,
+        "parity_rank": 213,
+        "closure_status": "UNKNOWN"
+      },
+      {
+        "n": 60,
+        "seed": 13003,
+        "affine_residual_rank": 60,
+        "affine_status": "UNKNOWN",
+        "parity_equations": 256,
+        "selector_triples_disjoint": true,
+        "parity_rank": 256,
+        "closure_status": "UNKNOWN"
+      },
+      {
+        "n": 60,
+        "seed": 13004,
+        "affine_residual_rank": 60,
+        "affine_status": "UNKNOWN",
+        "parity_equations": 256,
+        "selector_triples_disjoint": true,
+        "parity_rank": 256,
+        "closure_status": "UNKNOWN"
+      }
+    ],
+    "affine_rank_cap": 20,
+    "closure_rank_cap": 8,
+    "ok": true
+  }
+}
