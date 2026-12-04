@@ -1,0 +1,196 @@
+{
+  "edge_cases": 11,
+  "exchange_blind_spot": {
+    "affine_hull_rank_of_binary_models": 27,
+    "affine_pair_projection_checks": 1404,
+    "binary_implications": 24,
+    "disjoint_parity_rows": 8,
+    "nontrivial_binary_implicates_of_affine_part": 0,
+    "source_clauses": 8,
+    "source_models": 0,
+    "source_variables": 3,
+    "transformed_variables": 27
+  },
+  "exhaustive": {
+    "decisions": {
+      "SAT": 2443,
+      "UNSAT": 1653
+    },
+    "formulas": 256,
+    "right_sides_per_support": 2,
+    "supports_per_formula": 8
+  },
+  "random": {
+    "decisions": {
+      "SAT": 120,
+      "UNSAT": 120
+    },
+    "generated": 322,
+    "maximum_closures": 9,
+    "seed": 820263,
+    "tested": 240,
+    "variables_max": 9,
+    "variables_min": 3
+  },
+  "vector_span_obstruction": {
+    "binary_clause": [
+      -1,
+      2
+    ],
+    "feasible_closure_syndromes": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "target_feasible": false,
+    "target_in_their_linear_span": [
+      1,
+      0
+    ]
+  },
+  "wide_controls": [
+    {
+      "affine_projection_rank": 127,
+      "base_candidate_resolvents": 288,
+      "base_peak_clauses": 240,
+      "binary_clauses": 240,
+      "closure_vertices_visited": 0,
+      "closures_tested": 0,
+      "forced_total_parity": 1,
+      "occurring_variables": 128,
+      "parity_rhs": 1,
+      "reason": "the base binary witness has the required parity",
+      "side": 8,
+      "status": "SAT",
+      "support_size": 128,
+      "variables": 128,
+      "witness_checked": true
+    },
+    {
+      "affine_projection_rank": 127,
+      "base_candidate_resolvents": 288,
+      "base_peak_clauses": 240,
+      "binary_clauses": 240,
+      "closure_vertices_visited": 592,
+      "closures_tested": 128,
+      "forced_total_parity": 1,
+      "occurring_variables": 128,
+      "parity_rhs": 0,
+      "reason": "every feasible implication closure has even support parity",
+      "side": 8,
+      "status": "UNSAT",
+      "support_size": 128,
+      "variables": 128,
+      "witness_checked": false
+    },
+    {
+      "affine_projection_rank": 511,
+      "base_candidate_resolvents": 1216,
+      "base_peak_clauses": 992,
+      "binary_clauses": 992,
+      "closure_vertices_visited": 0,
+      "closures_tested": 0,
+      "forced_total_parity": 1,
+      "occurring_variables": 512,
+      "parity_rhs": 1,
+      "reason": "the base binary witness has the required parity",
+      "side": 16,
+      "status": "SAT",
+      "support_size": 512,
+      "variables": 512,
+      "witness_checked": true
+    },
+    {
+      "affine_projection_rank": 511,
+      "base_candidate_resolvents": 1216,
+      "base_peak_clauses": 992,
+      "binary_clauses": 992,
+      "closure_vertices_visited": 2312,
+      "closures_tested": 512,
+      "forced_total_parity": 1,
+      "occurring_variables": 512,
+      "parity_rhs": 0,
+      "reason": "every feasible implication closure has even support parity",
+      "side": 16,
+      "status": "UNSAT",
+      "support_size": 512,
+      "variables": 512,
+      "witness_checked": false
+    },
+    {
+      "affine_projection_rank": 1151,
+      "base_candidate_resolvents": 2784,
+      "base_peak_clauses": 2256,
+      "binary_clauses": 2256,
+      "closure_vertices_visited": 0,
+      "closures_tested": 0,
+      "forced_total_parity": 0,
+      "occurring_variables": 1152,
+      "parity_rhs": 0,
+      "reason": "the base binary witness has the required parity",
+      "side": 24,
+      "status": "SAT",
+      "support_size": 1152,
+      "variables": 1152,
+      "witness_checked": true
+    },
+    {
+      "affine_projection_rank": 1151,
+      "base_candidate_resolvents": 2784,
+      "base_peak_clauses": 2256,
+      "binary_clauses": 2256,
+      "closure_vertices_visited": 5264,
+      "closures_tested": 1152,
+      "forced_total_parity": 0,
+      "occurring_variables": 1152,
+      "parity_rhs": 1,
+      "reason": "every feasible implication closure has even support parity",
+      "side": 24,
+      "status": "UNSAT",
+      "support_size": 1152,
+      "variables": 1152,
+      "witness_checked": false
+    },
+    {
+      "base_candidate_resolvents": 1216,
+      "base_peak_clauses": 992,
+      "binary_clauses": 992,
+      "closure_vertices_visited": 6,
+      "closures_tested": 1,
+      "occurring_variables": 512,
+      "parity_rhs": 0,
+      "parity_support": [
+        1
+      ],
+      "reason": "an implication closure changes the support parity",
+      "side": 16,
+      "status": "SAT",
+      "support_size": 1,
+      "variables": 512,
+      "witness_checked": true
+    },
+    {
+      "base_candidate_resolvents": 1216,
+      "base_peak_clauses": 992,
+      "binary_clauses": 992,
+      "closure_vertices_visited": 0,
+      "closures_tested": 0,
+      "occurring_variables": 512,
+      "parity_rhs": 1,
+      "parity_support": [
+        1
+      ],
+      "reason": "the base binary witness has the required parity",
+      "side": 16,
+      "status": "SAT",
+      "support_size": 1,
+      "variables": 512,
+      "witness_checked": true
+    }
+  ]
+}

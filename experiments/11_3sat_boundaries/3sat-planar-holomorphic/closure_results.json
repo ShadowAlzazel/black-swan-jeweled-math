@@ -1,0 +1,183 @@
+{
+  "binary_conflict": {
+    "base_candidate_resolvents": 1,
+    "base_peak_clauses": 2,
+    "candidate_limit": 500000,
+    "candidates_checked": 0,
+    "equations": 1,
+    "occurring_variables": 1,
+    "parity_rank": 1,
+    "rank_limit": 0,
+    "reason": "binary clauses contradict",
+    "status": "UNSAT",
+    "unique_feasible_closures": null,
+    "witness": null,
+    "witness_closures": null
+  },
+  "conflicting_rows": {
+    "candidate_limit": 500000,
+    "candidates_checked": 0,
+    "conflicting_row_indices": [
+      0,
+      1,
+      2
+    ],
+    "equations": 3,
+    "occurring_variables": 2,
+    "parity_rank": 2,
+    "rank_limit": 0,
+    "reason": "parity rows contradict",
+    "status": "UNSAT",
+    "unique_feasible_closures": null,
+    "witness": null,
+    "witness_closures": null
+  },
+  "dependent_rows": {
+    "base_candidate_resolvents": 0,
+    "base_peak_clauses": 0,
+    "candidate_limit": 500000,
+    "candidates_checked": 1,
+    "equations": 2,
+    "occurring_variables": 2,
+    "parity_rank": 1,
+    "rank_limit": 1,
+    "reason": "a feasible closure union has the required syndrome",
+    "status": "SAT",
+    "unique_feasible_closures": 2,
+    "witness": {
+      "1": true,
+      "2": false
+    },
+    "witness_closures": 1
+  },
+  "empty_input": {
+    "base_candidate_resolvents": 0,
+    "base_peak_clauses": 0,
+    "candidate_limit": 500000,
+    "candidates_checked": 0,
+    "equations": 0,
+    "occurring_variables": 0,
+    "parity_rank": 0,
+    "rank_limit": 8,
+    "reason": "a feasible closure union has the required syndrome",
+    "status": "SAT",
+    "unique_feasible_closures": null,
+    "witness": {},
+    "witness_closures": 0
+  },
+  "fano_plane": {
+    "binary_relaxation": "SAT",
+    "capped_rank_seven": "UNKNOWN",
+    "lift_status": "UNSAT",
+    "previous_transport_status": "UNKNOWN",
+    "solver": {
+      "base_candidate_resolvents": 0,
+      "base_peak_clauses": 7,
+      "candidate_limit": 500000,
+      "candidates_checked": 12910,
+      "equations": 8,
+      "occurring_variables": 14,
+      "parity_rank": 8,
+      "rank_limit": 8,
+      "reason": "every feasible closure union within the rank bound was ruled out",
+      "status": "UNSAT",
+      "unique_feasible_closures": 14,
+      "witness": null,
+      "witness_closures": null
+    },
+    "source_clauses": 14,
+    "source_variables": 7
+  },
+  "overlapping_rank_two": {
+    "base_candidate_resolvents": 0,
+    "base_peak_clauses": 2,
+    "candidate_limit": 500000,
+    "candidates_checked": 6,
+    "equations": 2,
+    "occurring_variables": 3,
+    "parity_rank": 2,
+    "rank_limit": 8,
+    "reason": "a feasible closure union has the required syndrome",
+    "status": "SAT",
+    "unique_feasible_closures": 3,
+    "witness": {
+      "1": true,
+      "2": true,
+      "3": true
+    },
+    "witness_closures": 2
+  },
+  "repeated_index_conflict": {
+    "candidate_limit": 500000,
+    "candidates_checked": 0,
+    "conflicting_row_indices": [
+      0
+    ],
+    "equations": 1,
+    "occurring_variables": 1,
+    "parity_rank": 0,
+    "rank_limit": 8,
+    "reason": "parity rows contradict",
+    "status": "UNSAT",
+    "unique_feasible_closures": null,
+    "witness": null,
+    "witness_closures": null
+  },
+  "sparse_labels": {
+    "base_candidate_resolvents": 0,
+    "base_peak_clauses": 1,
+    "candidate_limit": 500000,
+    "candidates_checked": 3,
+    "equations": 1,
+    "occurring_variables": 3,
+    "parity_rank": 1,
+    "rank_limit": 8,
+    "reason": "a feasible closure union has the required syndrome",
+    "status": "SAT",
+    "unique_feasible_closures": 3,
+    "witness": {
+      "1": true,
+      "999999999999999999999999999999": false,
+      "1000000000000000000000000000000": true
+    },
+    "witness_closures": 1
+  },
+  "truth_census": {
+    "formulas": 200,
+    "minimum_closure_counts": {
+      "0": 119,
+      "1": 126,
+      "2": 62,
+      "3": 17,
+      "4": 3
+    },
+    "rank_counts": {
+      "0": 60,
+      "1": 300,
+      "2": 468,
+      "3": 464,
+      "4": 160
+    },
+    "seed": 647320,
+    "status_counts": {
+      "SAT": 327,
+      "UNSAT": 1125
+    },
+    "syndrome_decisions": 1452
+  },
+  "zero_candidate_limit": {
+    "base_candidate_resolvents": 0,
+    "base_peak_clauses": 2,
+    "candidate_limit": 0,
+    "candidates_checked": 0,
+    "equations": 2,
+    "occurring_variables": 3,
+    "parity_rank": 2,
+    "rank_limit": 8,
+    "reason": "closure combination cap reached",
+    "status": "UNKNOWN",
+    "unique_feasible_closures": 3,
+    "witness": null,
+    "witness_closures": null
+  }
+}

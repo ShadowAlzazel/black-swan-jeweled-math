@@ -1,0 +1,319 @@
+{
+  "correlated_control": {
+    "incorrect_independence_guess": 49,
+    "variables": 8,
+    "input_clauses": 10,
+    "parity_equations": 2,
+    "residual_clauses": 2,
+    "representatives_examined": 32,
+    "kernel_dimension": 6,
+    "residual_rank": 5,
+    "lifts_per_representative": 2,
+    "valid_representatives": 24,
+    "status": "SAT",
+    "count": 48,
+    "witness": 2,
+    "mode": "correlated_joint_image",
+    "component_ranks": [
+      3,
+      3
+    ],
+    "joint_rank": 5
+  },
+  "seed": 20261201,
+  "direct_truth_table_checks": {
+    "single_support_exhaustive": 256,
+    "mixed_seeded": 160,
+    "tetrahedral_charges": 16
+  },
+  "total_direct_comparisons": 432,
+  "mixed_counts": {
+    "sat": 110,
+    "unsat": 50
+  },
+  "gram_for_all_16_charges": [
+    [
+      8,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      8,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      8,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      8,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8
+    ]
+  ],
+  "tetrahedron": {
+    "even": {
+      "charges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "variables": 6,
+      "input_clauses": 16,
+      "parity_equations": 4,
+      "residual_clauses": 0,
+      "representatives_examined": 1,
+      "kernel_dimension": 3,
+      "residual_rank": 0,
+      "lifts_per_representative": 8,
+      "valid_representatives": 1,
+      "status": "SAT",
+      "count": 8,
+      "witness": 0
+    },
+    "odd": {
+      "charges": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "variables": 6,
+      "input_clauses": 16,
+      "parity_equations": 4,
+      "residual_clauses": 0,
+      "representatives_examined": 0,
+      "status": "UNSAT",
+      "count": 0,
+      "witness": null,
+      "residual_rank": null,
+      "xor_refutation": [
+        {
+          "mask": 7,
+          "rhs": 0
+        },
+        {
+          "mask": 25,
+          "rhs": 0
+        },
+        {
+          "mask": 42,
+          "rhs": 0
+        },
+        {
+          "mask": 52,
+          "rhs": 1
+        }
+      ]
+    }
+  },
+  "connected_prism": {
+    "ring_size": 40,
+    "selected_rungs": [
+      81,
+      82,
+      83
+    ],
+    "variables": 120,
+    "input_clauses": 321,
+    "parity_equations": 80,
+    "residual_clauses": 1,
+    "representatives_examined": 8,
+    "kernel_dimension": 41,
+    "residual_rank": 3,
+    "lifts_per_representative": 274877906944,
+    "valid_representatives": 7,
+    "status": "SAT",
+    "count": 1924145348608,
+    "witness": 3626777458844987035746305
+  },
+  "independent_disjoint_clause_control": [
+    {
+      "blocks": 1,
+      "analytic_count": 7,
+      "factored": {
+        "mode": "independent_images",
+        "component_ranks": [
+          3
+        ],
+        "joint_rank": 3,
+        "representatives_examined": 8,
+        "lifts_per_tuple": 1,
+        "status": "SAT",
+        "count": 7,
+        "witness": 1
+      },
+      "variables": 3,
+      "input_clauses": 1,
+      "parity_equations": 0,
+      "residual_clauses": 1,
+      "representatives_examined": 8,
+      "kernel_dimension": 3,
+      "residual_rank": 3,
+      "lifts_per_representative": 1,
+      "valid_representatives": 7,
+      "status": "SAT",
+      "count": 7,
+      "witness": 1
+    },
+    {
+      "blocks": 2,
+      "analytic_count": 49,
+      "factored": {
+        "mode": "independent_images",
+        "component_ranks": [
+          3,
+          3
+        ],
+        "joint_rank": 6,
+        "representatives_examined": 16,
+        "lifts_per_tuple": 1,
+        "status": "SAT",
+        "count": 49,
+        "witness": 9
+      },
+      "variables": 6,
+      "input_clauses": 2,
+      "parity_equations": 0,
+      "residual_clauses": 2,
+      "representatives_examined": 64,
+      "kernel_dimension": 6,
+      "residual_rank": 6,
+      "lifts_per_representative": 1,
+      "valid_representatives": 49,
+      "status": "SAT",
+      "count": 49,
+      "witness": 12
+    },
+    {
+      "blocks": 3,
+      "analytic_count": 343,
+      "factored": {
+        "mode": "independent_images",
+        "component_ranks": [
+          3,
+          3,
+          3
+        ],
+        "joint_rank": 9,
+        "representatives_examined": 24,
+        "lifts_per_tuple": 1,
+        "status": "SAT",
+        "count": 343,
+        "witness": 73
+      },
+      "variables": 9,
+      "input_clauses": 3,
+      "parity_equations": 0,
+      "residual_clauses": 3,
+      "representatives_examined": 512,
+      "kernel_dimension": 9,
+      "residual_rank": 9,
+      "lifts_per_representative": 1,
+      "valid_representatives": 343,
+      "status": "SAT",
+      "count": 343,
+      "witness": 97
+    },
+    {
+      "blocks": 4,
+      "analytic_count": 2401,
+      "factored": {
+        "mode": "independent_images",
+        "component_ranks": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "joint_rank": 12,
+        "representatives_examined": 32,
+        "lifts_per_tuple": 1,
+        "status": "SAT",
+        "count": 2401,
+        "witness": 585
+      },
+      "variables": 12,
+      "input_clauses": 4,
+      "parity_equations": 0,
+      "residual_clauses": 4,
+      "representatives_examined": 4096,
+      "kernel_dimension": 12,
+      "residual_rank": 12,
+      "lifts_per_representative": 1,
+      "valid_representatives": 2401,
+      "status": "SAT",
+      "count": 2401,
+      "witness": 780
+    },
+    {
+      "blocks": 12,
+      "analytic_count": 13841287201,
+      "factored": {
+        "mode": "independent_images",
+        "component_ranks": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "joint_rank": 36,
+        "representatives_examined": 96,
+        "lifts_per_tuple": 1,
+        "status": "SAT",
+        "count": 13841287201,
+        "witness": 9817068105
+      },
+      "variables": 36,
+      "input_clauses": 12,
+      "parity_equations": 0,
+      "residual_clauses": 12,
+      "representatives_examined": 0,
+      "kernel_dimension": 36,
+      "residual_rank": 36,
+      "lifts_per_representative": 1,
+      "status": "UNKNOWN",
+      "count": null,
+      "witness": null
+    }
+  ]
+}

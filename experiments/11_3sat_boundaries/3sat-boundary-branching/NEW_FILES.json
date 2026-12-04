@@ -1,0 +1,170 @@
+{
+  "dependencies": [
+    "results/3sat-boundary-tilings",
+    "results/3sat-affine-boundary"
+  ],
+  "directory": "results/3sat-boundary-branching",
+  "experiment": "Refactor factors, transport differences, branch independently, contract dual phases",
+  "files": [
+    {
+      "bytes": 8274,
+      "path": "results/3sat-boundary-branching/ADAPTIVE_NOTES.md",
+      "sha256": "50544c7f4e7b9ea08115c625e4fd86da1d75ad881cf421ee7823bb41a29e7956"
+    },
+    {
+      "bytes": 8274,
+      "path": "results/3sat-boundary-branching/ALL_BASES.md",
+      "sha256": "3a9c76b0a3db809dcf144da543db82e27dfaf8d35176539b454a76c238f9bb88"
+    },
+    {
+      "bytes": 10211,
+      "path": "results/3sat-boundary-branching/DUAL_PARITY.md",
+      "sha256": "69d2118a989ead1c9408c8bd2cf8e777fcca3bd921b62ae88bd6b9e1bc87a09b"
+    },
+    {
+      "bytes": 6553,
+      "path": "results/3sat-boundary-branching/PHASE_NOTES.md",
+      "sha256": "712cd8530e181bd14fa21ebc0cb8b50bab0feb0cdc23d044b366dc83915707ef"
+    },
+    {
+      "bytes": 8204,
+      "path": "results/3sat-boundary-branching/README.md",
+      "sha256": "7ca293c02cd3392f79f1e68f812a89e2612fe9454e9a829311b22aadde332dd9"
+    },
+    {
+      "bytes": 4564,
+      "path": "results/3sat-boundary-branching/UNIVERSAL_REDUCTION.md",
+      "sha256": "9011049d066ff26e9fa46b74fdb0d76b243e4d2f1f558642a44b99e1a784296e"
+    },
+    {
+      "bytes": 5950,
+      "path": "results/3sat-boundary-branching/adaptive_boundary.py",
+      "sha256": "48dfbd48c7582dbf51af7ed7d8d4df5f04f860e972674aa58aa8f50df5e36fe4"
+    },
+    {
+      "bytes": 7537,
+      "path": "results/3sat-boundary-branching/adaptive_results.json",
+      "sha256": "4e5b9cd8741afcfb3eefcfee3eab8644b32e7fac17eef63988415691a430c3e9"
+    },
+    {
+      "bytes": 849,
+      "path": "results/3sat-boundary-branching/default_unknown.cnf",
+      "sha256": "b56c3e25617297a4426df843e4ddacf40703619bfebde2ba95d68957fd36004c"
+    },
+    {
+      "bytes": 6360,
+      "path": "results/3sat-boundary-branching/difference_results.json",
+      "sha256": "ffd73aa6304ca43ccf8259a3bcc3305036086581d66a3984f37d4aecbba01f0f"
+    },
+    {
+      "bytes": 6434,
+      "path": "results/3sat-boundary-branching/difference_transport.py",
+      "sha256": "0abacf88b62922d51458d90b56d3aa41644fd25cef702ae424694375fdca8bb4"
+    },
+    {
+      "bytes": 4745,
+      "path": "results/3sat-boundary-branching/dual_parity.py",
+      "sha256": "86ad8db8a6bc9961f16de025e70a9b54c1673aedbab96b3071d0a9ae5872ec3a"
+    },
+    {
+      "bytes": 8710,
+      "path": "results/3sat-boundary-branching/dual_results.json",
+      "sha256": "8fe33016106cd56db5132f53399386e51f5cc6de1dd7d0d5a8ca5b1c35e3e903"
+    },
+    {
+      "bytes": 15941,
+      "path": "results/3sat-boundary-branching/jewel_results.json",
+      "sha256": "4d45841853fc06b316d02357c4e9e299166d4d6a07f5a8f501267eba607168ec"
+    },
+    {
+      "bytes": 2718,
+      "path": "results/3sat-boundary-branching/jewel_solver.py",
+      "sha256": "2b8d53641dde4dbf65a7573f192220cfcd63f4c8eefeff57de1416ef1b86fbd0"
+    },
+    {
+      "bytes": 4099,
+      "path": "results/3sat-boundary-branching/nae_reduction.py",
+      "sha256": "96f5a9addb44d96932b4c010b4b85ae7fd1c2cf4e9d7634e36f084b42b2714c0"
+    },
+    {
+      "bytes": 4280,
+      "path": "results/3sat-boundary-branching/petal_dual.py",
+      "sha256": "32c942ddfdc8d52ab2f49b447190dd6ef3e187d45c5a11c4d75d3b838f55fca8"
+    },
+    {
+      "bytes": 5296,
+      "path": "results/3sat-boundary-branching/petal_results.json",
+      "sha256": "332fca7408eda2ff84d341ef966145b8d29529efd8e2200b27b834d77b579253"
+    },
+    {
+      "bytes": 6574,
+      "path": "results/3sat-boundary-branching/phase_results.json",
+      "sha256": "0aba1baefc2ba48d7487e920afe814f75b5041f09256263f790b1d9c8c5a43b8"
+    },
+    {
+      "bytes": 4814,
+      "path": "results/3sat-boundary-branching/phase_tree.py",
+      "sha256": "45aa40d207429109a8e64ccd507a78a9bed68cfc41a8c65b008d7325ff1718ff"
+    },
+    {
+      "bytes": 4705,
+      "path": "results/3sat-boundary-branching/plot_experiment.py",
+      "sha256": "4898482719870fcbf0fdb482646cafd19082054a4e0dd98caf13ea1336f6872c"
+    },
+    {
+      "bytes": 2051,
+      "path": "results/3sat-boundary-branching/reduction_results.json",
+      "sha256": "76a5134bbfd596dd57a6622f168f7a5d9bd00d3154dbe19831bce8bcfbd27395"
+    },
+    {
+      "bytes": 6390,
+      "path": "results/3sat-boundary-branching/run_adaptive.py",
+      "sha256": "90a404131b51f4da004fbb9a1d81fb33ced6a458a9c3660f0542ae9b532a5de7"
+    },
+    {
+      "bytes": 8112,
+      "path": "results/3sat-boundary-branching/run_difference.py",
+      "sha256": "90a1ec69fc40a68064c9db72e1b91d8d5f28d707d680a7294553057168d84ee1"
+    },
+    {
+      "bytes": 5407,
+      "path": "results/3sat-boundary-branching/run_dual.py",
+      "sha256": "ea3711c1c8506a32efc466ca314037d1f90c16baf58934cb4851f620fef034a1"
+    },
+    {
+      "bytes": 4471,
+      "path": "results/3sat-boundary-branching/run_jewel.py",
+      "sha256": "11adbe0e059c53cb6f37486fe42f9bf0e2b17ddd3291d273cc3908b432aa9cb2"
+    },
+    {
+      "bytes": 5579,
+      "path": "results/3sat-boundary-branching/run_petal.py",
+      "sha256": "0ff771073ba8344123f9fec6b3d2b66c72a77bc5ff4e67e10498de4df8f84cb6"
+    },
+    {
+      "bytes": 5321,
+      "path": "results/3sat-boundary-branching/run_phase.py",
+      "sha256": "16f14f55c8e2a1a5b4537d6e3714b92bb2c0cf10c47536b8d21a53f15169e70d"
+    },
+    {
+      "bytes": 5701,
+      "path": "results/3sat-boundary-branching/run_reduction.py",
+      "sha256": "8ecfa862f3484f544652ccc2f647cfb36e16a8853539c3f881a2ee8007c349fa"
+    },
+    {
+      "bytes": 111273,
+      "path": "results/3sat-boundary-branching/transport_and_phase.png",
+      "sha256": "4f35629566a2cef6c7d5ce8e3ea22bfa22ce25508a66a8ac3dc23089022454f5"
+    }
+  ],
+  "manifest_excludes_itself": true,
+  "replay": [
+    "python3 -B run_adaptive.py --verify",
+    "python3 -B run_difference.py --verify",
+    "python3 -B run_dual.py --verify",
+    "python3 -B run_jewel.py --verify",
+    "python3 -B run_petal.py --verify",
+    "python3 -B run_phase.py --verify",
+    "python3 -B run_reduction.py --verify"
+  ]
+}

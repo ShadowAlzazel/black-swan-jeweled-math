@@ -1,0 +1,109 @@
+{
+  "affine_chart_dependency": "results/3sat-affine-boundary/affine_sat.py from the preceding package",
+  "experiment": "Boundary tilings, affine coordinates, one parity and petal sums",
+  "files": [
+    {
+      "bytes": 5855,
+      "path": "results/3sat-boundary-tilings/AFFINE_CHART.md",
+      "sha256": "02ed9dd3bc6471284b84382b60f8fa5e74d975953a8c7bf4df8522e2409867f8"
+    },
+    {
+      "bytes": 7294,
+      "path": "results/3sat-boundary-tilings/ONE_XOR.md",
+      "sha256": "c85a3b4d3509c10c7601347ee7245c586a97accf32bd4416ca0a64e89bdfce84"
+    },
+    {
+      "bytes": 5606,
+      "path": "results/3sat-boundary-tilings/ORBIT_BOUNDARY.md",
+      "sha256": "f7300190fa6ff89aa1a72e1464715a67058c3ab5c763f78c28b328bd1b3d052f"
+    },
+    {
+      "bytes": 10524,
+      "path": "results/3sat-boundary-tilings/PROOFS.md",
+      "sha256": "439e315f267caf5aeccb2b16b64a17f04ee3c0d8ecf30486193ff163e770611f"
+    },
+    {
+      "bytes": 9079,
+      "path": "results/3sat-boundary-tilings/README.md",
+      "sha256": "045b2f30e9c36c9a4839a699b7d7be83121951e537098dd706be2743a3a572d8"
+    },
+    {
+      "bytes": 7537,
+      "path": "results/3sat-boundary-tilings/affine_chart.py",
+      "sha256": "6df10cb9d4761854906c2d3883929c1c0c920d22185e4784b466a90db467262b"
+    },
+    {
+      "bytes": 8098,
+      "path": "results/3sat-boundary-tilings/affine_chart_results.json",
+      "sha256": "e3b10a08dad83f628ed91e3a82c1bcb96c41e811af39bb188e9717606664f18d"
+    },
+    {
+      "bytes": 97905,
+      "path": "results/3sat-boundary-tilings/boundary_growth.png",
+      "sha256": "584b09e51bd8c2b79994d03f79898d97507494629a08de9f115b2cd8fca96a8b"
+    },
+    {
+      "bytes": 3455,
+      "path": "results/3sat-boundary-tilings/grid_boundaries.py",
+      "sha256": "9c887e9c983ced19e6a2a8fb04b9f07375aa61a90605fc92406596b2a4def6fb"
+    },
+    {
+      "bytes": 4502,
+      "path": "results/3sat-boundary-tilings/one_xor_2sat.py",
+      "sha256": "af14b6b1886d901df75b3c0e2e8144fbb20672e4a8e5b4c2507112bab221e240"
+    },
+    {
+      "bytes": 5049,
+      "path": "results/3sat-boundary-tilings/one_xor_results.json",
+      "sha256": "3bc897baefced82f8719c9b349135c1a837327b6d7f98992c45472ff65077b50"
+    },
+    {
+      "bytes": 4846,
+      "path": "results/3sat-boundary-tilings/orbit_boundary.py",
+      "sha256": "8c60781e2bcea94583f17a89504cf17bc8fdc0aa06a153f9fa35287688e59dd6"
+    },
+    {
+      "bytes": 17803,
+      "path": "results/3sat-boundary-tilings/orbit_results.json",
+      "sha256": "b85f32d7e21a45f3279bd2997a034bf45cd4cd315c0c68bdc6eb0eb7fe369479"
+    },
+    {
+      "bytes": 3670,
+      "path": "results/3sat-boundary-tilings/plot_results.py",
+      "sha256": "0cc172f35805d6be043cbe01699902ae093fda7440a3dea5f6378bb00d935d8f"
+    },
+    {
+      "bytes": 8530,
+      "path": "results/3sat-boundary-tilings/results.json",
+      "sha256": "de3c02ec8d9927b2b1d5473d6cb084423774427e84e336e8d7375ce8fe971a70"
+    },
+    {
+      "bytes": 5324,
+      "path": "results/3sat-boundary-tilings/run_affine_chart.py",
+      "sha256": "0ce9e8247036604a8b414173fb8be4def2e9c92649c611f3c4acb6af2ba4c96a"
+    },
+    {
+      "bytes": 10126,
+      "path": "results/3sat-boundary-tilings/run_experiments.py",
+      "sha256": "bb0e6e19a25851e2ee45aad0185d54cede9ed7b734938222bf2ca01cad937c22"
+    },
+    {
+      "bytes": 9479,
+      "path": "results/3sat-boundary-tilings/run_one_xor.py",
+      "sha256": "a20d0b666b6458304e1f038cbfb7ca24645d9a7d19cf5bf0b93aad6a01c2251d"
+    },
+    {
+      "bytes": 6629,
+      "path": "results/3sat-boundary-tilings/symbolic_boundary.py",
+      "sha256": "026605a7bf12f3a2a19605a0396204695bc48ea712668973c74cab0d7e0cf087"
+    }
+  ],
+  "manifest_excludes_itself": true,
+  "path": "results/3sat-boundary-tilings",
+  "replay": [
+    "python3 -B run_experiments.py --verify",
+    "python3 -B run_affine_chart.py --verify",
+    "python3 -B run_one_xor.py --verify",
+    "python3 -B orbit_boundary.py --verify"
+  ]
+}

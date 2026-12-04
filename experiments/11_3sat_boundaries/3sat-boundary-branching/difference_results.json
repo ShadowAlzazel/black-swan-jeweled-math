@@ -1,0 +1,408 @@
+{
+  "chain_120": {
+    "attaining_coordinate_cut": [
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      30,
+      33,
+      36,
+      39,
+      42,
+      45,
+      48,
+      51,
+      54,
+      57,
+      60,
+      63,
+      66,
+      69,
+      72,
+      75,
+      78,
+      81,
+      84,
+      87,
+      90,
+      93,
+      96,
+      99,
+      102,
+      105,
+      108,
+      111,
+      114,
+      117,
+      120
+    ],
+    "certificate_rank": 120,
+    "components": [
+      {
+        "binary_clauses": 118,
+        "candidate_resolvents": 0,
+        "closures_tested": 0,
+        "cycle_rank": 0,
+        "edges": 119,
+        "peak_binary_clauses": 118,
+        "status": "SAT",
+        "vertices": 120
+      }
+    ],
+    "direct_sum_triples": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        7,
+        8,
+        9
+      ],
+      [
+        10,
+        11,
+        12
+      ],
+      [
+        13,
+        14,
+        15
+      ],
+      [
+        16,
+        17,
+        18
+      ],
+      [
+        19,
+        20,
+        21
+      ],
+      [
+        22,
+        23,
+        24
+      ],
+      [
+        25,
+        26,
+        27
+      ],
+      [
+        28,
+        29,
+        30
+      ],
+      [
+        31,
+        32,
+        33
+      ],
+      [
+        34,
+        35,
+        36
+      ],
+      [
+        37,
+        38,
+        39
+      ],
+      [
+        40,
+        41,
+        42
+      ],
+      [
+        43,
+        44,
+        45
+      ],
+      [
+        46,
+        47,
+        48
+      ],
+      [
+        49,
+        50,
+        51
+      ],
+      [
+        52,
+        53,
+        54
+      ],
+      [
+        55,
+        56,
+        57
+      ],
+      [
+        58,
+        59,
+        60
+      ],
+      [
+        61,
+        62,
+        63
+      ],
+      [
+        64,
+        65,
+        66
+      ],
+      [
+        67,
+        68,
+        69
+      ],
+      [
+        70,
+        71,
+        72
+      ],
+      [
+        73,
+        74,
+        75
+      ],
+      [
+        76,
+        77,
+        78
+      ],
+      [
+        79,
+        80,
+        81
+      ],
+      [
+        82,
+        83,
+        84
+      ],
+      [
+        85,
+        86,
+        87
+      ],
+      [
+        88,
+        89,
+        90
+      ],
+      [
+        91,
+        92,
+        93
+      ],
+      [
+        94,
+        95,
+        96
+      ],
+      [
+        97,
+        98,
+        99
+      ],
+      [
+        100,
+        101,
+        102
+      ],
+      [
+        103,
+        104,
+        105
+      ],
+      [
+        106,
+        107,
+        108
+      ],
+      [
+        109,
+        110,
+        111
+      ],
+      [
+        112,
+        113,
+        114
+      ],
+      [
+        115,
+        116,
+        117
+      ],
+      [
+        118,
+        119,
+        120
+      ]
+    ],
+    "factors": 118,
+    "graph_edges": 119,
+    "maximum_cycle_rank": 0,
+    "per_original_factor_cut_minimum_over_all_bases": 40,
+    "reason": "all transported components have exact lifts",
+    "status": "SAT",
+    "witness_checked": true
+  },
+  "fano_plane": {
+    "binary_relaxation": "SAT",
+    "components": [
+      {
+        "binary_clauses": 7,
+        "candidate_resolvents": 0,
+        "closures_tested": 0,
+        "cycle_rank": 8,
+        "edges": 14,
+        "peak_binary_clauses": 7,
+        "status": "UNKNOWN",
+        "vertices": 7
+      }
+    ],
+    "factors": 7,
+    "graph_edges": 14,
+    "maximum_cycle_rank": 8,
+    "reason": "a binary-consistent component has multiple independent cycles",
+    "status": "UNKNOWN",
+    "truth_status": "UNSAT",
+    "witness_checked": false
+  },
+  "one_cycle_controls": [
+    {
+      "binary_relaxation": "SAT",
+      "components": [
+        {
+          "binary_clauses": 5,
+          "candidate_resolvents": 2,
+          "closures_tested": 0,
+          "cycle_rank": 1,
+          "edges": 4,
+          "peak_binary_clauses": 5,
+          "status": "SAT",
+          "vertices": 4
+        }
+      ],
+      "factors": 5,
+      "graph_edges": 4,
+      "maximum_cycle_rank": 1,
+      "reason": "all transported components have exact lifts",
+      "status": "SAT",
+      "twisted": false,
+      "witness_checked": true
+    },
+    {
+      "binary_relaxation": "SAT",
+      "components": [
+        {
+          "binary_clauses": 5,
+          "candidate_resolvents": 2,
+          "closures_tested": 4,
+          "cycle_rank": 1,
+          "edges": 4,
+          "peak_binary_clauses": 5,
+          "status": "UNSAT",
+          "vertices": 4
+        }
+      ],
+      "factors": 5,
+      "graph_edges": 4,
+      "maximum_cycle_rank": 1,
+      "reason": "a transported component is inconsistent",
+      "status": "UNSAT",
+      "twisted": true,
+      "witness_checked": false
+    }
+  ],
+  "six_bit_all_subspace_audit": {
+    "ambient_bits": 6,
+    "clause_fiber_checks": 5462,
+    "disjoint_clause_normal_dimensions": [
+      3,
+      3
+    ],
+    "subspace_levels": [
+      {
+        "conditioned_rank": 0,
+        "hits_both": 0,
+        "subspaces": 1
+      },
+      {
+        "conditioned_rank": 1,
+        "hits_both": 0,
+        "subspaces": 63
+      },
+      {
+        "conditioned_rank": 2,
+        "hits_both": 49,
+        "subspaces": 651
+      }
+    ]
+  },
+  "sparse_identifiers": {
+    "components": [
+      {
+        "binary_clauses": 1,
+        "candidate_resolvents": 0,
+        "closures_tested": 0,
+        "cycle_rank": 0,
+        "edges": 2,
+        "peak_binary_clauses": 1,
+        "status": "SAT",
+        "vertices": 3
+      }
+    ],
+    "factors": 1,
+    "graph_edges": 2,
+    "maximum_cycle_rank": 0,
+    "reason": "all transported components have exact lifts",
+    "status": "SAT",
+    "witness_checked": true
+  },
+  "truth_checks": {
+    "exhaustive_four_variable_subsets": 256,
+    "exhaustive_statuses": {
+      "SAT": 207,
+      "UNSAT": 49
+    },
+    "random_formulas": 300,
+    "random_seed": 393106,
+    "random_statuses": {
+      "SAT": 91,
+      "UNKNOWN": 185,
+      "UNSAT": 24
+    },
+    "unknown_truth_statuses": {
+      "SAT": 115,
+      "UNSAT": 70
+    }
+  },
+  "unpaired_input": {
+    "components": [],
+    "factors": 0,
+    "graph_edges": 0,
+    "maximum_cycle_rank": 0,
+    "reason": "the input contains an unpaired clause",
+    "status": "UNKNOWN",
+    "witness_checked": false
+  }
+}

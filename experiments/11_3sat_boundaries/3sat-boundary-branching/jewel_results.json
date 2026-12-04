@@ -1,0 +1,828 @@
+{
+  "arbitrary_3sat_encoding_no": {
+    "attempts": [
+      {
+        "components": [
+          {
+            "binary_clauses": 16,
+            "candidate_resolvents": 32,
+            "closures_tested": 0,
+            "cycle_rank": 7,
+            "edges": 18,
+            "peak_binary_clauses": 24,
+            "status": "UNKNOWN",
+            "vertices": 12
+          }
+        ],
+        "factors": 16,
+        "graph_edges": 18,
+        "maximum_cycle_rank": 7,
+        "method": "difference_transport",
+        "reason": "a binary-consistent component has multiple independent cycles",
+        "status": "UNKNOWN"
+      },
+      {
+        "branches": 0,
+        "candidate_resolvents": 0,
+        "chart_maximum_factor_bits": 3,
+        "chart_rank": 12,
+        "cut": null,
+        "declared_variables": 12,
+        "input_clauses": 32,
+        "kernel_dimension": 12,
+        "method": "affine_chart",
+        "occurring_variables": 12,
+        "parity_rows": 0,
+        "peak_binary_clauses": 0,
+        "raw_maximum_factor_bits": 3,
+        "search_nodes": 1,
+        "status": "UNKNOWN"
+      },
+      {
+        "binary_calls": 4,
+        "branch_nodes": 3,
+        "calls": 7,
+        "candidate_resolvents": 294,
+        "component_splits": 0,
+        "depth_limit": 12,
+        "maximum_branch_depth": 2,
+        "method": "adaptive_components",
+        "occurring_variables": 12,
+        "peak_binary_clauses": 30,
+        "status": "UNSAT",
+        "unit_assignments": 0,
+        "unknown_leaves": 0
+      }
+    ],
+    "chart_budget": 0,
+    "depth_limit": 12,
+    "method": "adaptive_components",
+    "status": "UNSAT",
+    "witness_checked": false
+  },
+  "complementary_families": [
+    {
+      "name": "chain_120",
+      "result": {
+        "attempts": [
+          {
+            "components": [
+              {
+                "binary_clauses": 118,
+                "candidate_resolvents": 0,
+                "closures_tested": 0,
+                "cycle_rank": 0,
+                "edges": 119,
+                "peak_binary_clauses": 118,
+                "status": "SAT",
+                "vertices": 120
+              }
+            ],
+            "factors": 118,
+            "graph_edges": 119,
+            "maximum_cycle_rank": 0,
+            "method": "difference_transport",
+            "reason": "all transported components have exact lifts",
+            "status": "SAT"
+          }
+        ],
+        "chart_budget": 0,
+        "depth_limit": 0,
+        "method": "difference_transport",
+        "status": "SAT",
+        "witness_checked": true
+      }
+    },
+    {
+      "name": "affine_cycle",
+      "result": {
+        "attempts": [
+          {
+            "components": [],
+            "factors": 0,
+            "graph_edges": 0,
+            "maximum_cycle_rank": 0,
+            "method": "difference_transport",
+            "reason": "the input contains an unpaired clause",
+            "status": "UNKNOWN"
+          },
+          {
+            "branches": 1,
+            "candidate_resolvents": 41,
+            "chart_maximum_factor_bits": 2,
+            "chart_rank": 12,
+            "cut": [],
+            "declared_variables": 106,
+            "input_clauses": 328,
+            "kernel_dimension": 36,
+            "method": "affine_chart",
+            "occurring_variables": 106,
+            "parity_rows": 70,
+            "peak_binary_clauses": 24,
+            "raw_maximum_factor_bits": 12,
+            "search_nodes": 1,
+            "selected_original_variables": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "status": "SAT"
+          }
+        ],
+        "chart_budget": 0,
+        "depth_limit": 0,
+        "method": "affine_chart",
+        "status": "SAT",
+        "witness_checked": true
+      }
+    },
+    {
+      "name": "affine_cycle_twisted",
+      "result": {
+        "attempts": [
+          {
+            "components": [],
+            "factors": 0,
+            "graph_edges": 0,
+            "maximum_cycle_rank": 0,
+            "method": "difference_transport",
+            "reason": "the input contains an unpaired clause",
+            "status": "UNKNOWN"
+          },
+          {
+            "branches": 1,
+            "candidate_resolvents": 45,
+            "chart_maximum_factor_bits": 2,
+            "chart_rank": 12,
+            "cut": [],
+            "declared_variables": 106,
+            "input_clauses": 328,
+            "kernel_dimension": 36,
+            "method": "affine_chart",
+            "occurring_variables": 106,
+            "parity_rows": 70,
+            "peak_binary_clauses": 24,
+            "raw_maximum_factor_bits": 12,
+            "search_nodes": 1,
+            "selected_original_variables": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "status": "UNSAT"
+          }
+        ],
+        "chart_budget": 0,
+        "depth_limit": 0,
+        "method": "affine_chart",
+        "status": "UNSAT",
+        "witness_checked": false
+      }
+    },
+    {
+      "name": "separator_tree_yes",
+      "result": {
+        "attempts": [
+          {
+            "components": [],
+            "factors": 0,
+            "graph_edges": 0,
+            "maximum_cycle_rank": 0,
+            "method": "difference_transport",
+            "reason": "the input contains an unpaired clause",
+            "status": "UNKNOWN"
+          },
+          {
+            "branches": 0,
+            "candidate_resolvents": 0,
+            "chart_maximum_factor_bits": 3,
+            "chart_rank": 255,
+            "cut": null,
+            "declared_variables": 381,
+            "input_clauses": 380,
+            "kernel_dimension": 381,
+            "method": "affine_chart",
+            "occurring_variables": 381,
+            "parity_rows": 0,
+            "peak_binary_clauses": 0,
+            "raw_maximum_factor_bits": 3,
+            "search_nodes": 1,
+            "status": "UNKNOWN"
+          },
+          {
+            "binary_calls": 64,
+            "branch_nodes": 85,
+            "calls": 170,
+            "candidate_resolvents": 0,
+            "component_splits": 21,
+            "depth_limit": 7,
+            "maximum_branch_depth": 4,
+            "method": "adaptive_components",
+            "occurring_variables": 381,
+            "peak_binary_clauses": 1,
+            "status": "SAT",
+            "unit_assignments": 42,
+            "unknown_leaves": 0
+          }
+        ],
+        "chart_budget": 0,
+        "depth_limit": 7,
+        "method": "adaptive_components",
+        "status": "SAT",
+        "witness_checked": true
+      }
+    },
+    {
+      "name": "separator_tree_no",
+      "result": {
+        "attempts": [
+          {
+            "components": [],
+            "factors": 0,
+            "graph_edges": 0,
+            "maximum_cycle_rank": 0,
+            "method": "difference_transport",
+            "reason": "the input contains an unpaired clause",
+            "status": "UNKNOWN"
+          },
+          {
+            "branches": 0,
+            "candidate_resolvents": 0,
+            "chart_maximum_factor_bits": 3,
+            "chart_rank": 255,
+            "cut": null,
+            "declared_variables": 385,
+            "input_clauses": 388,
+            "kernel_dimension": 385,
+            "method": "affine_chart",
+            "occurring_variables": 385,
+            "parity_rows": 0,
+            "peak_binary_clauses": 0,
+            "raw_maximum_factor_bits": 3,
+            "search_nodes": 1,
+            "status": "UNKNOWN"
+          },
+          {
+            "binary_calls": 173,
+            "branch_nodes": 245,
+            "calls": 523,
+            "candidate_resolvents": 0,
+            "component_splits": 71,
+            "depth_limit": 7,
+            "maximum_branch_depth": 7,
+            "method": "adaptive_components",
+            "occurring_variables": 385,
+            "peak_binary_clauses": 2,
+            "status": "UNSAT",
+            "unit_assignments": 286,
+            "unknown_leaves": 0
+          }
+        ],
+        "chart_budget": 0,
+        "depth_limit": 7,
+        "method": "adaptive_components",
+        "status": "UNSAT",
+        "witness_checked": false
+      }
+    }
+  ],
+  "default_limit_control": {
+    "checked_witness": {
+      "1": true,
+      "2": false,
+      "3": false,
+      "4": true,
+      "5": false,
+      "6": false,
+      "7": false,
+      "8": true,
+      "9": true,
+      "10": false,
+      "11": false,
+      "12": true,
+      "13": true,
+      "14": true,
+      "15": true,
+      "16": false,
+      "17": false,
+      "18": false
+    },
+    "clauses": [
+      [
+        -16,
+        -1,
+        -12
+      ],
+      [
+        4,
+        -17,
+        7
+      ],
+      [
+        1,
+        -12,
+        3
+      ],
+      [
+        -1,
+        -15,
+        13
+      ],
+      [
+        -9,
+        -6,
+        -16
+      ],
+      [
+        1,
+        -9,
+        -7
+      ],
+      [
+        -5,
+        1,
+        -3
+      ],
+      [
+        8,
+        -16,
+        -9
+      ],
+      [
+        8,
+        -12,
+        -6
+      ],
+      [
+        4,
+        -2,
+        -18
+      ],
+      [
+        -16,
+        10,
+        -8
+      ],
+      [
+        -7,
+        14,
+        9
+      ],
+      [
+        -8,
+        6,
+        -17
+      ],
+      [
+        17,
+        13,
+        11
+      ],
+      [
+        3,
+        4,
+        14
+      ],
+      [
+        9,
+        14,
+        -15
+      ],
+      [
+        -16,
+        11,
+        -14
+      ],
+      [
+        -5,
+        10,
+        -8
+      ],
+      [
+        17,
+        -7,
+        -16
+      ],
+      [
+        14,
+        11,
+        -1
+      ],
+      [
+        -6,
+        4,
+        2
+      ],
+      [
+        -16,
+        -1,
+        -3
+      ],
+      [
+        10,
+        2,
+        9
+      ],
+      [
+        -16,
+        10,
+        -1
+      ],
+      [
+        -2,
+        3,
+        9
+      ],
+      [
+        -5,
+        6,
+        9
+      ],
+      [
+        -17,
+        16,
+        -9
+      ],
+      [
+        -2,
+        -9,
+        -3
+      ],
+      [
+        -10,
+        3,
+        1
+      ],
+      [
+        15,
+        18,
+        -13
+      ],
+      [
+        -11,
+        3,
+        18
+      ],
+      [
+        -2,
+        12,
+        16
+      ],
+      [
+        -9,
+        -2,
+        -7
+      ],
+      [
+        5,
+        -18,
+        -11
+      ],
+      [
+        10,
+        -2,
+        9
+      ],
+      [
+        -13,
+        4,
+        -17
+      ],
+      [
+        -12,
+        8,
+        -15
+      ],
+      [
+        9,
+        15,
+        13
+      ],
+      [
+        1,
+        -3,
+        2
+      ],
+      [
+        -12,
+        -10,
+        -2
+      ],
+      [
+        3,
+        -8,
+        13
+      ],
+      [
+        -5,
+        -6,
+        -3
+      ],
+      [
+        6,
+        18,
+        4
+      ],
+      [
+        -11,
+        2,
+        10
+      ],
+      [
+        -18,
+        6,
+        -14
+      ],
+      [
+        -14,
+        1,
+        5
+      ],
+      [
+        5,
+        -3,
+        -10
+      ],
+      [
+        12,
+        14,
+        17
+      ],
+      [
+        -3,
+        8,
+        -11
+      ],
+      [
+        13,
+        7,
+        6
+      ],
+      [
+        15,
+        -4,
+        1
+      ],
+      [
+        2,
+        4,
+        9
+      ],
+      [
+        -12,
+        -5,
+        -16
+      ],
+      [
+        10,
+        15,
+        14
+      ],
+      [
+        4,
+        -11,
+        -17
+      ],
+      [
+        -4,
+        -6,
+        9
+      ],
+      [
+        12,
+        -16,
+        14
+      ],
+      [
+        -4,
+        -2,
+        -1
+      ],
+      [
+        10,
+        -2,
+        5
+      ],
+      [
+        -16,
+        -17,
+        -18
+      ],
+      [
+        -5,
+        10,
+        -7
+      ],
+      [
+        -14,
+        -12,
+        15
+      ],
+      [
+        9,
+        -1,
+        -15
+      ],
+      [
+        -4,
+        2,
+        12
+      ],
+      [
+        -11,
+        17,
+        4
+      ],
+      [
+        -10,
+        6,
+        3
+      ],
+      [
+        -5,
+        -9,
+        1
+      ],
+      [
+        -18,
+        4,
+        7
+      ],
+      [
+        15,
+        18,
+        -11
+      ],
+      [
+        -6,
+        14,
+        -16
+      ],
+      [
+        -9,
+        -8,
+        12
+      ],
+      [
+        -18,
+        3,
+        -5
+      ],
+      [
+        4,
+        7,
+        1
+      ],
+      [
+        18,
+        14,
+        1
+      ],
+      [
+        -5,
+        9,
+        -17
+      ],
+      [
+        17,
+        -10,
+        15
+      ],
+      [
+        6,
+        -11,
+        15
+      ]
+    ],
+    "combined_result": {
+      "attempts": [
+        {
+          "components": [],
+          "factors": 0,
+          "graph_edges": 0,
+          "maximum_cycle_rank": 0,
+          "method": "difference_transport",
+          "reason": "the input contains an unpaired clause",
+          "status": "UNKNOWN"
+        },
+        {
+          "branches": 0,
+          "candidate_resolvents": 0,
+          "chart_maximum_factor_bits": 3,
+          "chart_rank": 18,
+          "cut": null,
+          "declared_variables": 18,
+          "input_clauses": 77,
+          "kernel_dimension": 18,
+          "method": "affine_chart",
+          "occurring_variables": 18,
+          "parity_rows": 0,
+          "peak_binary_clauses": 0,
+          "raw_maximum_factor_bits": 3,
+          "search_nodes": 4,
+          "status": "UNKNOWN"
+        },
+        {
+          "binary_calls": 0,
+          "branch_nodes": 6,
+          "calls": 13,
+          "candidate_resolvents": 0,
+          "component_splits": 0,
+          "depth_limit": 4,
+          "maximum_branch_depth": 4,
+          "method": "adaptive_components",
+          "occurring_variables": 18,
+          "peak_binary_clauses": 0,
+          "status": "UNKNOWN",
+          "unit_assignments": 36,
+          "unknown_leaves": 1
+        }
+      ],
+      "chart_budget": 1,
+      "depth_limit": 4,
+      "method": "adaptive_components",
+      "status": "UNKNOWN",
+      "witness_checked": false
+    },
+    "depth_six_result": {
+      "attempts": [
+        {
+          "components": [],
+          "factors": 0,
+          "graph_edges": 0,
+          "maximum_cycle_rank": 0,
+          "method": "difference_transport",
+          "reason": "the input contains an unpaired clause",
+          "status": "UNKNOWN"
+        },
+        {
+          "branches": 0,
+          "candidate_resolvents": 0,
+          "chart_maximum_factor_bits": 3,
+          "chart_rank": 18,
+          "cut": null,
+          "declared_variables": 18,
+          "input_clauses": 77,
+          "kernel_dimension": 18,
+          "method": "affine_chart",
+          "occurring_variables": 18,
+          "parity_rows": 0,
+          "peak_binary_clauses": 0,
+          "raw_maximum_factor_bits": 3,
+          "search_nodes": 4,
+          "status": "UNKNOWN"
+        },
+        {
+          "binary_calls": 1,
+          "branch_nodes": 9,
+          "calls": 17,
+          "candidate_resolvents": 0,
+          "component_splits": 0,
+          "depth_limit": 6,
+          "maximum_branch_depth": 6,
+          "method": "adaptive_components",
+          "occurring_variables": 18,
+          "peak_binary_clauses": 1,
+          "status": "SAT",
+          "unit_assignments": 40,
+          "unknown_leaves": 2
+        }
+      ],
+      "chart_budget": 1,
+      "depth_limit": 6,
+      "method": "adaptive_components",
+      "status": "SAT",
+      "witness_checked": true
+    },
+    "known_status": "SAT",
+    "seed": 20261204
+  },
+  "random_depth_one": {
+    "SAT": 55,
+    "UNKNOWN": 40,
+    "UNSAT": 5
+  },
+  "random_truth_counts": {
+    "SAT": 85,
+    "UNSAT": 15
+  },
+  "seed": 871351
+}

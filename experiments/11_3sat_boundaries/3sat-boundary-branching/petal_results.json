@@ -1,0 +1,155 @@
+{
+  "contradictory_core": {
+    "core_rows": 2,
+    "core_variables": 3,
+    "count": 0,
+    "count_status": "EXACT",
+    "decision_status": "UNSAT",
+    "input_clauses": 8,
+    "private_petals": 0,
+    "reason": "the extracted parity core is inconsistent",
+    "recognized": true,
+    "status": "UNSAT",
+    "variables": 3,
+    "witness_checked": false,
+    "xor_refutation": [
+      {
+        "rhs": 0,
+        "variables": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "rhs": 1,
+        "variables": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "cyclic_count_with_sat_witness": {
+    "core_rows": 3,
+    "core_variables": 6,
+    "count": null,
+    "count_status": "UNKNOWN",
+    "decision_status": "SAT",
+    "dual_edges": 3,
+    "input_clauses": 18,
+    "maximum_column_weight": 2,
+    "private_petals": 6,
+    "reason": "the dual row graph contains a cycle",
+    "recognized": true,
+    "status": "UNKNOWN",
+    "variables": 18,
+    "witness_checked": true
+  },
+  "empty_formula": {
+    "core_rows": 0,
+    "core_variables": 0,
+    "count": 1,
+    "count_status": "EXACT",
+    "decision_status": "SAT",
+    "dual_edges": 0,
+    "input_clauses": 0,
+    "maximum_column_weight": 0,
+    "private_petals": 0,
+    "reason": "exact signed forest contraction",
+    "recognized": true,
+    "status": "SAT",
+    "variables": 0,
+    "witness_checked": true
+  },
+  "endpoint_path_controls": [
+    {
+      "core_rows": 2,
+      "core_variables": 5,
+      "count": 4200,
+      "count_status": "EXACT",
+      "decision_status": "SAT",
+      "dual_edges": 1,
+      "input_clauses": 13,
+      "kernel_dimension": 3,
+      "maximum_column_weight": 2,
+      "private_petals": 5,
+      "reason": "exact signed forest contraction",
+      "recognized": true,
+      "status": "SAT",
+      "supplied_rows": 2,
+      "variables": 15,
+      "witness_checked": true
+    },
+    {
+      "core_rows": 120,
+      "core_variables": 241,
+      "count": 308831060172689031206337566231075988996431742660070729999488300153270450678438608154037988989643816007501595280020429171038183143204541018541284670056156490910171922432,
+      "count_status": "EXACT",
+      "decision_status": "SAT",
+      "dual_edges": 119,
+      "input_clauses": 721,
+      "kernel_dimension": 121,
+      "maximum_column_weight": 2,
+      "private_petals": 241,
+      "reason": "exact signed forest contraction",
+      "recognized": true,
+      "status": "SAT",
+      "supplied_rows": 120,
+      "variables": 723,
+      "witness_checked": true
+    },
+    {
+      "core_rows": 1000,
+      "core_variables": 2001,
+      "count": 3559013636024494531013546737215894003708756606100336435719693611756161783067321311974870421620653042784068047317072186248556158413186206078379415711669612013937867500710085461067114366736229011868109976594484051225482437710889657010023548358289422391424578491151538911691226150889068661672757183878225550093872130699952677999501264673796469833932754577834491501513134622728481289092829397193928473387484425026227210263194060016961741840302652322474897480078151923496551292478323631064260252332990237427537575339574674772440224034891516326279755729393775887494143753279852361960772030460555700749098724803654467963806370148137716898377667395313897830184035230317564709185001636181741586826408312521455249262143901159104177330907884450389013441785249942208934366313271165618415125320993761809358898487510812081911664925963762279899793900401115260836780510582792694072806147660294118753935674974453320132112155428616858107250464007759317094854946216697137117720660074847738248028933643312891680625911590771437877814561805270540330113783620194806563826919720482142111292827849098404852427181602988434628237936844600392345395940505525564250904713394042820617676621171715251719023663190547743100456276195000289801469244076228359061285156807286968743866673349784113046387379527226641665400060146669346995290625658724979445634482748370781257137231779499212262476501643926929388215448374123664769024,
+      "count_status": "EXACT",
+      "decision_status": "SAT",
+      "dual_edges": 999,
+      "input_clauses": 6001,
+      "kernel_dimension": 1001,
+      "maximum_column_weight": 2,
+      "private_petals": 2001,
+      "reason": "exact signed forest contraction",
+      "recognized": true,
+      "status": "SAT",
+      "supplied_rows": 1000,
+      "variables": 6003,
+      "witness_checked": true
+    }
+  ],
+  "no_parity_core": {
+    "core_rows": 0,
+    "core_variables": 0,
+    "count": null,
+    "count_status": "UNKNOWN",
+    "decision_status": "UNKNOWN",
+    "input_clauses": 1,
+    "private_petals": 0,
+    "reason": "the residual contains a clause outside the private-petal pattern",
+    "recognized": false,
+    "status": "UNKNOWN",
+    "variables": 3,
+    "witness_checked": false
+  },
+  "random_strict_formula_checks": {
+    "SAT": 102,
+    "UNSAT": 18
+  },
+  "seed": 263167,
+  "shared_leaf_rejected": {
+    "core_rows": 1,
+    "core_variables": 3,
+    "count": null,
+    "count_status": "UNKNOWN",
+    "decision_status": "UNKNOWN",
+    "input_clauses": 6,
+    "private_petals": 0,
+    "reason": "the residual contains a clause outside the private-petal pattern",
+    "recognized": false,
+    "status": "UNKNOWN",
+    "variables": 6,
+    "witness_checked": false
+  }
+}

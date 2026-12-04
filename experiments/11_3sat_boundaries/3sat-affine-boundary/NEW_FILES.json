@@ -1,0 +1,60 @@
+{
+  "base_commit": "18a61c285bfc5edb6f37dcff91663062e5708bd4",
+  "base_tree": "02db53ba8dcac8f0582d5affe1066526dcd33cf8",
+  "package_directory": "results/3sat-affine-boundary",
+  "only_new_paths": true,
+  "hash": "SHA-256",
+  "manifest_excludes_itself": true,
+  "files": [
+    {
+      "path": "results/3sat-affine-boundary/README.md",
+      "bytes": 8552,
+      "sha256": "f7bab7f65e456e1f69de49932c7e438d55bfd36035df69e3925ceda53d8f76e1"
+    },
+    {
+      "path": "results/3sat-affine-boundary/affine_sat.py",
+      "bytes": 10959,
+      "sha256": "91bc27217e52922a2f93805a491cf7422a084f53994165e877aa3dc783c3894d"
+    },
+    {
+      "path": "results/3sat-affine-boundary/correlated.cnf",
+      "bytes": 104,
+      "sha256": "0b7c71c04e2b4ca2855bd2f8d9c5c7a6d01a55fbf7b0580848c144318e403a9c"
+    },
+    {
+      "path": "results/3sat-affine-boundary/plot_control.py",
+      "bytes": 1999,
+      "sha256": "92b4433cb033f66a2557404bf48fc5925f216d0b4161c36af82f9a75a4cb0102"
+    },
+    {
+      "path": "results/3sat-affine-boundary/prism_mixed.cnf",
+      "bytes": 4121,
+      "sha256": "fe74336ef347ce3b6e7235aa5cccbd4ac98be92b35a813df302e96e81fda93f7"
+    },
+    {
+      "path": "results/3sat-affine-boundary/run_experiments.py",
+      "bytes": 5021,
+      "sha256": "4dd249e6ea06d0502a3df87cc9ffecbdd0dd4e3dded14a1b0e2308bf437b1906"
+    },
+    {
+      "path": "results/3sat-affine-boundary/sat_results.json",
+      "bytes": 6347,
+      "sha256": "ef7f6dc683261b3299c6f908abd87510ff5ed10003101eebfde7271814ad447f"
+    },
+    {
+      "path": "results/3sat-affine-boundary/tetrahedron_control.png",
+      "bytes": 106020,
+      "sha256": "c63db6d78908c8db8dfe3c016e09558cc1ea66436e3d5edaef48595c9e8c25fc"
+    },
+    {
+      "path": "results/3sat-affine-boundary/tetrahedron_even.cnf",
+      "bytes": 163,
+      "sha256": "9fa4c20d987e11a768d3a3c28960c154f451399975f491fdb36a997c2ae2e1a4"
+    },
+    {
+      "path": "results/3sat-affine-boundary/tetrahedron_odd.cnf",
+      "bytes": 163,
+      "sha256": "2d62605bd07b2f7426edbb20e0093a5b58c32e28c0ce3ce49610cceb58ba349a"
+    }
+  ]
+}

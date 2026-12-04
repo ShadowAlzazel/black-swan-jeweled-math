@@ -1,0 +1,106 @@
+{
+  "directory": "results/3sat-planar-holomorphic",
+  "files": [
+    {
+      "path": "results/3sat-planar-holomorphic/CLOSURES.md",
+      "bytes": 5380,
+      "sha256": "a41e189199b4309a9c9eaa72bafccc031e2cc5500b647ede9c1c86743b3c6b2c"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/DYNAMICS.md",
+      "bytes": 4305,
+      "sha256": "b62eb42f02aee8fa414445a7261b98a9c06e4809b361ddd97671e6bd145aeeb2"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/PENROSE.md",
+      "bytes": 3801,
+      "sha256": "31909e39c433e1edca1aaf45f23ef40e13816f91c7e0a206af2f0ae4170d94ec"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/PLANAR.md",
+      "bytes": 4433,
+      "sha256": "b39cb46cf9c0173b32ad92b27ed17a77664c134608ce7ad5320941b0ce9bba1d"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/README.md",
+      "bytes": 5172,
+      "sha256": "6fcf9220ed02695a28dfd0efe437238cea99952defd908f52bcf810f9d5ad98b"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/REWEIGHT.md",
+      "bytes": 5265,
+      "sha256": "0493433993973f579c4d843284945f5c16df6f7e36c19bcfbf3d8e204d1c0b8b"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/closure_parity.py",
+      "bytes": 7302,
+      "sha256": "dac11d513e700c11648a459e81cc12d872b4cc84054d8780eaa5a50d0fe561c7"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/closure_results.json",
+      "bytes": 4521,
+      "sha256": "f16757ab077242ec2583176c8cfe3426920455aea993745af51b9fc074de16df"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/lab.template.html",
+      "bytes": 13978,
+      "sha256": "708b28157e4d3df75f092a4c52603149f84543607ef892b64893ce289200f8aa"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/penrose_patch.py",
+      "bytes": 7834,
+      "sha256": "624a05b4209e0052cff9d12762be9d2f2da063b2da044e278d079398b30076d6"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/planar_holomorphic_lab.html",
+      "bytes": 173202,
+      "sha256": "3b89cbbc55ab1d77d8d0e43d9039574d48fae80a2aee4ed886ff4ec5f6b269db"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/planar_matching.py",
+      "bytes": 8772,
+      "sha256": "3679d04c2a8be6ad3f8b7a8b0c86901caf5480a831504279510b4ee0db615dd0"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/planar_results.json",
+      "bytes": 7264,
+      "sha256": "bca4792da73f52ca9b580fe9b601bf5a12e986373dc13f1a045e0f16809a2543"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/requirements.txt",
+      "bytes": 25,
+      "sha256": "21250274aebc6de3f292efaaae25084b9ac7d62b32bb60b2ac7f1d4e071f588e"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/reweight.py",
+      "bytes": 6645,
+      "sha256": "a2a678e86a33a916ef9a9788afe5ba186be0e1e250f4685ac424418e9cf467ee"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/reweight_results.json",
+      "bytes": 3588,
+      "sha256": "bfac239b8d703c43c4c019f5e8e71f1203985e59e995f134b99ba0d40e336cb1"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/ring_dynamics.py",
+      "bytes": 3311,
+      "sha256": "09de85a691b822de81560a2d4322a03ac5f0c1ee66a33ece3b3a3570a464e9dc"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/run_closure.py",
+      "bytes": 6428,
+      "sha256": "6ab6deb95a76321bf25a04840a0cb99fcb889cab9a1bae90bf3d17f7353aa7e6"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/run_planar.py",
+      "bytes": 7557,
+      "sha256": "ded0b633e9bc33c4ff8a003b764c1821768d043e9f62ce2aa407afac87fd83c2"
+    },
+    {
+      "path": "results/3sat-planar-holomorphic/run_reweight.py",
+      "bytes": 4839,
+      "sha256": "d6c6ecc0d3aedf1a09064cc7498a86002d6b020878877e566929151e3cb59a45"
+    }
+  ],
+  "manifest_excludes_itself": true
+}

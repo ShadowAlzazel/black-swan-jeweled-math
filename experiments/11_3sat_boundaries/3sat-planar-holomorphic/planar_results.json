@@ -1,0 +1,365 @@
+{
+  "algebra": {
+    "canceled_family": {
+      "canceled_pairs": 56,
+      "effective_cycle_rank": 0,
+      "effective_pairs": 28,
+      "models": 256,
+      "original_pairs": 84,
+      "status": "SAT"
+    },
+    "certified_reweighting": [
+      {
+        "scale": 8,
+        "scaled_minimum": 0,
+        "status": "SAT",
+        "weights": [
+          "1",
+          "2",
+          "1"
+        ]
+      },
+      {
+        "scale": 8,
+        "scaled_minimum": 8,
+        "status": "UNSAT",
+        "weights": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      }
+    ],
+    "singleton_cubic": "IMPOSSIBLE"
+  },
+  "dynamics": {
+    "assignments_checked": 174720,
+    "exhaustive_coefficients": [
+      {
+        "assignment_counts": [
+          16,
+          0,
+          48,
+          0
+        ],
+        "charge": 0,
+        "edges": 3
+      },
+      {
+        "assignment_counts": [
+          0,
+          48,
+          0,
+          16
+        ],
+        "charge": 1,
+        "edges": 3
+      },
+      {
+        "assignment_counts": [
+          32,
+          0,
+          192,
+          0,
+          32
+        ],
+        "charge": 0,
+        "edges": 4
+      },
+      {
+        "assignment_counts": [
+          0,
+          128,
+          0,
+          128,
+          0
+        ],
+        "charge": 1,
+        "edges": 4
+      },
+      {
+        "assignment_counts": [
+          64,
+          0,
+          640,
+          0,
+          320,
+          0
+        ],
+        "charge": 0,
+        "edges": 5
+      },
+      {
+        "assignment_counts": [
+          0,
+          320,
+          0,
+          640,
+          0,
+          64
+        ],
+        "charge": 1,
+        "edges": 5
+      },
+      {
+        "assignment_counts": [
+          128,
+          0,
+          1920,
+          0,
+          1920,
+          0,
+          128
+        ],
+        "charge": 0,
+        "edges": 6
+      },
+      {
+        "assignment_counts": [
+          0,
+          768,
+          0,
+          2560,
+          0,
+          768,
+          0
+        ],
+        "charge": 1,
+        "edges": 6
+      },
+      {
+        "assignment_counts": [
+          256,
+          0,
+          5376,
+          0,
+          8960,
+          0,
+          1792,
+          0
+        ],
+        "charge": 0,
+        "edges": 7
+      },
+      {
+        "assignment_counts": [
+          0,
+          1792,
+          0,
+          8960,
+          0,
+          5376,
+          0,
+          256
+        ],
+        "charge": 1,
+        "edges": 7
+      },
+      {
+        "assignment_counts": [
+          512,
+          0,
+          14336,
+          0,
+          35840,
+          0,
+          14336,
+          0,
+          512
+        ],
+        "charge": 0,
+        "edges": 8
+      },
+      {
+        "assignment_counts": [
+          0,
+          4096,
+          0,
+          28672,
+          0,
+          28672,
+          0,
+          4096,
+          0
+        ],
+        "charge": 1,
+        "edges": 8
+      }
+    ],
+    "golden_boundary_derivative_lower_bound": 9.70820393249937,
+    "initial_displacement": 1e-12,
+    "real_orbits": [
+      [
+        -1e-12,
+        -1.2000400673317327e-11,
+        -1.440048080988172e-10,
+        -1.728057699923141e-09,
+        -2.0736692404675834e-08,
+        -2.488403083299608e-07,
+        -2.9860837004976368e-06,
+        -3.58330043913949e-05,
+        -0.00042999602637912835,
+        -0.005159906840286321,
+        -0.0618404194221484,
+        -0.6309742406479578,
+        -0.9999999639964806,
+        -1.0
+      ],
+      [
+        1e-12,
+        1.2000400673317327e-11,
+        1.440048080988172e-10,
+        1.728057699923141e-09,
+        2.0736692404675834e-08,
+        2.488403083299608e-07,
+        2.9860837004976368e-06,
+        3.58330043913949e-05,
+        0.00042999602637912835,
+        0.005159906840286321,
+        0.0618404194221484,
+        0.6309742406479578,
+        0.9999999639964806,
+        1.0
+      ]
+    ],
+    "repelling_fixed_point_multiplier": 12,
+    "ring_edges": 12
+  },
+  "exhaustive": {
+    "nonplanar_status": "NONPLANAR",
+    "random_formulas": {
+      "SAT": 88,
+      "UNSAT": 72
+    },
+    "rings_checked": 6,
+    "seed": 376345,
+    "signed_sparse_minimum": -9
+  },
+  "planar_patches": [
+    {
+      "canceled_pairs": 24,
+      "cycle_rank": 18,
+      "factors": 42,
+      "input_pairs": 57,
+      "label": "Triangular grid",
+      "maximum_satisfied": 42,
+      "mesh_triangles": 18,
+      "minimum_violations": 0,
+      "odd_face_count": 18,
+      "repair_cost": 18,
+      "status": "SAT",
+      "twisted": false,
+      "vertices": 28
+    },
+    {
+      "canceled_pairs": 24,
+      "cycle_rank": 18,
+      "factors": 42,
+      "input_pairs": 57,
+      "label": "Triangular grid",
+      "maximum_satisfied": 41,
+      "mesh_triangles": 18,
+      "minimum_violations": 1,
+      "odd_face_count": 16,
+      "repair_cost": 19,
+      "status": "UNSAT",
+      "twisted": true,
+      "vertices": 28
+    },
+    {
+      "canceled_pairs": 31,
+      "cycle_rank": 40,
+      "factors": 71,
+      "input_pairs": 102,
+      "label": "Penrose \u2022 depth 2",
+      "maximum_satisfied": 71,
+      "mesh_triangles": 50,
+      "minimum_violations": 0,
+      "odd_face_count": 36,
+      "repair_cost": 36,
+      "status": "SAT",
+      "twisted": false,
+      "vertices": 42
+    },
+    {
+      "canceled_pairs": 30,
+      "cycle_rank": 41,
+      "factors": 71,
+      "input_pairs": 102,
+      "label": "Penrose \u2022 depth 2",
+      "maximum_satisfied": 70,
+      "mesh_triangles": 50,
+      "minimum_violations": 1,
+      "odd_face_count": 38,
+      "repair_cost": 39,
+      "status": "UNSAT",
+      "twisted": true,
+      "vertices": 42
+    },
+    {
+      "canceled_pairs": 153,
+      "cycle_rank": 268,
+      "factors": 421,
+      "input_pairs": 612,
+      "label": "Penrose \u2022 depth 4",
+      "maximum_satisfied": 421,
+      "mesh_triangles": 340,
+      "minimum_violations": 0,
+      "odd_face_count": 256,
+      "repair_cost": 256,
+      "status": "SAT",
+      "twisted": false,
+      "vertices": 232
+    },
+    {
+      "canceled_pairs": 152,
+      "cycle_rank": 269,
+      "factors": 421,
+      "input_pairs": 612,
+      "label": "Penrose \u2022 depth 4",
+      "maximum_satisfied": 420,
+      "mesh_triangles": 340,
+      "minimum_violations": 1,
+      "odd_face_count": 258,
+      "repair_cost": 259,
+      "status": "UNSAT",
+      "twisted": true,
+      "vertices": 232
+    },
+    {
+      "canceled_pairs": 331,
+      "cycle_rank": 680,
+      "factors": 1011,
+      "input_pairs": 1487,
+      "label": "Penrose \u2022 depth 5",
+      "maximum_satisfied": 1011,
+      "mesh_triangles": 890,
+      "minimum_violations": 0,
+      "odd_face_count": 662,
+      "repair_cost": 662,
+      "status": "SAT",
+      "twisted": false,
+      "vertices": 537
+    },
+    {
+      "canceled_pairs": 332,
+      "cycle_rank": 679,
+      "factors": 1011,
+      "input_pairs": 1487,
+      "label": "Penrose \u2022 depth 5",
+      "maximum_satisfied": 1010,
+      "mesh_triangles": 890,
+      "minimum_violations": 1,
+      "odd_face_count": 662,
+      "repair_cost": 663,
+      "status": "UNSAT",
+      "twisted": true,
+      "vertices": 537
+    }
+  ]
+}

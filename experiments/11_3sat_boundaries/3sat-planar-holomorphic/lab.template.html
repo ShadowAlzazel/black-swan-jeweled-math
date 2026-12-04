@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planar &amp; Holomorphic Lab · Black Swan Jeweled Math</title>
+<style>
+  :root{color-scheme:light;--ink:#1b2c34;--muted:#4e646b;--rule:#d9e0dc;--paper:#f5f5ed;--teal:#076f6a;--violet:#705493;--red:#aa3a2c}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Instrument Sans",Arial,sans-serif}
+  main{max-width:1240px;margin:auto;padding:36px clamp(16px,4vw,42px) 44px}
+  header{border-bottom:1px solid #b5c4bf;padding:0 0 24px;margin-bottom:25px}
+  header p{color:var(--teal);font-weight:bold;font-size:.88rem;margin:0 0 5px}
+  h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.04;margin:0}
+  h1{font-size:clamp(2.4rem,5vw,4.5rem);letter-spacing:-.045em}
+  h2{font-size:clamp(1.7rem,3.2vw,2.45rem);letter-spacing:-.033em}
+  .lab{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  section{background:#fffefa;border:1px solid var(--rule);border-radius:12px;padding:clamp(12px,2vw,20px);min-width:0}
+  .controls{display:flex;flex-wrap:wrap;gap:9px 13px;align-items:end;margin:17px 0 11px;min-height:58px}
+  .controls[hidden]{display:none}
+  label{display:grid;gap:2px;font-size:.78rem;color:var(--muted);font-weight:bold}
+  input,select,button{font:inherit}
+  input:not([type=checkbox]),select,button{border-radius:6px;border:1px solid #aabbb8;background:white;color:var(--ink);padding:5px 7px;max-width:100%}
+  input[type=number]{width:5.7rem}
+  input[type=checkbox]{accent-color:var(--teal);width:1.1rem;height:1.1rem;margin:3px 0}
+  button{cursor:pointer}
+  button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+  canvas{display:block;width:100%;height:auto;aspect-ratio:1.22;border:1px solid var(--rule);border-radius:7px;background:#f5f8f6}
+  #complex{cursor:crosshair}
+  .readout{display:flex;flex-wrap:wrap;gap:3px 16px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:.82rem;color:var(--muted);min-height:39px}
+  .readout strong{color:var(--ink)}
+  .key{display:flex;flex-wrap:wrap;gap:5px 13px;margin-top:10px;font-size:.77rem;color:var(--muted)}
+  .sample{display:inline-block;background:var(--swatch);height:8px;width:8px;border-radius:50%;margin-right:5px}
+  .math,.hint{font-size:.84rem;margin:10px 0 0;color:var(--muted)}
+  .math{font-family:"IBM Plex Mono",monospace;overflow-wrap:anywhere}
+  .panel-control{margin-bottom:0}
+  @media(max-width:790px){.lab{grid-template-columns:1fr}main{padding-top:23px}}
+</style>
+<main>
+  <header><p>Black Swan Jeweled Math · Fang &amp; Fox Lemma Office</p><h1>Planar &amp; Holomorphic Lab</h1></header>
+  <div class="lab">
+    <section aria-labelledby="planar-title">
+      <h2 id="planar-title">Planar matching</h2>
+      <div class="controls">
+        <label>Patch<select id="patch"></select></label>
+        <label>Boundary twist<input type="checkbox" id="twist"></label>
+      </div>
+      <canvas id="tiling" width="620" height="508" role="img" aria-label="Tiling and exact optimum edge repairs"></canvas>
+      <div class="readout" id="patchInfo" aria-live="polite"></div>
+      <div class="key"><span><i class="sample" style="--swatch:#de684c"></i>Violated factor</span><span><i class="sample" style="--swatch:#9e3732"></i>Repair edge</span><span><i class="sample" style="--swatch:#795092"></i>Twist</span></div>
+      <p class="hint">Repair edges depart from locally preferred differences. The solver minimizes their total cost under all face checks.</p>
+    </section>
+    <section aria-labelledby="complex-title">
+      <h2 id="complex-title">Complex dynamics</h2>
+      <div class="controls panel-control"><label>Map<select id="map">
+        <option value="ring">Defect-polynomial ratio</option><option value="quadratic">Quadratic family</option>
+      </select></label></div>
+      <div class="controls" id="ringControls">
+        <label>Ring edges <output id="orderValue">12</output><input id="order" type="range" min="3" max="24" value="12"></label>
+        <label>Edge weights<select id="weights"><option value="uniform">Uniform</option><option value="golden">Alternating 1 and φ</option></select></label>
+        <button type="button" id="near">Compare ±10⁻¹²</button>
+      </div>
+      <div class="controls" id="quadraticControls" hidden>
+        <label>Preset<select id="preset"><option value="basilica">Basilica</option><option value="circle">Unit circle</option><option value="chebyshev">Chebyshev</option><option value="rabbit">Near the rabbit</option></select></label>
+        <label>Re c<input id="real" type="number" value="-1" step="0.01"></label>
+        <label>Im c<input id="imag" type="number" value="0" step="0.01"></label>
+      </div>
+      <canvas id="complex" width="620" height="508" tabindex="0" aria-label="Complex plane. Click or use arrow keys to move the orbit seed."></canvas>
+      <div class="readout" id="orbitInfo" aria-live="polite"></div>
+      <div class="key" id="mapKey"></div>
+      <p class="math" id="formula"></p>
+      <p class="hint">Click the complex plane to set the orbit seed. Quadratic colors show finite escape times.</p>
+    </section>
+  </div>
+</main>
+<script>
+"use strict";
+const patches = __LAB_DATA__;
+const byId = id => document.getElementById(id);
+const patchSelect = byId("patch");
+for (const name of Object.keys(patches)) patchSelect.add(new Option(name,name));
+function drawPatch() {
+  const canvas = byId("tiling"), ctx = canvas.getContext("2d");
+  const view = patches[patchSelect.value][Number(byId("twist").checked)];
+  const points = Object.values(view.coordinates);
+  const minX = Math.min(...points.map(p=>p[0])), maxX = Math.max(...points.map(p=>p[0]));
+  const minY = Math.min(...points.map(p=>p[1])), maxY = Math.max(...points.map(p=>p[1]));
+  const scale = Math.min((canvas.width-56)/(maxX-minX),(canvas.height-56)/(maxY-minY));
+  const point = id => [(view.coordinates[id][0]-(minX+maxX)/2)*scale+canvas.width/2,
+                        ((minY+maxY)/2-view.coordinates[id][1])*scale+canvas.height/2];
+  const path = ids => {
+    ctx.beginPath();
+    ids.forEach((id,index)=>index ? ctx.lineTo(...point(id)) : ctx.moveTo(...point(id)));
+  };
+  function tile(ids, fill, stroke) {
+    path(ids); ctx.closePath(); ctx.fillStyle=fill;ctx.strokeStyle=stroke;
+    ctx.lineWidth=0.95;ctx.fill();ctx.stroke();
+  }
+  ctx.fillStyle="#f6f8f4";ctx.fillRect(0,0,canvas.width,canvas.height);
+  view.triangles.forEach((t,i)=>tile(t,view.tile_types[i]==="acute"?"#deede6":"#e8e1f2","#96ada6"));
+  view.petals.forEach(t=>tile(t,"#f7ead6","#b6a484"));
+  view.violated_factors.forEach(t=>tile(t,"#eaa086","#a54538"));
+  view.repair_edges.forEach(e=>{path(e);ctx.strokeStyle="#9e3732";ctx.lineWidth=2.9;ctx.stroke();});
+  if(view.twisted_edge) {
+    path(view.twisted_edge);ctx.setLineDash([5,4]);ctx.strokeStyle="#705493";ctx.lineWidth=4;
+    ctx.stroke();ctx.setLineDash([]);
+  }
+  const radius=points.length>100?2:points.length>35?2.7:3.7;
+  Object.keys(view.coordinates).forEach(id=>{
+    ctx.beginPath();ctx.arc(...point(id),radius,0,2*Math.PI);
+    ctx.fillStyle=view.witness[id]?"#294f57":"#fffefa";ctx.fill();
+    ctx.strokeStyle="#4c6d71";ctx.lineWidth=.75;ctx.stroke();
+  });
+  const s=view.stats;
+  byId("patchInfo").innerHTML="<strong>"+s.status+"</strong><span>"+s.maximum_satisfied+
+    " / "+s.factors+" factors</span><span>"+s.cycle_rank+" active cycles</span><span>"+
+    s.minimum_violations+" violations</span>";
+}
+patchSelect.addEventListener("change",drawPatch);
+byId("twist").addEventListener("change",drawPatch);
+
+const phi=(1+Math.sqrt(5))/2, complexCanvas=byId("complex");
+let seed=[.18,.37], comparing=false;
+const add=(a,b)=>[a[0]+b[0],a[1]+b[1]];
+const mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]];
+const div=(a,b)=>{
+  const d=b[0]*b[0]+b[1]*b[1];
+  return d<1e-28 ? null : [(a[0]*b[0]+a[1]*b[1])/d,(a[1]*b[0]-a[0]*b[1])/d];
+};
+function weights() {
+  return Array.from({length:Number(byId("order").value)},(_,i)=>byId("weights").value==="golden"&&i%2?phi:1);
+}
+function ring(z, w) {
+  if(z===null) return w.length%2 ? null:[0,0];
+  const side=z[0]>0?-1:1;
+  let p=[1,0];
+  for (const a of w) {
+    const s=[a*z[0]*side,a*z[1]*side];
+    p=mul(p,div(add([1,0],s),[1-s[0],-s[1]]));
+  }
+  const result=div([p[0]-1,p[1]],[p[0]+1,p[1]]);
+  return result===null?null:result.map(x=>x*side);
+}
+function quadratic(z,c) { return z && Math.hypot(...z)<1e6 ? add(mul(z,z),c):null; }
+function orbit(start, step) {
+  const values=[start];
+  for (let i=0;i<20;i++) values.push(step(values.at(-1)));
+  return values;
+}
+function readC() { return [byId("real").valueAsNumber||0,byId("imag").valueAsNumber||0]; }
+function viewScale() { return byId("map").value==="ring" ? 1.5 : 1.85; }
+function plane(x,y) {
+  const scale=viewScale(), unit=complexCanvas.height/(2*scale);
+  return [complexCanvas.width/2+x*unit,complexCanvas.height/2-y*unit];
+}
+function drawComplex() {
+  const ctx=complexCanvas.getContext("2d"), w=complexCanvas.width,h=complexCanvas.height;
+  const ringMode=byId("map").value==="ring", coeffs=weights(), c=readC();
+  const step=ringMode? z=>ring(z,coeffs): z=>quadratic(z,c);
+  const scale=viewScale(), unit=h/(2*scale);
+  byId("orderValue").value=coeffs.length;
+  if (ringMode) {
+    ctx.fillStyle="#dfede7";ctx.fillRect(0,0,w/2,h);
+    ctx.fillStyle="#efe7f4";ctx.fillRect(w/2,0,w/2,h);
+  } else {
+    const data=ctx.createImageData(w,h), escape2=Math.max(2,Math.hypot(...c)+1)**2;
+    for(let row=0;row<h;row+=2) for(let col=0;col<w;col+=2) {
+      let x=(col-w/2)/unit,y=(h/2-row)/unit,n=0;
+      for(;n<68&&x*x+y*y<=escape2;n++){const next=x*x-y*y+c[0];y=2*x*y+c[1];x=next;}
+      const shade=Math.min(1,Math.log1p(n)/Math.log(69));
+      const color=n===68?[29,47,59]:[240-130*shade,246-128*shade,241-101*shade];
+      for(let dy=0;dy<2;dy++) for(let dx=0;dx<2;dx++) {
+        const index=4*((row+dy)*w+col+dx);
+        data.data.set([...color,255],index);
+      }
+    }
+    ctx.putImageData(data,0,0);
+  }
+  ctx.strokeStyle=ringMode?"#859598":"#bcc8c6";ctx.lineWidth=1.1;
+  ctx.beginPath();ctx.moveTo(0,h/2);ctx.lineTo(w,h/2);ctx.moveTo(w/2,0);ctx.lineTo(w/2,h);ctx.stroke();
+  ctx.fillStyle="#283f46";ctx.font="13px Arial";
+  for(const x of [-2,-1,1,2]){const p=plane(x,0);ctx.fillText(String(x),p[0]+3,p[1]+16);}
+  for(const y of [-1,1]){const p=plane(0,y);ctx.fillText(y+"i",p[0]+6,p[1]+4);}
+  if (ringMode) {
+    const stop=2*coeffs.reduce((s,a)=>s+Math.atan(a*scale),0);
+    for(let k=-Math.floor(stop/Math.PI);k<=Math.floor(stop/Math.PI);k++) {
+      let low=-scale,high=scale;
+      for(let i=0;i<40;i++){
+        const mid=(low+high)/2;
+        if(2*coeffs.reduce((s,a)=>s+Math.atan(a*mid),0)<k*Math.PI)low=mid;else high=mid;
+      }
+      ctx.beginPath();ctx.arc(...plane(0,(low+high)/2),3.5,0,2*Math.PI);
+      ctx.fillStyle=k%2?"#705493":"#076f6a";ctx.fill();
+    }
+  }
+  const orbits=comparing&&ringMode?[orbit([-1e-12,0],step),orbit([1e-12,0],step)]:[orbit(seed,step)];
+  const visible=z=>z&&Math.abs(z[0])<w/unit&&Math.abs(z[1])<2*scale;
+  orbits.forEach((series,i)=>{
+    ctx.beginPath();ctx.strokeStyle=i?"#ae4029":"#ae7b21";ctx.lineWidth=1.5;
+    series.forEach((z,j)=>{if(visible(z)) {
+      if(j&&visible(series[j-1]))ctx.lineTo(...plane(...z));else ctx.moveTo(...plane(...z));
+    }});ctx.stroke();
+    series.forEach((z,j)=>{
+      if(!visible(z))return;
+      ctx.beginPath();ctx.arc(...plane(...z),j===0?5:3,0,2*Math.PI);
+      ctx.fillStyle=i?"#ae4029":"#deb05a";ctx.fill();
+      ctx.strokeStyle="#704927";ctx.lineWidth=.8;ctx.stroke();
+    });
+  });
+  const pretty=z=>z?z[0].toFixed(3)+(z[1]<0?" − ":" + ")+Math.abs(z[1]).toFixed(3)+"i":"∞";
+  const delta=comparing&&ringMode?"<span>Start ±10⁻¹²</span>":"<span>Seed "+pretty(seed)+"</span>";
+  byId("orbitInfo").innerHTML=delta+"<span>Step 20 "+orbits.map(values=>pretty(values.at(-1))).join(" / ")+"</span>";
+  byId("formula").textContent=ringMode
+    ?"R(z) = (∏(1 + aᵢz) − ∏(1 − aᵢz)) / (∏(1 + aᵢz) + ∏(1 − aᵢz))"
+    :"f(w) = w² + c,   c = "+pretty(c);
+  byId("mapKey").innerHTML=ringMode
+    ?'<span><i class="sample" style="--swatch:#076f6a"></i>Zeros</span><span><i class="sample" style="--swatch:#705493"></i>Poles</span><span><i class="sample" style="--swatch:#ae7b21"></i>Orbit</span>'
+    :'<span><i class="sample" style="--swatch:#1d2f3b"></i>Bounded over displayed iterations</span><span><i class="sample" style="--swatch:#ae7b21"></i>Orbit</span>';
+}
+let pending=0;
+function schedule(){cancelAnimationFrame(pending);pending=requestAnimationFrame(drawComplex);}
+function chooseSeed(event) {
+  const rect=complexCanvas.getBoundingClientRect(),u=complexCanvas.height/(2*viewScale());
+  seed=[(complexCanvas.width*(event.clientX-rect.left)/rect.width-complexCanvas.width/2)/u,
+        (complexCanvas.height/2-complexCanvas.height*(event.clientY-rect.top)/rect.height)/u];
+  comparing=false;schedule();
+}
+complexCanvas.addEventListener("click",chooseSeed);
+complexCanvas.addEventListener("keydown",e=>{
+  const offsets={ArrowLeft:[-.03,0],ArrowRight:[.03,0],ArrowUp:[0,.03],ArrowDown:[0,-.03]};
+  if(!offsets[e.key])return;
+  e.preventDefault();seed=add(seed,offsets[e.key]);comparing=false;schedule();
+});
+byId("map").addEventListener("change",()=>{
+  const ringMode=byId("map").value==="ring";
+  byId("ringControls").hidden=!ringMode;byId("quadraticControls").hidden=ringMode;
+  comparing=false;seed=ringMode?[.18,.37]:[0,0];schedule();
+});
+for(const name of ["order","weights","real","imag"])byId(name).addEventListener("input",schedule);
+byId("near").addEventListener("click",()=>{comparing=true;schedule();});
+byId("preset").addEventListener("change",()=>{
+  const values={basilica:[-1,0],circle:[0,0],chebyshev:[-2,0],rabbit:[-.12256,.74486]};
+  [byId("real").value,byId("imag").value]=values[byId("preset").value];seed=[0,0];schedule();
+});
+drawPatch();drawComplex();
+</script>
+</html>

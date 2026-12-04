@@ -1,0 +1,790 @@
+{
+  "all_petals_truth_tables": [
+    {
+      "count": 11,
+      "counts_by_parity": [
+        3,
+        8
+      ],
+      "future_bits": 4,
+      "live_rows": 2,
+      "mode": "all",
+      "prefix_assignments": 2,
+      "prefix_bits": 1,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 3,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        }
+      ]
+    },
+    {
+      "count": 89,
+      "counts_by_parity": [
+        41,
+        48
+      ],
+      "future_bits": 6,
+      "live_rows": 4,
+      "mode": "all",
+      "prefix_assignments": 4,
+      "prefix_bits": 2,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 9,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 24,
+          "number_of_rows": 2,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 32,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        }
+      ]
+    },
+    {
+      "count": 659,
+      "counts_by_parity": [
+        315,
+        344
+      ],
+      "future_bits": 8,
+      "live_rows": 8,
+      "mode": "all",
+      "prefix_assignments": 8,
+      "prefix_bits": 3,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 27,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 72,
+          "number_of_rows": 3,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 96,
+          "number_of_rows": 3,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 128,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        }
+      ]
+    },
+    {
+      "count": 4721,
+      "counts_by_parity": [
+        2321,
+        2400
+      ],
+      "future_bits": 10,
+      "live_rows": 16,
+      "mode": "all",
+      "prefix_assignments": 16,
+      "prefix_bits": 4,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 81,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 216,
+          "number_of_rows": 4,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 288,
+          "number_of_rows": 6,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 384,
+          "number_of_rows": 4,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 512,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        }
+      ]
+    },
+    {
+      "count": 33371,
+      "counts_by_parity": [
+        16563,
+        16808
+      ],
+      "future_bits": 12,
+      "live_rows": 32,
+      "mode": "all",
+      "prefix_assignments": 32,
+      "prefix_bits": 5,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 243,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 648,
+          "number_of_rows": 5,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 864,
+          "number_of_rows": 10,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 1152,
+          "number_of_rows": 10,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 1536,
+          "number_of_rows": 5,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 2048,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        }
+      ]
+    }
+  ],
+  "larger_exact_formula_values": [
+    {
+      "all_petals_count": 27682042961,
+      "all_petals_fixed_w_counts": [
+        13840755761,
+        13841287200
+      ],
+      "all_petals_live_rows": 4096,
+      "base_count_with_free_uv": 32764,
+      "base_live_rows": 3,
+      "prefix_assignments": 4096,
+      "prefix_bits": 12,
+      "single_count": 28669,
+      "single_live_rows": 5
+    },
+    {
+      "all_petals_count": 12733611521818043813817411221519201,
+      "all_petals_fixed_w_counts": [
+        6366805760909015828075976082295201,
+        6366805760909027985741435139224000
+      ],
+      "all_petals_live_rows": 1099511627776,
+      "base_count_with_free_uv": 8796093022204,
+      "base_live_rows": 3,
+      "prefix_assignments": 1099511627776,
+      "prefix_bits": 40,
+      "single_count": 7696581394429,
+      "single_live_rows": 5
+    },
+    {
+      "all_petals_count": 516172421978698552095835634826344767263382278755188795908129986438675877365029834795765663854040237601,
+      "all_petals_fixed_w_counts": [
+        258086210989349276047917817413172383631691138479089247996849388012748023927712397532145018158094565601,
+        258086210989349276047917817413172383631691140276099547911280598425927853437317437263620645695945672000
+      ],
+      "all_petals_live_rows": 1329227995784915872903807060280344576,
+      "base_count_with_free_uv": 10633823966279326983230456482242756604,
+      "base_live_rows": 3,
+      "prefix_assignments": 1329227995784915872903807060280344576,
+      "prefix_bits": 120,
+      "single_count": 9304595970494411110326649421962412029,
+      "single_live_rows": 5
+    }
+  ],
+  "local_perturbation_witness": {
+    "first_prefix": 3,
+    "future": 2,
+    "new_rows_differ": true,
+    "old_rows_equal": true,
+    "prefix_bits": 3,
+    "second_prefix": 6
+  },
+  "local_truth_tables": [
+    {
+      "count": 28,
+      "counts_by_parity": [
+        12,
+        16
+      ],
+      "future_bits": 4,
+      "live_rows": 3,
+      "mode": "base",
+      "prefix_assignments": 4,
+      "prefix_bits": 2,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 4,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 2
+        }
+      ]
+    },
+    {
+      "count": 25,
+      "counts_by_parity": [
+        11,
+        14
+      ],
+      "future_bits": 4,
+      "live_rows": 4,
+      "mode": "single",
+      "prefix_assignments": 4,
+      "prefix_bits": 2,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 3,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 2,
+          "prefixes_per_row": 1
+        }
+      ]
+    },
+    {
+      "count": 60,
+      "counts_by_parity": [
+        28,
+        32
+      ],
+      "future_bits": 4,
+      "live_rows": 3,
+      "mode": "base",
+      "prefix_assignments": 8,
+      "prefix_bits": 3,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 4,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 3
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 4
+        }
+      ]
+    },
+    {
+      "count": 53,
+      "counts_by_parity": [
+        25,
+        28
+      ],
+      "future_bits": 4,
+      "live_rows": 5,
+      "mode": "single",
+      "prefix_assignments": 8,
+      "prefix_bits": 3,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 3,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 2
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 2,
+          "prefixes_per_row": 2
+        }
+      ]
+    },
+    {
+      "count": 124,
+      "counts_by_parity": [
+        60,
+        64
+      ],
+      "future_bits": 4,
+      "live_rows": 3,
+      "mode": "base",
+      "prefix_assignments": 16,
+      "prefix_bits": 4,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 4,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 7
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 8
+        }
+      ]
+    },
+    {
+      "count": 109,
+      "counts_by_parity": [
+        53,
+        56
+      ],
+      "future_bits": 4,
+      "live_rows": 5,
+      "mode": "single",
+      "prefix_assignments": 16,
+      "prefix_bits": 4,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 3,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 3
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 4
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 2,
+          "prefixes_per_row": 4
+        }
+      ]
+    },
+    {
+      "count": 252,
+      "counts_by_parity": [
+        124,
+        128
+      ],
+      "future_bits": 4,
+      "live_rows": 3,
+      "mode": "base",
+      "prefix_assignments": 32,
+      "prefix_bits": 5,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 4,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 15
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 16
+        }
+      ]
+    },
+    {
+      "count": 221,
+      "counts_by_parity": [
+        109,
+        112
+      ],
+      "future_bits": 4,
+      "live_rows": 5,
+      "mode": "single",
+      "prefix_assignments": 32,
+      "prefix_bits": 5,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 3,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 7
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 8
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 2,
+          "prefixes_per_row": 8
+        }
+      ]
+    },
+    {
+      "count": 508,
+      "counts_by_parity": [
+        252,
+        256
+      ],
+      "future_bits": 4,
+      "live_rows": 3,
+      "mode": "base",
+      "prefix_assignments": 64,
+      "prefix_bits": 6,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 4,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 31
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 32
+        }
+      ]
+    },
+    {
+      "count": 445,
+      "counts_by_parity": [
+        221,
+        224
+      ],
+      "future_bits": 4,
+      "live_rows": 5,
+      "mode": "single",
+      "prefix_assignments": 64,
+      "prefix_bits": 6,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 3,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 15
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 16
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 2,
+          "prefixes_per_row": 16
+        }
+      ]
+    },
+    {
+      "count": 1020,
+      "counts_by_parity": [
+        508,
+        512
+      ],
+      "future_bits": 4,
+      "live_rows": 3,
+      "mode": "base",
+      "prefix_assignments": 128,
+      "prefix_bits": 7,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 4,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 63
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 64
+        }
+      ]
+    },
+    {
+      "count": 893,
+      "counts_by_parity": [
+        445,
+        448
+      ],
+      "future_bits": 4,
+      "live_rows": 5,
+      "mode": "single",
+      "prefix_assignments": 128,
+      "prefix_bits": 7,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 3,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 31
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 32
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 2,
+          "prefixes_per_row": 32
+        }
+      ]
+    },
+    {
+      "count": 2044,
+      "counts_by_parity": [
+        1020,
+        1024
+      ],
+      "future_bits": 4,
+      "live_rows": 3,
+      "mode": "base",
+      "prefix_assignments": 256,
+      "prefix_bits": 8,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 4,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 127
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 128
+        }
+      ]
+    },
+    {
+      "count": 1789,
+      "counts_by_parity": [
+        893,
+        896
+      ],
+      "future_bits": 4,
+      "live_rows": 5,
+      "mode": "single",
+      "prefix_assignments": 256,
+      "prefix_bits": 8,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 3,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 63
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 64
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 2,
+          "prefixes_per_row": 64
+        }
+      ]
+    },
+    {
+      "count": 4092,
+      "counts_by_parity": [
+        2044,
+        2048
+      ],
+      "future_bits": 4,
+      "live_rows": 3,
+      "mode": "base",
+      "prefix_assignments": 512,
+      "prefix_bits": 9,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 4,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 255
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 256
+        }
+      ]
+    },
+    {
+      "count": 3581,
+      "counts_by_parity": [
+        1789,
+        1792
+      ],
+      "future_bits": 4,
+      "live_rows": 5,
+      "mode": "single",
+      "prefix_assignments": 512,
+      "prefix_bits": 9,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 3,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 127
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 128
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 2,
+          "prefixes_per_row": 128
+        }
+      ]
+    },
+    {
+      "count": 8188,
+      "counts_by_parity": [
+        4092,
+        4096
+      ],
+      "future_bits": 4,
+      "live_rows": 3,
+      "mode": "base",
+      "prefix_assignments": 1024,
+      "prefix_bits": 10,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 4,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 511
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 1,
+          "prefixes_per_row": 512
+        }
+      ]
+    },
+    {
+      "count": 7165,
+      "counts_by_parity": [
+        3581,
+        3584
+      ],
+      "future_bits": 4,
+      "live_rows": 5,
+      "mode": "single",
+      "prefix_assignments": 1024,
+      "prefix_bits": 10,
+      "row_profiles": [
+        {
+          "completions_per_prefix": 3,
+          "number_of_rows": 1,
+          "prefixes_per_row": 1
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 255
+        },
+        {
+          "completions_per_prefix": 6,
+          "number_of_rows": 1,
+          "prefixes_per_row": 256
+        },
+        {
+          "completions_per_prefix": 8,
+          "number_of_rows": 2,
+          "prefixes_per_row": 256
+        }
+      ]
+    }
+  ]
+}

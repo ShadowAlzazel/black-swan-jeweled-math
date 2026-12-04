@@ -1,0 +1,81 @@
+{
+  "all_pair_choices_small": [
+    {
+      "local_pair_choices": 9,
+      "maximum_cycle_rank": 0,
+      "minimum_cycle_rank": 0,
+      "proved_lower_bound": 0,
+      "source_clauses": 1,
+      "source_variables": 3
+    },
+    {
+      "local_pair_choices": 81,
+      "maximum_cycle_rank": 3,
+      "minimum_cycle_rank": 1,
+      "proved_lower_bound": 0,
+      "source_clauses": 2,
+      "source_variables": 3
+    },
+    {
+      "local_pair_choices": 729,
+      "maximum_cycle_rank": 6,
+      "minimum_cycle_rank": 2,
+      "proved_lower_bound": 0,
+      "source_clauses": 3,
+      "source_variables": 3
+    },
+    {
+      "local_pair_choices": 6561,
+      "maximum_cycle_rank": 9,
+      "minimum_cycle_rank": 3,
+      "proved_lower_bound": 1,
+      "source_clauses": 4,
+      "source_variables": 3
+    }
+  ],
+  "larger_sampled_skeletons": [
+    {
+      "encoded_clauses": 96,
+      "encoded_variables": 31,
+      "proved_all_choices_cycle_lower_bound": 18,
+      "sampled_choices": 120,
+      "sampled_maximum": 52,
+      "sampled_minimum": 37,
+      "source_clauses": 24,
+      "source_variables": 6
+    },
+    {
+      "encoded_clauses": 192,
+      "encoded_variables": 61,
+      "proved_all_choices_cycle_lower_bound": 36,
+      "sampled_choices": 120,
+      "sampled_maximum": 110,
+      "sampled_minimum": 92,
+      "source_clauses": 48,
+      "source_variables": 12
+    },
+    {
+      "encoded_clauses": 384,
+      "encoded_variables": 121,
+      "proved_all_choices_cycle_lower_bound": 72,
+      "sampled_choices": 120,
+      "sampled_maximum": 218,
+      "sampled_minimum": 194,
+      "source_clauses": 96,
+      "source_variables": 24
+    }
+  ],
+  "seed": 641903,
+  "signed_clause_fixed_anchor_cases": 128,
+  "sparse_original_identifiers_preserved": true,
+  "unsat_control": {
+    "all_choices_cycle_lower_bound": 5,
+    "encoded_clauses": 32,
+    "encoded_models": 0,
+    "encoded_variables": 12,
+    "source_clauses": 8,
+    "source_variables": 3
+  },
+  "whole_encoded_assignments_checked": 19296,
+  "whole_formula_truth_table_cases": 60
+}
