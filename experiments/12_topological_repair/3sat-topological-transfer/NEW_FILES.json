@@ -1,0 +1,106 @@
+{
+  "directory": "results/3sat-topological-transfer",
+  "files": [
+    {
+      "path": "results/3sat-topological-transfer/GEOMETRY_LIMITS.md",
+      "bytes": 7476,
+      "sha256": "70a3497d8466b85e55e0651e4269701fe7865586b4679c64500aa3fb76125cee"
+    },
+    {
+      "path": "results/3sat-topological-transfer/KW_NOTES.md",
+      "bytes": 11235,
+      "sha256": "0b38b9ae9c47d0fb96a242b3586b1515c33b2d6e3da565b3582bec585b62226b"
+    },
+    {
+      "path": "results/3sat-topological-transfer/README.md",
+      "bytes": 5906,
+      "sha256": "de45d8ee432c71cfbb84744d0bd783908a4482220be222b9b4ca5c057217a4ce"
+    },
+    {
+      "path": "results/3sat-topological-transfer/SPECTRA.md",
+      "bytes": 5995,
+      "sha256": "9147d09a7663acb598f30bab676ade271408d6ea86988d9d97ed35aacfe12a9c"
+    },
+    {
+      "path": "results/3sat-topological-transfer/TORUS.md",
+      "bytes": 7516,
+      "sha256": "425e1100a797315b423ee635c78db5dc0ca5d0b076ef07eb2c59e880fd090e33"
+    },
+    {
+      "path": "results/3sat-topological-transfer/explorer.template.html",
+      "bytes": 10615,
+      "sha256": "38a0d79f25dbe5d3f0e80a7b6974ec8a643625bcf30914ab9c233d0f228b99a5"
+    },
+    {
+      "path": "results/3sat-topological-transfer/explorer_results.json",
+      "bytes": 217767,
+      "sha256": "825197ab47425d98bf66c7a4d556f587047c4b7806a03486fb0c07cb7e235f21"
+    },
+    {
+      "path": "results/3sat-topological-transfer/geometry_limits.py",
+      "bytes": 5277,
+      "sha256": "9509f43c4949b6f0b06f965d9023385fae6d0e08fe0ae4892d25537ab449ce71"
+    },
+    {
+      "path": "results/3sat-topological-transfer/kw_results.json",
+      "bytes": 11282,
+      "sha256": "830e39c386b3731470d898fb2cd1d608d9b0d1806616b842cf04f703e5e19f59"
+    },
+    {
+      "path": "results/3sat-topological-transfer/kw_torus.py",
+      "bytes": 10061,
+      "sha256": "5f1c4f00b138c5bd3fad1b0ce25a3863d17c24f47c6238c80ebe8f172af1b544"
+    },
+    {
+      "path": "results/3sat-topological-transfer/plot_modes.py",
+      "bytes": 3361,
+      "sha256": "7305615379791aa1db82e77f89062c2130bee83080d24daac63449db23b2d64d"
+    },
+    {
+      "path": "results/3sat-topological-transfer/requirements.txt",
+      "bytes": 28,
+      "sha256": "ce02e86bc8655a405c8d0524bbb4dfc09000806d6604a430fd59e50a4c4fa2b6"
+    },
+    {
+      "path": "results/3sat-topological-transfer/run_explorer.py",
+      "bytes": 4162,
+      "sha256": "af577bfac8f9e08fb0b2b4bce18fc1a0c5dd2c391cf56d54849ff6f31427ee8d"
+    },
+    {
+      "path": "results/3sat-topological-transfer/run_kw.py",
+      "bytes": 5233,
+      "sha256": "0a39da7f624e7eb60b9a43761ea0e3f9bbb4077db7491d49e654516d4b44cd9a"
+    },
+    {
+      "path": "results/3sat-topological-transfer/run_torus.py",
+      "bytes": 6783,
+      "sha256": "67ed45e2b40954418787b03effaba687a7713a9a44b8a39ef980380bfb6154bb"
+    },
+    {
+      "path": "results/3sat-topological-transfer/spectral_geometries.png",
+      "bytes": 111781,
+      "sha256": "0ceaaaf9a4807411d62f99fe5d24154f4fb9768c50633a6b9df25a5779765d2c"
+    },
+    {
+      "path": "results/3sat-topological-transfer/topological_transfer_lab.html",
+      "bytes": 79639,
+      "sha256": "39d70353a180c8e94a2a75c9670b254503cd711acb4f2202c3f183265f98af1a"
+    },
+    {
+      "path": "results/3sat-topological-transfer/torus_results.json",
+      "bytes": 70739,
+      "sha256": "51e46dd721d25a03472dac3564b62cdf28309044e510b4dff4557da87b3ddbce"
+    },
+    {
+      "path": "results/3sat-topological-transfer/torus_transfer.py",
+      "bytes": 9982,
+      "sha256": "e51e18180fa43f273a126d333435d6119f5383778fbf9efae6efcb8064256a05"
+    },
+    {
+      "path": "results/3sat-topological-transfer/transfer_spectra.py",
+      "bytes": 6168,
+      "sha256": "47cf25dee9d787cd4de55e043f75913c93547af08c48eb9ff25a71ac2201ad8d"
+    }
+  ],
+  "manifest_excludes_itself": true
+}
