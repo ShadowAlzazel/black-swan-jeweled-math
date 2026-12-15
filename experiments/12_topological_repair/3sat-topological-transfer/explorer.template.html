@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Topological Transfer · Black Swan Jeweled Math</title>
+<style>
+:root{color-scheme:light;--ink:#19303c;--muted:#4e626e;--paper:#f0f3ee;--line:#cfd8d5;--teal:#05736e}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 "Instrument Sans",Arial,sans-serif}
+main{max-width:1300px;margin:auto;padding:32px clamp(15px,3.8vw,48px) 40px}
+header{margin:0 0 21px;padding:0 0 21px;border-bottom:1px solid #aabcb7}
+header p{margin:0 0 3px;color:var(--teal);font-size:.82rem;font-weight:700}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0;letter-spacing:-.035em}
+h1{font-size:clamp(2.45rem,6vw,4.65rem)}h2{font-size:clamp(1.8rem,3vw,2.6rem)}
+.lab{display:grid;grid-template-columns:.91fr 1.09fr;gap:18px}
+section{background:#fffefa;border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+.control{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:end;margin:12px 0;min-height:55px}
+label{display:grid;font-size:.78rem;font-weight:700;color:var(--muted);gap:2px}
+select,button,input{font:inherit;max-width:100%;color:var(--ink)}
+select,button{border:1px solid #a7bab7;background:#fff;border-radius:5px;padding:5px 7px}
+button{cursor:pointer}
+input[type=range]{accent-color:var(--teal);width:115px;margin:6px 0}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+canvas{width:100%;height:auto;display:block;border:1px solid #dce5df;border-radius:6px}
+.planes{display:grid;grid-template-columns:1fr 1fr;gap:8px}.planes div{min-width:0}
+.caption{font-size:.76rem;font-weight:700;color:var(--muted);margin:0 0 4px}
+.readout{display:flex;flex-wrap:wrap;gap:4px 13px;padding:9px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:.81rem}
+.readout strong{color:var(--ink)}
+.legend,.hint{margin:9px 0 0;color:var(--muted);font-size:.79rem}
+.legend{display:flex;flex-wrap:wrap;gap:5px 12px}
+i{background:var(--sample);display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px}
+@media(max-width:900px){.lab{grid-template-columns:1fr}}
+@media(max-width:390px){section{padding:12px}.planes{gap:5px}main{padding-inline:12px}}
+</style>
+<main>
+<header><p>Black Swan Jeweled Math · Fang &amp; Fox Lemma Office</p><h1>Topological Transfer</h1></header>
+<div class="lab">
+<section aria-labelledby="surface-title">
+<h2 id="surface-title">Winding on a torus</h2>
+<div class="control">
+<label>Preferred winding<select id="preferred"><option>00</option><option>01</option><option>10</option><option selected>11</option></select></label>
+<label>Target winding<select id="target"><option>00</option><option>01</option><option>10</option><option>11</option></select></label>
+<label>View<select id="surfaceView"><option value="torus">Torus</option><option value="cut">Cut rectangle</option></select></label>
+<label>Rotation<input id="rotation" type="range" min="0" max="360" value="27"></label>
+</div>
+<canvas id="surface" width="640" height="396" role="img" aria-label="Torus or cut rectangle with preferred seams and an optimal set of repair edges"></canvas>
+<div class="readout" id="surfaceInfo" aria-live="polite"></div>
+<div class="legend"><span><i style="--sample:#74529d"></i>Preferred seam</span><span><i style="--sample:#b2442d"></i>Minimum-cost repair</span></div>
+<p class="hint">Sector 00 gives periodic vertex labels. The other sectors let labels flip across one or both seams.</p>
+</section>
+<section aria-labelledby="eigen-title">
+<h2 id="eigen-title">Eigenvalue continuation</h2>
+<div class="control">
+<label>Transfer<select id="model"><option value="plastic">Tiles of length 2 or 3</option><option value="fibonacci">Fibonacci</option></select></label>
+<label>Loop around<select id="branch"><option value="-1">Negative branch point</option><option value="1" selected>Positive branch point</option></select></label>
+<label>Cycle length<select id="cycle"><option>12</option><option selected>24</option><option>48</option><option>72</option></select></label>
+<button id="play" type="button">Trace a loop</button>
+</div>
+<div class="planes">
+<div><p class="caption">Activity plane · z</p><canvas id="activity" width="320" height="316" role="img" aria-label="Parameter loop, exact zero line, and finite trace zero markers"></canvas></div>
+<div><p class="caption">Eigenvalue plane · λ</p><canvas id="eigen" width="320" height="316" role="img" aria-label="Root tracks of the transfer matrix around the selected branch point"></canvas></div>
+</div>
+<div class="control"><label>Loop position<input id="position" type="range" min="0" max="168" value="0"></label></div>
+<div class="readout" id="eigenInfo" aria-live="polite"></div>
+<div class="legend"><span><i style="--sample:#05736e"></i>Trace zeros</span><span><i style="--sample:#ad4639"></i>Branch points</span></div>
+</section>
+</div>
+</main>
+<script>
+"use strict";
+const lab=__DATA__, id=name=>document.getElementById(name);
+const colors=["#087b76","#7753a1","#b44b2b"];
+function line(ctx,points,color,width) {
+  if(!points.length)return;
+  ctx.beginPath();ctx.moveTo(...points[0]);
+  for(const p of points.slice(1))ctx.lineTo(...p);
+  ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke();
+}
+function dot(ctx,p,r,color) {
+  ctx.beginPath();ctx.arc(p[0],p[1],r,0,2*Math.PI);ctx.fillStyle=color;ctx.fill();
+}
+function torus(){
+  const fixture=lab.tori[parseInt(id("preferred").value,2)], sector=fixture.sectors[id("target").value];
+  const {length:L,width:W}=fixture, cv=id("surface"), ctx=cv.getContext("2d");
+  ctx.fillStyle="#f4f8f5";ctx.fillRect(0,0,cv.width,cv.height);
+  const preferred=new Set(fixture.preferred_seams.map(e=>e.join(",")));
+  const repairs=new Set(sector.repair_edges.map(e=>e.join(",")));
+  const cut=id("surfaceView").value==="cut";
+  id("rotation").disabled=cut;
+  const rotation=Number(id("rotation").value)*Math.PI/180;
+  function project(u,v){
+    if(cut)return [69+u/(L-1)*(cv.width-138),61+v/(W-1)*(cv.height-122),0];
+    const a=2*Math.PI*u/L+rotation,b=2*Math.PI*v/W;
+    const x=(1.65+.61*Math.cos(b))*Math.cos(a);
+    const y=(1.65+.61*Math.cos(b))*Math.sin(a),z=.61*Math.sin(b);
+    return [320+116*x,198+116*(.46*y-.89*z),.89*y+.46*z];
+  }
+  const strokes=[],vertices=[];
+  for(let u=0;u<L;u++)for(let v=0;v<W;v++){
+    const p=project(u,v);
+    vertices.push([p,sector.spins[u][v]]);
+    for(const axis of ["x","y"]){
+      const key=[u,v,axis].join(","),dx=Number(axis==="x"),dy=Number(axis==="y");
+      const wrap=u+dx===L||v+dy===W,fix=repairs.has(key),seam=preferred.has(key);
+      const color=fix?"#b2442d":seam?"#74529d":"#80999a",width=fix?3.3:seam?2.8:1.25;
+      let points;
+      if(cut&&wrap){
+        if(fix||seam)strokes.push([0,[p,[p[0]+24*dx,p[1]+24*dy]],color,width,1],
+                                    [0,[[project((u+dx)%L,(v+dy)%W)[0]-24*dx,project((u+dx)%L,(v+dy)%W)[1]-24*dy],project((u+dx)%L,(v+dy)%W)],color,width,1]);
+        continue;
+      }
+      points=Array.from({length:11},(_,j)=>project(u+dx*j/10,v+dy*j/10));
+      const depth=points[5][2];
+      strokes.push([depth,points,color,width,cut||fix||seam?1:(depth>0?.85:.40)]);
+    }
+  }
+  strokes.sort((a,b)=>a[0]-b[0]).forEach(([,points,color,width,alpha])=>{
+    ctx.globalAlpha=alpha;line(ctx,points,color,width);
+  });
+  ctx.globalAlpha=1;
+  vertices.sort((a,b)=>a[0][2]-b[0][2]).forEach(([p,bit])=>dot(ctx,p,3.35,bit?"#274958":"#c2d9d1"));
+  id("surfaceInfo").innerHTML="<strong>Cost "+sector.minimum_cost+"</strong><span>0 odd faces initially</span><span>Preferred winding "+
+    id("preferred").value+"</span><span>Target "+id("target").value+"</span>";
+}
+function frame(name,xScale,yScale=xScale){
+  const cv=id(name),ctx=cv.getContext("2d"),w=cv.width,h=cv.height;
+  const p=([x,y])=>[w/2+x*(w/2-12)/xScale,h/2-y*(h/2-12)/yScale];
+  ctx.fillStyle="#f5f8f5";ctx.fillRect(0,0,w,h);
+  line(ctx,[[9,h/2],[w-9,h/2]],"#a3b5b6",1);
+  line(ctx,[[w/2,9],[w/2,h-9]],"#a3b5b6",1);
+  ctx.fillStyle="#4f6570";ctx.font="12px Arial";
+  ctx.fillText("Re",w-23,h/2-5);ctx.fillText("Im",w/2+6,17);
+  return [ctx,p,w,h];
+}
+function activeLoop() {
+  const m=id("model").value, b=m==="fibonacci"?"-1":id("branch").value;
+  return [m,lab.spectra[m].loops[b]];
+}
+function spectrum(){
+  const [model,track]=activeLoop(),isPlastic=model==="plastic";
+  id("branch").disabled=!isPlastic;
+  id("position").max=track.path.length-1;
+  const i=Math.min(Number(id("position").value),track.path.length-1);
+  const [ctx,p,w,h]=frame("activity",.85,1.35);
+  ctx.setLineDash([4,5]);
+  line(ctx,isPlastic?[[w/2,10],[w/2,h-10]]:[[10,h/2],p([-.25,0])],"#5da59b",1.4);
+  ctx.setLineDash([]);
+  for(const a of (isPlastic?[-lab.branch,lab.branch]:[-.25]))dot(ctx,p([a,0]),4,"#ad4639");
+  for(const z of lab.spectra[model].zeros[id("cycle").value].points){
+    if(Math.abs(z[0])<=.85&&Math.abs(z[1])<=1.35)dot(ctx,p(z),3.9,"#05736e");
+  }
+  line(ctx,track.path.map(p),"#7b88a1",1.15);dot(ctx,p(track.path[i]),5,"#283854");
+  const [ec,q]=frame("eigen",1.55,1.1);
+  track.spectra[i].forEach((z,j)=>{
+    line(ec,track.spectra.slice(0,i+1).map(e=>q(e[j])),colors[j],1.8);
+    dot(ec,q(z),6,colors[j]);
+  });
+  const decimal=([x,y])=>x.toFixed(3)+(y<0?" − ":" + ")+Math.abs(y).toFixed(3)+"i";
+  const exchange=track.endpoint.map((n,j)=>n===j?"":(j+1)+"→"+(n+1)).filter(Boolean).join(", ");
+  id("eigenInfo").innerHTML="<strong>"+(isPlastic?"λ³ − λ − z":"λ² − λ − z")+"</strong><span>z = "+
+    decimal(track.path[i])+"</span><span>"+(i===track.path.length-1?"Exchange "+exchange:
+      "At z = 1: "+(isPlastic?"plastic constant ≈ 1.324718":"golden ratio ≈ 1.618034"))+"</span>";
+}
+let animation=0;
+function stop(){cancelAnimationFrame(animation);animation=0;id("play").textContent="Trace a loop";}
+for(const key of ["preferred","target","surfaceView","rotation"])id(key).addEventListener("input",torus);
+for(const key of ["model","branch","cycle","position"])id(key).addEventListener("input",()=>{
+  stop();if(key==="model"||key==="branch")id("position").value=0;spectrum();
+});
+id("play").addEventListener("click",()=>{
+  if(animation){stop();return;}
+  id("position").value=0;id("play").textContent="Pause";
+  let first=null;
+  function tick(time){
+    first??=time;
+    const max=Number(id("position").max),n=Math.min(max,Math.floor((time-first)/24));
+    id("position").value=n;spectrum();
+    if(n<max)animation=requestAnimationFrame(tick);else stop();
+  }
+  animation=requestAnimationFrame(tick);
+});
+torus();spectrum();
+</script>
+</html>

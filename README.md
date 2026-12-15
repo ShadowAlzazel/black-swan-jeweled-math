@@ -35,6 +35,7 @@ experiments/
   09_spectral_crystals/ Equal roughness, different structure: crystals, sampling, delayed memory
   10_boundaries_shadows/ Frontier counting, what a boundary must remember, cyclotomic shadow census
   11_3sat_boundaries/  What a 3SAT cut must carry: four Lemma Office packages (tilings, branching, affine, planar)
+  12_topological_repair/ Winding, spectra and parity repair: topological transfer, tree discovery, the audit (incomplete)
 archive/              Recovered material kept byte-for-byte, with its review
 index.html            GitHub Pages front page (the journey)
 images/               Lab screenshots and the social card used by index.html
@@ -96,9 +97,12 @@ python experiments/10_boundaries_shadows/seam_algebra.py
 python experiments/10_boundaries_shadows/audit_experiment.py
 python experiments/10_boundaries_shadows/integration_checks.py
 python experiments/11_3sat_boundaries/integration_checks.py
+python experiments/12_topological_repair/integration_checks.py
 ```
 
 Experiment 11's four packages keep their own replay commands, run from inside each package folder; [its report](experiments/11_3sat_boundaries/README.md) lists them. The planar package needs NetworkX and SciPy (`experiments/11_3sat_boundaries/3sat-planar-holomorphic/requirements.txt`), and its integration checks use SciPy.
+
+Experiment 12's packages also keep their own replays; [its report](experiments/12_topological_repair/README.md) lists them. The tree-discovery replay needs the transformation-audit code, which has not arrived yet.
 
 These commands regenerate results next to their scripts. To redraw the hat substitution from the retained authors' source, use Node.js:
 
@@ -154,11 +158,13 @@ Experiment 10 takes two methods from the Fang & Fox Lemma Office. It counts a fo
 
 Experiment 11 gathers four Lemma Office packages that change the question a cut carries. On a square grid, a straight cut of height h must keep exactly F(h + 2) types (267,914,296 at 40 rows), because the seam relation has full rank over every field. Asking only which futures can still be completed keeps the same 6,240-clause input at a peak of 3,120 binary clauses. Two six-variable formulas with the same signed Gram matrix have 8 and 0 models, because the Gram matrix forgets the parity of signs at a vertex. A Penrose patch of 1,011 not-all-equal triangles, solved exactly by planar matching, loses exactly one factor when one sign is twisted. Every polynomial bound is for a named class, such as a binary residual, a small backdoor, a planar graph or a parity system of small rank. Outside its class each method returns UNKNOWN. The tripwire controls on unplanted threshold formulas grow exponentially, as they should. Read [the Experiment 11 report](experiments/11_3sat_boundaries/README.md).
 
+Experiment 12 follows parity in two directions. On a 60 × 5 torus all 300 face checks pass, yet the four winding sectors cost 65, 5, 60 and 0, so two winding checks must be added back. Four Kac–Ward determinants count a 6 × 5 torus exactly (all 2³⁰ assignments, minimum 11, 4,980 minimizers), and three transfer operators give the golden, plastic and silver constants. As a repair problem, parity costs about 2^d for live dimension d along a tree of cuts. The Fano matroid and exact cover mark where that stops being easy. On unplanted threshold formulas d grows about like 1.1 n, and the genus of the pair graph about like n, so the tripwire stays quiet. The transformation-audit stage arrived without its code and proofs, and is marked incomplete. Read [the Experiment 12 report](experiments/12_topological_repair/README.md).
+
 ## Related journey
 
 [Fleurdelys](https://shadowalzazel.github.io/fleurdelys-math/) is the related exploration of zeta flowers, Newton dynamics, prime spectra, and cycle eigenvectors. Black Swan Jeweled Math keeps the SAT and tiling experiments in their own repository.
 
-The [Fang & Fox Lemma Office](https://github.com/ShadowAlzazel/Fang-and-Fox-Lemma-Office) is where Experiments 10 and 11 take their methods from. It reviewed each Experiment 11 package before the package came here, and it keeps its own work on Li's criterion, the Beal flowers and other targets. Its [web page](https://shadowalzazel.github.io/Fang-and-Fox-Lemma-Office/) collects the threads.
+The [Fang & Fox Lemma Office](https://github.com/ShadowAlzazel/Fang-and-Fox-Lemma-Office) is where Experiments 10, 11 and 12 take their methods from. It reviewed each Experiment 11 package before the package came here, and it keeps its own work on Li's criterion, the Beal flowers and other targets. Its [web page](https://shadowalzazel.github.io/Fang-and-Fox-Lemma-Office/) collects the threads.
 
 ## Attribution and rights
 

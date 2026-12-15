@@ -1434,9 +1434,264 @@
           "repository_sha256": "d6c6ecc0d3aedf1a09064cc7498a86002d6b020878877e566929151e3cb59a45"
         }
       ]
+    },
+    {
+      "source_archive": "fang-and-fox-topological-transfer-new-only.zip",
+      "archive_sha256": "5071cb777165da057733190ce2f968a50abb24da788d0403fb9f940f618bbda9",
+      "destination": "experiments/12_topological_repair/3sat-topological-transfer (the archive's results/3sat-topological-transfer; folder name kept because the packages import their siblings by it)",
+      "file_count": 21,
+      "files": [
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/GEOMETRY_LIMITS.md",
+          "original_path": "results/3sat-topological-transfer/GEOMETRY_LIMITS.md",
+          "size_bytes": 7476,
+          "sha256": "70a3497d8466b85e55e0651e4269701fe7865586b4679c64500aa3fb76125cee",
+          "repository_sha256": "70a3497d8466b85e55e0651e4269701fe7865586b4679c64500aa3fb76125cee"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/KW_NOTES.md",
+          "original_path": "results/3sat-topological-transfer/KW_NOTES.md",
+          "size_bytes": 11235,
+          "sha256": "0b38b9ae9c47d0fb96a242b3586b1515c33b2d6e3da565b3582bec585b62226b",
+          "repository_sha256": "0b38b9ae9c47d0fb96a242b3586b1515c33b2d6e3da565b3582bec585b62226b"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/NEW_FILES.json",
+          "original_path": "results/3sat-topological-transfer/NEW_FILES.json",
+          "size_bytes": 3810,
+          "sha256": "1301aa0b1df3f5a9819c684eb4d86631871c247af27910d7de09fa155c10a70e",
+          "repository_sha256": "1301aa0b1df3f5a9819c684eb4d86631871c247af27910d7de09fa155c10a70e"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/README.md",
+          "original_path": "results/3sat-topological-transfer/README.md",
+          "size_bytes": 5906,
+          "sha256": "de45d8ee432c71cfbb84744d0bd783908a4482220be222b9b4ca5c057217a4ce",
+          "repository_sha256": "de45d8ee432c71cfbb84744d0bd783908a4482220be222b9b4ca5c057217a4ce"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/SPECTRA.md",
+          "original_path": "results/3sat-topological-transfer/SPECTRA.md",
+          "size_bytes": 5995,
+          "sha256": "9147d09a7663acb598f30bab676ade271408d6ea86988d9d97ed35aacfe12a9c",
+          "repository_sha256": "9147d09a7663acb598f30bab676ade271408d6ea86988d9d97ed35aacfe12a9c"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/TORUS.md",
+          "original_path": "results/3sat-topological-transfer/TORUS.md",
+          "size_bytes": 7516,
+          "sha256": "425e1100a797315b423ee635c78db5dc0ca5d0b076ef07eb2c59e880fd090e33",
+          "repository_sha256": "425e1100a797315b423ee635c78db5dc0ca5d0b076ef07eb2c59e880fd090e33"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/explorer.template.html",
+          "original_path": "results/3sat-topological-transfer/explorer.template.html",
+          "size_bytes": 10615,
+          "sha256": "38a0d79f25dbe5d3f0e80a7b6974ec8a643625bcf30914ab9c233d0f228b99a5",
+          "repository_sha256": "38a0d79f25dbe5d3f0e80a7b6974ec8a643625bcf30914ab9c233d0f228b99a5"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/explorer_results.json",
+          "original_path": "results/3sat-topological-transfer/explorer_results.json",
+          "size_bytes": 217767,
+          "sha256": "825197ab47425d98bf66c7a4d556f587047c4b7806a03486fb0c07cb7e235f21",
+          "repository_sha256": "825197ab47425d98bf66c7a4d556f587047c4b7806a03486fb0c07cb7e235f21"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/geometry_limits.py",
+          "original_path": "results/3sat-topological-transfer/geometry_limits.py",
+          "size_bytes": 5277,
+          "sha256": "9509f43c4949b6f0b06f965d9023385fae6d0e08fe0ae4892d25537ab449ce71",
+          "repository_sha256": "9509f43c4949b6f0b06f965d9023385fae6d0e08fe0ae4892d25537ab449ce71"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/kw_results.json",
+          "original_path": "results/3sat-topological-transfer/kw_results.json",
+          "size_bytes": 11282,
+          "sha256": "830e39c386b3731470d898fb2cd1d608d9b0d1806616b842cf04f703e5e19f59",
+          "repository_sha256": "830e39c386b3731470d898fb2cd1d608d9b0d1806616b842cf04f703e5e19f59"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/kw_torus.py",
+          "original_path": "results/3sat-topological-transfer/kw_torus.py",
+          "size_bytes": 10061,
+          "sha256": "5f1c4f00b138c5bd3fad1b0ce25a3863d17c24f47c6238c80ebe8f172af1b544",
+          "repository_sha256": "5f1c4f00b138c5bd3fad1b0ce25a3863d17c24f47c6238c80ebe8f172af1b544"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/plot_modes.py",
+          "original_path": "results/3sat-topological-transfer/plot_modes.py",
+          "size_bytes": 3361,
+          "sha256": "7305615379791aa1db82e77f89062c2130bee83080d24daac63449db23b2d64d",
+          "repository_sha256": "7305615379791aa1db82e77f89062c2130bee83080d24daac63449db23b2d64d"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/requirements.txt",
+          "original_path": "results/3sat-topological-transfer/requirements.txt",
+          "size_bytes": 28,
+          "sha256": "ce02e86bc8655a405c8d0524bbb4dfc09000806d6604a430fd59e50a4c4fa2b6",
+          "repository_sha256": "ce02e86bc8655a405c8d0524bbb4dfc09000806d6604a430fd59e50a4c4fa2b6"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/run_explorer.py",
+          "original_path": "results/3sat-topological-transfer/run_explorer.py",
+          "size_bytes": 4162,
+          "sha256": "af577bfac8f9e08fb0b2b4bce18fc1a0c5dd2c391cf56d54849ff6f31427ee8d",
+          "repository_sha256": "af577bfac8f9e08fb0b2b4bce18fc1a0c5dd2c391cf56d54849ff6f31427ee8d"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/run_kw.py",
+          "original_path": "results/3sat-topological-transfer/run_kw.py",
+          "size_bytes": 5233,
+          "sha256": "0a39da7f624e7eb60b9a43761ea0e3f9bbb4077db7491d49e654516d4b44cd9a",
+          "repository_sha256": "0a39da7f624e7eb60b9a43761ea0e3f9bbb4077db7491d49e654516d4b44cd9a"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/run_torus.py",
+          "original_path": "results/3sat-topological-transfer/run_torus.py",
+          "size_bytes": 6783,
+          "sha256": "67ed45e2b40954418787b03effaba687a7713a9a44b8a39ef980380bfb6154bb",
+          "repository_sha256": "67ed45e2b40954418787b03effaba687a7713a9a44b8a39ef980380bfb6154bb"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/spectral_geometries.png",
+          "original_path": "results/3sat-topological-transfer/spectral_geometries.png",
+          "size_bytes": 111781,
+          "sha256": "0ceaaaf9a4807411d62f99fe5d24154f4fb9768c50633a6b9df25a5779765d2c",
+          "repository_sha256": "0ceaaaf9a4807411d62f99fe5d24154f4fb9768c50633a6b9df25a5779765d2c"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/topological_transfer_lab.html",
+          "original_path": "results/3sat-topological-transfer/topological_transfer_lab.html",
+          "size_bytes": 79639,
+          "sha256": "39d70353a180c8e94a2a75c9670b254503cd711acb4f2202c3f183265f98af1a",
+          "repository_sha256": "39d70353a180c8e94a2a75c9670b254503cd711acb4f2202c3f183265f98af1a"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/torus_results.json",
+          "original_path": "results/3sat-topological-transfer/torus_results.json",
+          "size_bytes": 70739,
+          "sha256": "51e46dd721d25a03472dac3564b62cdf28309044e510b4dff4557da87b3ddbce",
+          "repository_sha256": "51e46dd721d25a03472dac3564b62cdf28309044e510b4dff4557da87b3ddbce"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/torus_transfer.py",
+          "original_path": "results/3sat-topological-transfer/torus_transfer.py",
+          "size_bytes": 9982,
+          "sha256": "e51e18180fa43f273a126d333435d6119f5383778fbf9efae6efcb8064256a05",
+          "repository_sha256": "e51e18180fa43f273a126d333435d6119f5383778fbf9efae6efcb8064256a05"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-topological-transfer/transfer_spectra.py",
+          "original_path": "results/3sat-topological-transfer/transfer_spectra.py",
+          "size_bytes": 6168,
+          "sha256": "47cf25dee9d787cd4de55e043f75913c93547af08c48eb9ff25a71ac2201ad8d",
+          "repository_sha256": "47cf25dee9d787cd4de55e043f75913c93547af08c48eb9ff25a71ac2201ad8d"
+        }
+      ]
+    },
+    {
+      "source_archive": "fang-and-fox-tree-discovery-new-only.zip",
+      "archive_sha256": "f6247804cf5f1d900ddd3f3ec1b6159e14db566bd5c57cd3bfdda720d156f187",
+      "destination": "experiments/12_topological_repair/3sat-tree-discovery (the archive's results/3sat-tree-discovery; folder name kept because the packages import their siblings by it)",
+      "file_count": 8,
+      "files": [
+        {
+          "path": "experiments/12_topological_repair/3sat-tree-discovery/README.md",
+          "original_path": "results/3sat-tree-discovery/README.md",
+          "size_bytes": 4786,
+          "sha256": "ce16b3b48c654e247a70bc59d85699e767008acc300751cba9be741b1b7fab97",
+          "repository_sha256": "ce16b3b48c654e247a70bc59d85699e767008acc300751cba9be741b1b7fab97"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-tree-discovery/THEORY.md",
+          "original_path": "results/3sat-tree-discovery/THEORY.md",
+          "size_bytes": 10914,
+          "sha256": "5ab89dd89b08ca9a6ee9bd11f90c70773d0f00feca9c47429c1fb0ffc9a5d2ec",
+          "repository_sha256": "5ab89dd89b08ca9a6ee9bd11f90c70773d0f00feca9c47429c1fb0ffc9a5d2ec"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-tree-discovery/discover_tree.py",
+          "original_path": "results/3sat-tree-discovery/discover_tree.py",
+          "size_bytes": 5360,
+          "sha256": "0bde689e3d7d291cbdba90a7b26d0ab75fb2327936df01858b2fd9eec5724f38",
+          "repository_sha256": "0bde689e3d7d291cbdba90a7b26d0ab75fb2327936df01858b2fd9eec5724f38"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-tree-discovery/discovery_results.json",
+          "original_path": "results/3sat-tree-discovery/discovery_results.json",
+          "size_bytes": 80506,
+          "sha256": "2d67231aca59a1fbbfb80bdb9cf9426ce3333dfae2e20b42f592d4647855fbb3",
+          "repository_sha256": "2d67231aca59a1fbbfb80bdb9cf9426ce3333dfae2e20b42f592d4647855fbb3"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-tree-discovery/repair_tree.py",
+          "original_path": "results/3sat-tree-discovery/repair_tree.py",
+          "size_bytes": 9614,
+          "sha256": "34a9113f6f727b3ef65f76d92e4fb90bfa8f5a695c0a76c40bad1629409a59d5",
+          "repository_sha256": "34a9113f6f727b3ef65f76d92e4fb90bfa8f5a695c0a76c40bad1629409a59d5"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-tree-discovery/requirements.txt",
+          "original_path": "results/3sat-tree-discovery/requirements.txt",
+          "size_bytes": 14,
+          "sha256": "d617f742c7feb29397a1f1e407db73a1d623b09b362c52e969f81358cfd167c5",
+          "repository_sha256": "d617f742c7feb29397a1f1e407db73a1d623b09b362c52e969f81358cfd167c5"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-tree-discovery/run_discovery.py",
+          "original_path": "results/3sat-tree-discovery/run_discovery.py",
+          "size_bytes": 9152,
+          "sha256": "60bdccb04e94508acd17e92f9e16cdf846285617daa953cc09a086a4ce904704",
+          "repository_sha256": "60bdccb04e94508acd17e92f9e16cdf846285617daa953cc09a086a4ce904704"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-tree-discovery/width_oracle.py",
+          "original_path": "results/3sat-tree-discovery/width_oracle.py",
+          "size_bytes": 4786,
+          "sha256": "6a14333fa40f8202a459dbd4a4d7a79bc1cff1504bcd9a2e9ca82df456724a57",
+          "repository_sha256": "6a14333fa40f8202a459dbd4a4d7a79bc1cff1504bcd9a2e9ca82df456724a57"
+        }
+      ]
+    },
+    {
+      "source_archive": "loose uploads (no archive): part of the 3sat-transformation-audit stage",
+      "archive_sha256": null,
+      "destination": "experiments/12_topological_repair/3sat-transformation-audit (incomplete: mixed_repair.py, nae_repair.py, REPAIR_THEORY.md, TREE_BOUNDARY.md, run_repair.py, run_tree.py, plot_audit.py and requirements.txt were not delivered)",
+      "file_count": 4,
+      "files": [
+        {
+          "path": "experiments/12_topological_repair/3sat-transformation-audit/README.md",
+          "original_path": "loose upload \"README (13).md\"",
+          "size_bytes": 6678,
+          "sha256": "71f4875e3a689f3cc158749b96aa6e82588a6fde07b2a2fcd27bc287d47af2dc",
+          "repository_sha256": "71f4875e3a689f3cc158749b96aa6e82588a6fde07b2a2fcd27bc287d47af2dc"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-transformation-audit/FAILURE_CASES.md",
+          "original_path": "loose upload \"FAILURE_CASES (1).md\"",
+          "size_bytes": 12462,
+          "sha256": "790b8038182e64210c9dc7f4c6cb4bea40a7a2fc123fbd863bd9a93e2b19c24c",
+          "repository_sha256": "790b8038182e64210c9dc7f4c6cb4bea40a7a2fc123fbd863bd9a93e2b19c24c"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-transformation-audit/PRIOR_ART.md",
+          "original_path": "loose upload \"PRIOR_ART (1).md\"",
+          "size_bytes": 12000,
+          "sha256": "0c5b36de68c50917ae4f5623379ab29b01a73886d97718938d2d995c64f1966e",
+          "repository_sha256": "0c5b36de68c50917ae4f5623379ab29b01a73886d97718938d2d995c64f1966e"
+        },
+        {
+          "path": "experiments/12_topological_repair/3sat-transformation-audit/repair_frontiers.png",
+          "original_path": "loose upload \"repair_frontiers (1).png\"",
+          "size_bytes": 111585,
+          "sha256": "0661778d0a61f2b03d5e2ebdbf1391b694078427ab3395e885f2221526312b82",
+          "repository_sha256": "0661778d0a61f2b03d5e2ebdbf1391b694078427ab3395e885f2221526312b82"
+        }
+      ]
     }
   ],
-  "total_files": 184,
+  "total_files": 217,
   "modifications": [
     {
       "path": "experiments/03_golden_sweep/run_sweep.py",
@@ -1534,7 +1789,12 @@
         "Experiment 11: in clean copies at 98f5b1f all 14 --verify replays pass; regenerating reproduces every result file, the four DIMACS inputs and the planar lab byte for byte (the three Matplotlib PNGs differ only in text rendering).",
         "Experiment 11: integration_checks.py passes (K1 counts by Experiment 05's contraction up to 1292 bits, zeros confirmed by DPLL up to 100 variables and certified by the exact count above that; K2 Experiment 06's XOR kernel and counting lemma; K3 equal levels and Gram matrix 8I with 8 and 0 models; K4 Experiment 10's table holds exactly F(h + 2) entries at straight grid cuts, counts equal 2^E times A006506).",
         "Experiment 11 tripwire: backdoor budget 0.49-0.50 n up to n = 100; jewel solver branch nodes double about every 10.5 variables (n = 20-60, UNSAT, beside DPLL); affine residual rank n and selector parity rank m. Not triggered.",
-        "Experiment 11 lab: Chromium at 1200 and 390 px, 29 control settings each, no console errors, no horizontal overflow, no NaN, no network requests."
+        "Experiment 11 lab: Chromium at 1200 and 390 px, 29 control settings each, no console errors, no horizontal overflow, no NaN, no network requests.",
+        "Experiment 12: all 20 files in the topological package's NEW_FILES.json match (sha256 and size); all 33 imported files match their archive members or loose uploads; the loose README and lab uploads equal the archive copies.",
+        "Experiment 12: in a clean copy of the import, run_torus, run_kw and run_explorer --verify pass and geometry_limits.py runs; regenerating reproduces the three result files and the lab byte for byte (the Matplotlib PNG differs only in text rendering). Tree discovery: width_oracle.py passes its 100-case self-check; run_discovery.py stops at the missing mixed_repair module.",
+        "Experiment 12: integration_checks.py passes (K1 6x5 Kac-Ward distribution term by term, 2^30 assignments, minimum 11, 4,980 minimizers; K2 sectors 65/5/60/0 and the weighted formula; K3 Perrin as maximal independent sets, imaginary simple trace zeros L = 5-40, plastic constant, silver orbit exact; K4 recorded data consistent).",
+        "Experiment 12 tripwire: on unplanted 3-SAT at alpha = 4.26, n = 8-60, peak live dimension ~1.10 n and Euler genus bound ~0.98 n. Not triggered.",
+        "Experiment 12 lab: Chromium at 1200 and 390 px, every enabled setting, no console errors, no horizontal overflow, no NaN, no network requests."
       ]
     }
   },
@@ -1679,6 +1939,26 @@
       "path": "images/lab11_planar_lab.jpg",
       "reason": "Screenshot of the planar lab with its boundary twist on, for the journey page (make_site_images.js).",
       "repository_sha256": "5e3a74a203447f8887405a427a80a84641371422a4e9402a8097e8a63fcaf05d"
+    },
+    {
+      "path": "experiments/12_topological_repair/README.md",
+      "reason": "Experiment 12 report: the three folders, what is missing from the audit stage, overstep review, reproduction, integration checks and tripwire.",
+      "repository_sha256": "c3d129e0fadcc6f8b6efe807d92869df9448dd563a9172732adb0354e501d626"
+    },
+    {
+      "path": "experiments/12_topological_repair/integration_checks.py",
+      "reason": "Independent checks run when Experiment 12 was integrated: K1 Kac-Ward distribution by a determinant-free transfer, K2 winding sectors by a min-plus transfer, K3 Perrin/plastic/silver identities, K4 tree-package consistency, T1-T2 tripwire (live dimension and genus on unplanted threshold formulas).",
+      "repository_sha256": "4cf987dd548a0108289cce5e8855c85a262ba02715586085ab4293daba7c0fc7"
+    },
+    {
+      "path": "experiments/12_topological_repair/integration_checks.json",
+      "reason": "Output of integration_checks.py.",
+      "repository_sha256": "10a148477d60e9663e8158e2851d89d29e916499dfc01e31a40b6b8da253c91c"
+    },
+    {
+      "path": "images/lab12_topological_lab.jpg",
+      "reason": "Screenshot of the topological transfer lab at target winding 00, for the journey page (make_site_images.js).",
+      "repository_sha256": "40694fb151bf8d03fbc9bc2604240497a9f44402bd5e3c8b49f07d559c855c09"
     }
   ]
 }
