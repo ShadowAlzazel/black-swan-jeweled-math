@@ -56,6 +56,13 @@ async function setLab06(page, cfg) {
   await page.waitForTimeout(700);
   await page.screenshot({ path: path.join(OUT, 'lab11_planar_lab.jpg'), ...jpeg });
 
+  // Lab 12 lives with its package: the 60 x 5 torus with target sector 00, where both winding loops need repair.
+  await page.goto('file://' + path.join(ROOT, 'experiments', '12_topological_repair', '3sat-topological-transfer', 'topological_transfer_lab.html'));
+  await page.waitForTimeout(800);
+  await page.selectOption('#target', { index: 0 });
+  await page.waitForTimeout(700);
+  await page.screenshot({ path: path.join(OUT, 'lab12_topological_lab.jpg'), ...jpeg });
+
   // Lab 06: the two planes for several configurations.
   const jewels = [
     ['lab06_golden_rings.jpg', {}],
