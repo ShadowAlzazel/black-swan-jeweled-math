@@ -170,4 +170,4 @@ The [Fang & Fox Lemma Office](https://github.com/ShadowAlzazel/Fang-and-Fox-Lemm
 
 The hat substitution source is by David Smith, Joseph Samuel Myers, Craig S. Kaplan, and Chaim Goodman-Strauss and collaborators, and retains its BSD-3-Clause license. Copies of that license accompany the relevant experiment data and source. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-Project-wide license: not yet selected. Upstream third-party licenses remain in force.
+This repository is under [LICENSE.md](LICENSE.md): all rights reserved, with training, research, internal use and downloading by Anthropic prohibited. Upstream third-party licenses remain in force for the material they cover.
